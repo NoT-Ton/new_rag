@@ -1,0 +1,454 @@
+{
+  "version": "source-only-new50-authoring-provenance-v1",
+  "passed": true,
+  "partial": false,
+  "test_lock_hash": "c8ca48aa3495cb94118fda909f98787e367e0d59788e0c429e4e1db4437a1548",
+  "plan_hash": "9d4c66e04466301b6deda00448af38577f075aeaa2eb72b9067c2bdc9c9f7636",
+  "approved_jobs": 40,
+  "questions": 50,
+  "questions_hash": "d64c54af748b75a51aad917f6a2dba42f7013f299129bb281a1bf00e2fe6a3a5",
+  "missing_jobs": [],
+  "replacement_jobs": [
+    "n004",
+    "n006",
+    "n008",
+    "n010",
+    "n011",
+    "n012",
+    "n013",
+    "n018",
+    "n020",
+    "n021",
+    "n022",
+    "n023",
+    "n028",
+    "n031",
+    "n035",
+    "nc01",
+    "nc02",
+    "nc03",
+    "nc04",
+    "nc05"
+  ],
+  "behavior_audit_jobs": [
+    "n014"
+  ],
+  "gold_normalization_jobs": [
+    "n004",
+    "n014",
+    "n016",
+    "n020",
+    "n029",
+    "n030",
+    "n031",
+    "n032",
+    "n033",
+    "n034",
+    "n035",
+    "nc01",
+    "nc02",
+    "nc03",
+    "nc04",
+    "nc05"
+  ],
+  "job_proofs": [
+    {
+      "job_id": "n001",
+      "checkpoint_hash": "1d11fb48181438031ded0a9ea1410841e6b5a38452e13f393545d0137096ee44",
+      "author_cache_key": "01570d9e9f23bcda860adae802601e2aa0fd22b74de52de6141e95ee6eaa504a",
+      "review_cache_key": "65c44401c860fe6b767b7bff88ee3e3e90fb52a565a93ee843ef0c4a72c86c3a",
+      "behavior_correction_cache_key": null,
+      "replacement": false,
+      "behavior_audit": false
+    },
+    {
+      "job_id": "n002",
+      "checkpoint_hash": "557d9bce669f927222c2a3ecafe74ea0991e9b073fa7b3567413ee6fd269ec84",
+      "author_cache_key": "a9a5ab0630756755b7ed46507b478888a07060d6300117c6c383b7e643625a8a",
+      "review_cache_key": "cf4a5a5b1b4f8906b68ceabdd93b2472914ff275c1113b59b26a86816e56e41b",
+      "behavior_correction_cache_key": null,
+      "replacement": false,
+      "behavior_audit": false
+    },
+    {
+      "job_id": "n003",
+      "checkpoint_hash": "df40f73ecb94f8e017e6200e745df4b2eaab7775bd00e3c547605777ef123fe4",
+      "author_cache_key": "038b982ff90bfbbe2c3b5475ec31b9dfedbb7b9dbf4e91fb721e2f817b45036f",
+      "review_cache_key": "7142965742b9f336bcd427b62bd579beaa9f5a140eafdd00453dbe2bf91a27fe",
+      "behavior_correction_cache_key": null,
+      "replacement": false,
+      "behavior_audit": false
+    },
+    {
+      "job_id": "n004",
+      "checkpoint_hash": "e7809691b1dfbeacf04da028cf7fa09ca5680e750321a7ecd6dc8897da387f54",
+      "author_cache_key": "be911adcee40dcda4bb0c6f9fc55ec09d79ea80f450adc7a548c0c29344040ef",
+      "review_cache_key": "087958156d80aaaabba3130bce9eaa68e4a98f9f9ed8aef8edef2f730f2b05c3",
+      "behavior_correction_cache_key": null,
+      "replacement": true,
+      "behavior_audit": false,
+      "gold_normalization": true,
+      "gold_normalization_original_hash": "1765fc2a736109c3365d6e0de8200bb196ee9dfdcdc588b088b6c61aba415cb1"
+    },
+    {
+      "job_id": "n005",
+      "checkpoint_hash": "6cba7b8d4257be2b2531165a4f035edc878a1b44eb73f5a465bb6e236ef3c248",
+      "author_cache_key": "21022d7b553e2788a96a66184dac48550b0ad83b791bd0ae2862655e8bcfacf4",
+      "review_cache_key": "b6b7288f5a847072381cb51cc85783613987c38c9f653353f41383d8569db205",
+      "behavior_correction_cache_key": null,
+      "replacement": false,
+      "behavior_audit": false
+    },
+    {
+      "job_id": "n006",
+      "checkpoint_hash": "6fae2461789212e3dcf24c4fb82f70c075062a25e2def64e17d0fb83e0828242",
+      "author_cache_key": "a712f94e9b25c8e99d8fab53959542f302b9473e69f4f5e53fbb82fed0f6335f",
+      "review_cache_key": "846855105dc5921b780369f39b973b54a1cd7ad89ad71e1cc888b64f95a06736",
+      "behavior_correction_cache_key": null,
+      "replacement": true,
+      "behavior_audit": false
+    },
+    {
+      "job_id": "n007",
+      "checkpoint_hash": "9063c4c41c8ca466cd714fc98d10dc7013d73ea44c81cf96f7464b2b29537c8b",
+      "author_cache_key": "eb80e4a61aeaf2c560ee4afc9426c39c2c766447533767b744f927bb635a0d6f",
+      "review_cache_key": "9fecbeb1e76e7839f7fe059b55362c169fd24945a84c38bcb91dab79bf377dc1",
+      "behavior_correction_cache_key": null,
+      "replacement": false,
+      "behavior_audit": false
+    },
+    {
+      "job_id": "n008",
+      "checkpoint_hash": "5ed7e76e5979b1c0697782f23f82ebbd1ab9377c00691555db21a0467be9306b",
+      "author_cache_key": "2a8a8c11e20635d3a450486e2882f93d4031e3ec5857db8bffeb758fdbda1493",
+      "review_cache_key": "ea91ab64df3c68d0ae6c1320b2ad645b0f13d713683bf9248bed0bc91918778c",
+      "behavior_correction_cache_key": null,
+      "replacement": true,
+      "behavior_audit": false
+    },
+    {
+      "job_id": "n009",
+      "checkpoint_hash": "3a8adbe1f88314ad77c11da187eb9165ece4f63d66d723d1757c3a6826f45d54",
+      "author_cache_key": "30e9167d6d46b66c767f4cedcccebb4fb3bdd19258c4fe9f31db112b0a910d42",
+      "review_cache_key": "6a93ad3fdaf88fbc540af71b73a032a948d5e103c629bd55a6b85e0b2a086539",
+      "behavior_correction_cache_key": null,
+      "replacement": false,
+      "behavior_audit": false
+    },
+    {
+      "job_id": "n010",
+      "checkpoint_hash": "e987b1c219017042b6f3e0878d9c94e46c671ad613836df3958c59a72d3637dd",
+      "author_cache_key": "377313b278d7c0012b20149e231f211ef5e560a41738ee77b210c9ce55f5196e",
+      "review_cache_key": "f8930028c43d07d4841693603d1e66f43c560914c6c6ce01b203b31a636411a3",
+      "behavior_correction_cache_key": null,
+      "replacement": true,
+      "behavior_audit": false
+    },
+    {
+      "job_id": "n011",
+      "checkpoint_hash": "f44deb33d9f948d0dc6874376b04c43ed77a0026d0f86a808d7c6f39eca6aeb0",
+      "author_cache_key": "f1be9dd56e00645d07364700067f0f9b8febec6b64290b7647b8eac5ab8a77c2",
+      "review_cache_key": "66f1a24089d444066b9727a5b35ad6fe4c06362e8800877d14d6b44e51f54de1",
+      "behavior_correction_cache_key": null,
+      "replacement": true,
+      "behavior_audit": false
+    },
+    {
+      "job_id": "n012",
+      "checkpoint_hash": "e6f26499753604f82c56577b85f83aa52bc2abc9eddf90b5f9a1d3cec1794012",
+      "author_cache_key": "f8e35a0db38080524968928cdb18b34d68e5e28421b3bf5e475d7a47ba496a97",
+      "review_cache_key": "4fbebf256a5b3607a2a13b17bacda02cf07bd271a3f8ed1a6515419483b66979",
+      "behavior_correction_cache_key": null,
+      "replacement": true,
+      "behavior_audit": false
+    },
+    {
+      "job_id": "n013",
+      "checkpoint_hash": "fff0dad458c8d552357d8d648e4009c296d1cf966f852eecb4a4d25c17292a0c",
+      "author_cache_key": "a9434eb763f951a09aaa73d6b2ebabda274e0887c761a117759099ce6443c828",
+      "review_cache_key": "d96b5d1d00d7c0be77b78441aec3ce0acb33bc3272b2e8bc3f97d84b3296003c",
+      "behavior_correction_cache_key": null,
+      "replacement": true,
+      "behavior_audit": false
+    },
+    {
+      "job_id": "n014",
+      "checkpoint_hash": "7193947b3fe443e9dd48405df2e1e62b6b0c6f184d2c7bed3033d3b4f3a2a792",
+      "author_cache_key": "9155ad976eef20acae6795200cfb2d48916204c5d8cb4fdd82da997139206608",
+      "review_cache_key": "82bef59831adfa44eaaddc6406f429271d8e9f9c5cce7410325e23607bd02417",
+      "behavior_correction_cache_key": "7d628e6d2ff6795c5aa6d2718f3cc4bb5e1fc9f415ac09c38e7709f683859356",
+      "replacement": false,
+      "behavior_audit": true,
+      "gold_normalization": true,
+      "gold_normalization_original_hash": "71841ecd36ffd8a70b12bcf2195ce978b080f34518e195a1776a9cdc913b621f"
+    },
+    {
+      "job_id": "n015",
+      "checkpoint_hash": "066baf2d387278821927a23b375788f75e7a8760a7dec36db0ee00236f2477a6",
+      "author_cache_key": "ce24ace548eb91ef203515bd1bd519ba43cdc448ff23e525a1014bdf9e74dd7a",
+      "review_cache_key": "8539f7e2d7d96fd55067281de4d1e997d014a612f451a07e284261b4d7f9f954",
+      "behavior_correction_cache_key": null,
+      "replacement": false,
+      "behavior_audit": false
+    },
+    {
+      "job_id": "n016",
+      "checkpoint_hash": "d7ad66d872713b4b24b0c1fc98a0982e756eab23b28c077ab22a9d7433e2acf7",
+      "author_cache_key": "2304e48fc6b6f60ff3a73f787465c63148a8e71ae23cd0167b7bf51b06b9f2a9",
+      "review_cache_key": "b90cea9392de097c1b759bf7f2f1f8d51f6847acca7b2b233feac899b638eebe",
+      "behavior_correction_cache_key": null,
+      "replacement": false,
+      "behavior_audit": false,
+      "gold_normalization": true,
+      "gold_normalization_original_hash": "0d27544cb4601e7663c82eed516aa1e2869c0e8a7494d0f7d0ed46abecaf3fcc"
+    },
+    {
+      "job_id": "n017",
+      "checkpoint_hash": "b1fbb3781067d27ab65e6584cb10b23d6f3528e2fcf88dd9293eb136bc58cfb1",
+      "author_cache_key": "ebca0fe72ab4453d118dfb2ea728daf3f4c0af3be33b6cbaa5cd259dba90797c",
+      "review_cache_key": "56e0aec65d110f34160e3e0f928fbbe5c08d7363f5e74fa0418af122c3f94a53",
+      "behavior_correction_cache_key": null,
+      "replacement": false,
+      "behavior_audit": false
+    },
+    {
+      "job_id": "n018",
+      "checkpoint_hash": "d3153e4d0a84e87aac04e3cad71d294231dd53cf13302c3a5549d11aaa8af9d0",
+      "author_cache_key": "e480f39f2a616f5aad28f70ab07514d0cb0fc93d94bf722afe69e79c2d520cf7",
+      "review_cache_key": "fcc63b03e95b0d3467a6376f31af3d1dd3a907103e6c3b0f9a3fdf41c65c2dc4",
+      "behavior_correction_cache_key": null,
+      "replacement": true,
+      "behavior_audit": false
+    },
+    {
+      "job_id": "n019",
+      "checkpoint_hash": "b3224c1bb6f222117c7e1e7a238e78676896b91a96cd1f121465ed408454987a",
+      "author_cache_key": "abca8f31f8335f2e93cd39028ebb82f450289e00b248d5ac6c0cf50c8a50b9dc",
+      "review_cache_key": "5de2b251a0c40fc2de750048cd217eff839ecc9a03108d73ba03983f35330629",
+      "behavior_correction_cache_key": null,
+      "replacement": false,
+      "behavior_audit": false
+    },
+    {
+      "job_id": "n020",
+      "checkpoint_hash": "9597b553764238b4cf8e1db65fb2b3eabdb1e7277ab0491a3744492430698caf",
+      "author_cache_key": "09221cc3e5d6dad27215cd26927943f69a324f48c01b7b5922b268a7a6958d47",
+      "review_cache_key": "f443ab77f2cc6445db555114aa8f794f5d4cff2ad469f2137ac393362c54c8bc",
+      "behavior_correction_cache_key": null,
+      "replacement": true,
+      "behavior_audit": false,
+      "gold_normalization": true,
+      "gold_normalization_original_hash": "95391ccc88567c63babf900a31f74e8237d775fcfe592386f48f2f7198df4a9d"
+    },
+    {
+      "job_id": "n021",
+      "checkpoint_hash": "a8b959dd803f7803157328896d16dfbddc3d3f71c2d4086b201b9a9380113f5f",
+      "author_cache_key": "82a865427e88a73860119c24bf7fccf2ceb357b4d0b2f7d0c3a2d4e7276ff040",
+      "review_cache_key": "bec9c79e4b6dd7c8e71cf10abe88afc175c261b3fd85dee9120146a167eb371a",
+      "behavior_correction_cache_key": null,
+      "replacement": true,
+      "behavior_audit": false
+    },
+    {
+      "job_id": "n022",
+      "checkpoint_hash": "326d91e6a306823f1f1ba53f7738e06238dca2956ee1d6638e7cfc80532791c3",
+      "author_cache_key": "dfde6f9df7f29d1357dc2f7ecbdc0f83541126683cbe68a2b66b9f5f643adedd",
+      "review_cache_key": "7f5d6cfe9b7ff0de7e3b174e26a2fa98272557029719c7a9656c89ff3b43dbba",
+      "behavior_correction_cache_key": null,
+      "replacement": true,
+      "behavior_audit": false
+    },
+    {
+      "job_id": "n023",
+      "checkpoint_hash": "4d7f55400f6f5790de40caa892640e04db369c78ba7f84b5932919006c1b47e4",
+      "author_cache_key": "0d26932b0ea51218c8d331afe6401ee71be88541a6a3db856884737b1887b996",
+      "review_cache_key": "34423e3277e217c2d310edad6f3ac6478ea0f422be24218b58656269d9176d13",
+      "behavior_correction_cache_key": null,
+      "replacement": true,
+      "behavior_audit": false
+    },
+    {
+      "job_id": "n024",
+      "checkpoint_hash": "8c9b263aa065514ce5a429b9db3ce93874aa8d2e0b47e5b6367ef15dbdd22c18",
+      "author_cache_key": "b8f9a14274f99b624692947d124cfe43ca24da328bd04eea2380dd25082367da",
+      "review_cache_key": "83ec6d37f4be34042e482833677932612ff06b9f14295664c1cc54b154311814",
+      "behavior_correction_cache_key": null,
+      "replacement": false,
+      "behavior_audit": false
+    },
+    {
+      "job_id": "n025",
+      "checkpoint_hash": "b8b63653c3e4cb59b0f31f9eaf97b1d8e507b318f3ab3464129df21efbc7ba42",
+      "author_cache_key": "30f229af28674c2f3c42bb19fafdd8a0ff8dcd670a8dedeba042c3b761136c8d",
+      "review_cache_key": "964b6909d30328b6fe0774f71eca7b3ebe926d88066108be0b42d83e0d0a62f4",
+      "behavior_correction_cache_key": null,
+      "replacement": false,
+      "behavior_audit": false
+    },
+    {
+      "job_id": "n026",
+      "checkpoint_hash": "7a2d3e53ee93f6b89bac26e2c344935b08ab4de1460611bfbc9f1f3f333e6e0d",
+      "author_cache_key": "23aff3b9790f0141d8bdb02975a1204da84d588506d937cd1b0b5c48912b39a3",
+      "review_cache_key": "8d3de68193ca1a0264be2ca33442434a380b9528cfbca2141b6be99186aa3ec1",
+      "behavior_correction_cache_key": null,
+      "replacement": false,
+      "behavior_audit": false
+    },
+    {
+      "job_id": "n027",
+      "checkpoint_hash": "69be722c0e0717be50b2ac1c37a1bca3f2f184f52f1aebee5fc84a0e83ee5ca6",
+      "author_cache_key": "b0e6999e0389c207d779a913722329124d4f79e26baef36b35683be0b5ab192e",
+      "review_cache_key": "8bab28098b3cff1c413c8155e8200d70c32959e8fefcb48dec00ba002d6105fb",
+      "behavior_correction_cache_key": null,
+      "replacement": false,
+      "behavior_audit": false
+    },
+    {
+      "job_id": "n028",
+      "checkpoint_hash": "afeb2216b9fee877cbfbfdd378df45761b538b3e71077f22af8d8d225e05d44a",
+      "author_cache_key": "29443cf936f44199b2f9b7da78bc6447fc0bdeb2212d4fa4440d7a13d0be7c42",
+      "review_cache_key": "c5406bdda417fbb1245d939ed439832be778385f2dde969f68f4fe4a843cfdb7",
+      "behavior_correction_cache_key": null,
+      "replacement": true,
+      "behavior_audit": false
+    },
+    {
+      "job_id": "n029",
+      "checkpoint_hash": "96e0b3956c351454911d13c1f25639ffbc729fe09f6cdb704e3542f27ee5eb50",
+      "author_cache_key": "9cd2a1a6cb06dc2666198597ff65348a6d415b12d7ad208eaa66fe0f786449bd",
+      "review_cache_key": "c2607930bd2dca9e2dbc2f47a12f405efeb1a30f7ec86f0f1e5afcbaa13e41d2",
+      "behavior_correction_cache_key": null,
+      "replacement": false,
+      "behavior_audit": false,
+      "gold_normalization": true,
+      "gold_normalization_original_hash": "0cc9e739dee2d487c85e4d7d0fdf46e01956431cb970305565cf2610c3812f40"
+    },
+    {
+      "job_id": "n030",
+      "checkpoint_hash": "1d74ac6c8fafc526db859da140a1982087a20a700e37921d45e2f49fbeae3f5e",
+      "author_cache_key": "34ad2cf84f34872ce9793ace4c8c9b0980e72791f6c9b6ca7cdba3270a584ceb",
+      "review_cache_key": "442f122a0f890ac7fa13dc967ec34030d5efd5399330a539363ce196074bfd6d",
+      "behavior_correction_cache_key": null,
+      "replacement": false,
+      "behavior_audit": false,
+      "gold_normalization": true,
+      "gold_normalization_original_hash": "8fe031e99d57085f6146a15aa89ce953910c41d409bce484eb0fabc9bcb1c079"
+    },
+    {
+      "job_id": "n031",
+      "checkpoint_hash": "27d2c73a35d97962ed680a2a598476b8615ff12347a81e15e60278e2ee3e1568",
+      "author_cache_key": "82c87876390d3fbd382ffab6a726d97554ae9d34a6cd961648ccf30c99d58399",
+      "review_cache_key": "fab8f36209ab7a66fe0daf2980bc12ce327a3c5af0725bec2b3537754eafad60",
+      "behavior_correction_cache_key": null,
+      "replacement": true,
+      "behavior_audit": false,
+      "gold_normalization": true,
+      "gold_normalization_original_hash": "89f6e564f8c50b1f905d20bedcadd923106a92f05f6ada391b377d8025df32cc"
+    },
+    {
+      "job_id": "n032",
+      "checkpoint_hash": "3c74ab0e92eb38d882ad64141b63ac0782fb681e15ecd9965df9514fa23a02f3",
+      "author_cache_key": "a79eaac22fb323b051402eb196de39219d5856a70aa486e22e49f61d0a566477",
+      "review_cache_key": "ac1dae964f5c599c137123ff1bba57bebcfbb581e72eb916c29c5387e9117331",
+      "behavior_correction_cache_key": null,
+      "replacement": false,
+      "behavior_audit": false,
+      "gold_normalization": true,
+      "gold_normalization_original_hash": "75ce0fa94ee155f03e9684006218ba3395b07e2de9f29d1e5d707b0eae83fe8b"
+    },
+    {
+      "job_id": "n033",
+      "checkpoint_hash": "fb61a84066a9f16e43b84db0f359b4179e70071f8311fa6e61d2799926f821b8",
+      "author_cache_key": "561a58556d24d9a4bf4ead8f5cd37554e53253c5af61bedbccac00a465a33871",
+      "review_cache_key": "2e245bae75bd24573bfcb9e2cf16486345b55be42c4c83e34d819a2cc5eb4540",
+      "behavior_correction_cache_key": null,
+      "replacement": false,
+      "behavior_audit": false,
+      "gold_normalization": true,
+      "gold_normalization_original_hash": "0392a3445e0bbe4d033d1c54d2778b742f610f96da165bfcb8d135fd1e3325b5"
+    },
+    {
+      "job_id": "n034",
+      "checkpoint_hash": "d89a393589c9a1768a6501ce432d59d9d4d825b4affee13898345e6decfbc8ff",
+      "author_cache_key": "8161800527f89378df6087643bd75dc6c4219eacd4b18bf03fcbaf7bb7bb776a",
+      "review_cache_key": "cdb3f6f20f119ab4f44576d7f0689108114908f3b41a23acba729b4eef0535de",
+      "behavior_correction_cache_key": null,
+      "replacement": false,
+      "behavior_audit": false,
+      "gold_normalization": true,
+      "gold_normalization_original_hash": "ac07f95f24e3f28cd0ed61dad74901f40ed7548fd2ce0716774d046d6a2b3869"
+    },
+    {
+      "job_id": "n035",
+      "checkpoint_hash": "00087fa465732869740e4e6358d33792cc7800ffae477eaaabd75c9c8ecc760a",
+      "author_cache_key": "34af76c3d4894a0e30aa86b209f916d8afcc9a4685934d75abbe3a6f0b854ebf",
+      "review_cache_key": "f564bb2d26fb880a4ce345ca287cbb639a2e07c427dbe1ff7fb57f32cc4a4118",
+      "behavior_correction_cache_key": null,
+      "replacement": true,
+      "behavior_audit": false,
+      "gold_normalization": true,
+      "gold_normalization_original_hash": "51932255682c8210ddb8b58e0853c279dc9666ffae31f061b1cc6e95885b6d68"
+    },
+    {
+      "job_id": "nc01",
+      "checkpoint_hash": "187056741ffc3fc526dc011cf9ec4ff4fb2a007066f5bc586b99393e3a789688",
+      "author_cache_key": "cb296a607296122374033e1078172830b5cbe756298eb3e059fe5acfcfba6083",
+      "review_cache_key": "05c71a33fb7f93e94ed59c2e77d1d48c7e7e66537ae468035e811f979529fe7e",
+      "behavior_correction_cache_key": null,
+      "replacement": true,
+      "behavior_audit": false,
+      "gold_normalization": true,
+      "gold_normalization_original_hash": "1428a4b8643f17f8d048d473760ed5e7f0cf383fd357a27cc6b298fa8efaec48"
+    },
+    {
+      "job_id": "nc02",
+      "checkpoint_hash": "cfc032665ba3b35aad7ec2bc93b972ca1b5bf904439eec9de264e9eeacf73a6f",
+      "author_cache_key": "a3f08e04c9fd321eac0c1b2b4f981f70554bc42f693bc365218eb888191132ac",
+      "review_cache_key": "41af30c9bf0756c2981b6c2f600648a97316efeda06c409fe4607decf53e0648",
+      "behavior_correction_cache_key": null,
+      "replacement": true,
+      "behavior_audit": false,
+      "gold_normalization": true,
+      "gold_normalization_original_hash": "7d2cef0596aa05389ee00d46edfcc8079b6704069a6bcb4d00704e76070a58ac"
+    },
+    {
+      "job_id": "nc03",
+      "checkpoint_hash": "96c7cbe14b475a6d9aa92c17cb3f464ccebfebf6ae929952931094dc7ebeaec3",
+      "author_cache_key": "2aee65ad104e20db56c06f78182dec33f29ec480bb6002237d4e8313afeea46f",
+      "review_cache_key": "9ccdc3330743f90a9fd137637cf02421a239cfea3d8e9d4d8a82474f2fc9e707",
+      "behavior_correction_cache_key": null,
+      "replacement": true,
+      "behavior_audit": false,
+      "gold_normalization": true,
+      "gold_normalization_original_hash": "bca277632b806a3b96105c57ece708433cc6428409fde3ce3566129e636ae9e3"
+    },
+    {
+      "job_id": "nc04",
+      "checkpoint_hash": "b7e98ebe7d955070285cb40fb872db3b9e79b8415e39f6109732f00e9582fbb5",
+      "author_cache_key": "587a3f9092fd4d126b677cb63e50c1e002b36337ee3e7019a1de311e2af0115b",
+      "review_cache_key": "11fe27db81009c42bb02e485214346706b87601e3c1839e9d172d33420e83549",
+      "behavior_correction_cache_key": null,
+      "replacement": true,
+      "behavior_audit": false,
+      "gold_normalization": true,
+      "gold_normalization_original_hash": "dd91f032be5e1284cedacc45813bbc3721823741c22f4b52fd56c97461ca497c"
+    },
+    {
+      "job_id": "nc05",
+      "checkpoint_hash": "56b5be5db55c57d5c546d72bc34aa90626d1003c1bbccaea6a3aa70ed8c62cf5",
+      "author_cache_key": "1c1d0e9f7186a7f69389495dacc216487c6c2a6c8ed77f3dbe41eeb853d834c1",
+      "review_cache_key": "9c8ac9f2db421ae89afe2d6b818a1b68d65dda245b7e1f42ed6dbfa711c77a55",
+      "behavior_correction_cache_key": null,
+      "replacement": true,
+      "behavior_audit": false,
+      "gold_normalization": true,
+      "gold_normalization_original_hash": "9147928415a449e29cf332cbc827ca879a8180de1d8c03bce15b3b63ec7037e1"
+    }
+  ],
+  "cached_authoring_records": 219,
+  "no_API_calls": true,
+  "no_method_answers_or_scores_read": true,
+  "human_reviewed": false,
+  "scope": "Authoring provenance and literal/source geometry; no certification of grader quality",
+  "verified_at": "2026-10-04T05:23:11.618925+00:00"
+}

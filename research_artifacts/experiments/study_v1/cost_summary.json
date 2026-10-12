@@ -1,0 +1,9 @@
+{
+  "batch": "preparation-v1",
+  "completed_cost_usd": 2.94817009495,
+  "retained_reservations_usd": 2.588116,
+  "preparation_cost_usd": 1.35533430495,
+  "experiment_api_cost_usd": 1.16637439,
+  "grading_cost_usd": 0.4264614,
+  "includes_failed_validation_calls": true
+}

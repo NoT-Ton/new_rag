@@ -1,0 +1,3107 @@
+[
+  {
+    "question_id": "s001-t1",
+    "original_category": "definition",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ความมั่นคง หรือความสม่ำเสมอของผลการวัด",
+    "effective_reference_answer": "ความมั่นคง หรือความสม่ำเสมอของผลการวัด",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s002-t1",
+    "original_category": "definition",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ปัญหาการวิจัย หมายถึง ขั้นตอนแรกของการวิจัยที่ผู้วิจัยจะต้องนิยามเพื่อมุ่งสู่การศึกษาหรือค้นหาข้อเท็จจริงในกระบวนการ การวิจัยในขั้นต่อไป เพื่อให้สามารถทำวิจัยได้ลุล่วงและสมบูรณ์ โดยเริ่มต้นจากการวางกรอบหรือขอบเขตของปัญหาและสรุปด้วยการกำหนดปัญหาของการวิจัย ซึ่งกระบวนการนี้ต้องอยู่บนพื้นฐานของการค้นคว้าและการวิเคราะห์เอกสารและงานวิจัยที่เกี่ยวข้องอย่างรัดกุมและกว้างขวาง",
+    "effective_reference_answer": "ปัญหาการวิจัย หมายถึง ขั้นตอนแรกของการวิจัยที่ผู้วิจัยจะต้องนิยามเพื่อมุ่งสู่การศึกษาหรือค้นหาข้อเท็จจริงในกระบวนการ การวิจัยในขั้นต่อไป เพื่อให้สามารถทำวิจัยได้ลุล่วงและสมบูรณ์ โดยเริ่มต้นจากการวางกรอบหรือขอบเขตของปัญหาและสรุปด้วยการกำหนดปัญหาของการวิจัย ซึ่งกระบวนการนี้ต้องอยู่บนพื้นฐานของการค้นคว้าและการวิเคราะห์เอกสารและงานวิจัยที่เกี่ยวข้องอย่างรัดกุมและกว้างขวาง",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s003-t1",
+    "original_category": "definition",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "บทเรียนคอมพิวเตอร์ช่วยสอนระบบมัลติมีเดีย (MMCAI) คือ บทเรียนคอมพิวเตอร์ช่วยสอนระบบมัลติมีเดีย วิชาเครือข่ายคอมพิวเตอร์เบื้องต้น สำหรับนักศึกษาระดับประกาศนียบัตรวิชาชีพชั้นสูง (ปวส.) ตามหลักสูตรสถาบันเทคโนโลยีราชมงคล ซึ่งถูกพัฒนาขึ้นเพื่อแก้ปัญหาการสอนที่เนื้อหาอธิบายให้เห็นภาพได้ยากและสื่อไม่ได้ตอบกับผู้เรียน",
+    "effective_reference_answer": "บทเรียนคอมพิวเตอร์ช่วยสอนระบบมัลติมีเดีย (MMCAI) คือ บทเรียนคอมพิวเตอร์ช่วยสอนระบบมัลติมีเดีย วิชาเครือข่ายคอมพิวเตอร์เบื้องต้น สำหรับนักศึกษาระดับประกาศนียบัตรวิชาชีพชั้นสูง (ปวส.) ตามหลักสูตรสถาบันเทคโนโลยีราชมงคล ซึ่งถูกพัฒนาขึ้นเพื่อแก้ปัญหาการสอนที่เนื้อหาอธิบายให้เห็นภาพได้ยากและสื่อไม่ได้ตอบกับผู้เรียน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s004-t1",
+    "original_category": "definition",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "คะแนนมาตรฐาน z คือการแปลงคะแนนดิบให้อยู่ในรูปที่มีค่าเฉลี่ยเป็น 0 และส่วนเบี่ยงเบนมาตรฐานเป็น 1 ซึ่งสูตรคือ (X - Mean) / SD ค่า z ติดลบแสดงว่าคะแนนต่ำกว่าค่าเฉลี่ย ส่วนค่า z บวกแสดงว่าคะแนนสูงกว่าค่าเฉลี่ย",
+    "effective_reference_answer": "คะแนนมาตรฐาน z คือการแปลงคะแนนดิบให้อยู่ในรูปที่มีค่าเฉลี่ยเป็น 0 และส่วนเบี่ยงเบนมาตรฐานเป็น 1 ซึ่งสูตรคือ (X - Mean) / SD ค่า z ติดลบแสดงว่าคะแนนต่ำกว่าค่าเฉลี่ย ส่วนค่า z บวกแสดงว่าคะแนนสูงกว่าค่าเฉลี่ย",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s005-t1",
+    "original_category": "definition",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "มาตราการวัดอันตรภาคเป็นมาตราการวัดที่มีระดับการวัดที่สูงกว่าสองมาตราข้างต้น โดยการกําหนดค่าตัวเลขให้มีช่วงห่างเท่ากัน เท่า ๆ กัน ซึ่งสามารถนําตัวเลขมาเปรียบเทียบกันได้ว่ามีปริมาณมากน้อยเท่าใด แต่ไม่สามารถบอกได้ว่าเป็นที่เท่าของกันและกัน เนื่องจากมาตราวัดระดับนี้ไม่มีศูนย์แท้ (0) มีแต่ศูนย์สมมติ (Arbitrary Zero)",
+    "effective_reference_answer": "มาตราการวัดอันตรภาคเป็นมาตราการวัดที่มีระดับการวัดที่สูงกว่าสองมาตราข้างต้น โดยการกําหนดค่าตัวเลขให้มีช่วงห่างเท่ากัน เท่า ๆ กัน ซึ่งสามารถนําตัวเลขมาเปรียบเทียบกันได้ว่ามีปริมาณมากน้อยเท่าใด แต่ไม่สามารถบอกได้ว่าเป็นที่เท่าของกันและกัน เนื่องจากมาตราวัดระดับนี้ไม่มีศูนย์แท้ (0) มีแต่ศูนย์สมมติ (Arbitrary Zero)",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s006-t1",
+    "original_category": "definition",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "การทดสอบสมมติฐานแบบสองทาง (Two-Tailed Test) หรือแบบสองด้าน (Two-Sided Test) ใช้ในกรณีที่กำหนดสมมติฐานตรงข้าม (H1) เป็นแบบไม่มีทิศทาง ซึ่งจะใช้กับสมมติฐานที่ผู้วิจัยเกิดความไม่แน่ใจในผลของการวิจัย โดยจะใช้คำว่าแตกต่างหรือไม่แตกต่าง ระบุไว้ในสมมติฐานการวิจัย",
+    "effective_reference_answer": "การทดสอบสมมติฐานแบบสองทาง (Two-Tailed Test) หรือแบบสองด้าน (Two-Sided Test) ใช้ในกรณีที่กำหนดสมมติฐานตรงข้าม (H1) เป็นแบบไม่มีทิศทาง ซึ่งจะใช้กับสมมติฐานที่ผู้วิจัยเกิดความไม่แน่ใจในผลของการวิจัย โดยจะใช้คำว่าแตกต่างหรือไม่แตกต่าง ระบุไว้ในสมมติฐานการวิจัย",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s007-t1",
+    "original_category": "definition",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "โครงร่างการวิจัยคือ แผนหรือโครงสร้างที่กำหนดรายละเอียดของงานวิจัยทั้งหมด ซึ่งรวมถึงประเด็นหลัก ๆ ก่อนเข้าสู่รายละเอียดของข้อมูลแต่ละประเด็นพร้อมอ้างอิงแหล่งที่มาตามรูปแบบของกรอบอ้างอิงเอกสาร ตามที่องค์กรหรือสถานศึกษานั้น ๆ กำหนด โดยมีรายละเอียดอย่างสมบูรณ์และเพียงพอ รวมบริบทหรือสังเกตว่าเห็นจากแหล่งข้อมูลต่าง ๆ ทั้งภาษาไทยและภาษาอังกฤษ เพื่อให้เป็นข้อมูลสนับสนุนประเด็นปัญหาของการวิจัยครั้งนี้",
+    "effective_reference_answer": "โครงร่างการวิจัยคือ แผนหรือโครงสร้างที่กำหนดรายละเอียดของงานวิจัยทั้งหมด ซึ่งรวมถึงประเด็นหลัก ๆ ก่อนเข้าสู่รายละเอียดของข้อมูลแต่ละประเด็นพร้อมอ้างอิงแหล่งที่มาตามรูปแบบของกรอบอ้างอิงเอกสาร ตามที่องค์กรหรือสถานศึกษานั้น ๆ กำหนด โดยมีรายละเอียดอย่างสมบูรณ์และเพียงพอ รวมบริบทหรือสังเกตว่าเห็นจากแหล่งข้อมูลต่าง ๆ ทั้งภาษาไทยและภาษาอังกฤษ เพื่อให้เป็นข้อมูลสนับสนุนประเด็นปัญหาของการวิจัยครั้งนี้",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s008-t1",
+    "original_category": "definition",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "การวิจัยเชิงทดลอง เป็นการวิจัยที่จัดกระทํากับตัวแปรอิสระหรือตัวแปรต้นแล้วศึกษาผลที่เกิดขึ้นกับตัวแปรตาม อันเป็นผลมาจากการที่พิจารณาตัวแปรอิสระหรือตัวแปรต้น โดยเปรียบเทียบกับกลุ่มที่ไม่ได้จัดกระทํา มีการควบคุมตัวแปรที่อาจส่งผลให้ได้ผลลัพธ์ที่ได้จากการทดลองเป็นผลมาจากตัวแปรอิสระหรือตัวแปรต้นที่ได้จากการกระทำอย่างแท้จริง",
+    "effective_reference_answer": "การวิจัยเชิงทดลอง เป็นการวิจัยที่จัดกระทํากับตัวแปรอิสระหรือตัวแปรต้นแล้วศึกษาผลที่เกิดขึ้นกับตัวแปรตาม อันเป็นผลมาจากการที่พิจารณาตัวแปรอิสระหรือตัวแปรต้น โดยเปรียบเทียบกับกลุ่มที่ไม่ได้จัดกระทํา มีการควบคุมตัวแปรที่อาจส่งผลให้ได้ผลลัพธ์ที่ได้จากการทดลองเป็นผลมาจากตัวแปรอิสระหรือตัวแปรต้นที่ได้จากการกระทำอย่างแท้จริง",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s009-t1",
+    "original_category": "definition",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ความหมายของตัวแปรที่มีการนิยามไว้ในการวิจัย มักจะเป็นข้อความที่อธิบายถึงคุณลักษณะของสิ่งต่าง ๆ ในเชิงที่บุคคลสามารถสังเกตเห็นได้ วัดได้ หรือประเมินผลได้",
+    "effective_reference_answer": "ความหมายของตัวแปรที่มีการนิยามไว้ในการวิจัย มักจะเป็นข้อความที่อธิบายถึงคุณลักษณะของสิ่งต่าง ๆ ในเชิงที่บุคคลสามารถสังเกตเห็นได้ วัดได้ หรือประเมินผลได้",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s010-t1",
+    "original_category": "definition",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "การสำรวจสถานศึกษา คือ การวิจัยเพื่อรวบรวมข้อมูลพื้นฐานจากประชากรที่เกี่ยวข้องโดยใช้เครื่องมือต่าง ๆ ในการวิจัย หลังจากนั้นจึงนำข้อมูลไปวิเคราะห์และแปลความ เพื่อใช้ประกอบการตัดสินใจ การแก้ปัญหา หรือการวางแผน",
+    "effective_reference_answer": "การสำรวจสถานศึกษา คือ การวิจัยเพื่อรวบรวมข้อมูลพื้นฐานจากประชากรที่เกี่ยวข้องโดยใช้เครื่องมือต่าง ๆ ในการวิจัย หลังจากนั้นจึงนำข้อมูลไปวิเคราะห์และแปลความ เพื่อใช้ประกอบการตัดสินใจ การแก้ปัญหา หรือการวางแผน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s011-t1",
+    "original_category": "definition",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ตัวแปรอิสระหรือตัวแปรต้นเป็นตัวแปรที่ผู้วิจัยกําหนดขึ้น เพื่อจะทําการทดลองที่กําลังศึกษาอยู่ให้ตัวแปรที่เกิดการเปลี่ยนแปลง จึงเรียกอีกอย่างหนึ่งว่า ตัวแปรทดลอง (Experimental Variable)",
+    "effective_reference_answer": "ตัวแปรอิสระหรือตัวแปรต้นเป็นตัวแปรที่ผู้วิจัยกําหนดขึ้น เพื่อจะทําการทดลองที่กําลังศึกษาอยู่ให้ตัวแปรที่เกิดการเปลี่ยนแปลง จึงเรียกอีกอย่างหนึ่งว่า ตัวแปรทดลอง (Experimental Variable)",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s012-t1",
+    "original_category": "definition",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ค่า t ที่คำนวณจากข้อมูลตัวอย่างเพื่อเปรียบเทียบกับค่า t จากตาราง โดยใช้สูตร t = (X̄₁ - X̄₂ - d₀) / √(Sₚ²[1/n₁ + 1/n₂])",
+    "effective_reference_answer": "ค่า t ที่คำนวณจากข้อมูลตัวอย่างเพื่อเปรียบเทียบกับค่า t จากตาราง โดยใช้สูตร t = (X̄₁ - X̄₂ - d₀) / √(Sₚ²[1/n₁ + 1/n₂])",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s013-t1",
+    "original_category": "definition",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "มัธยมเลขคณิต (Arithmetic Mean) หรือค่าเฉลี่ย (Mean) หมายถึง ค่ากลางของข้อมูลที่เกิดจากผลรวมของข้อมูลที่ได้จากการวัด หารด้วยจำนวนข้อมูลทั้งหมด",
+    "effective_reference_answer": "มัธยมเลขคณิต (Arithmetic Mean) หรือค่าเฉลี่ย (Mean) หมายถึง ค่ากลางของข้อมูลที่เกิดจากผลรวมของข้อมูลที่ได้จากการวัด หารด้วยจำนวนข้อมูลทั้งหมด",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s014-t1",
+    "original_category": "definition",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": true,
+    "reference_answer_changed": true,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "การเชื่อมโยงกับประเด็นปัญหา คือ การศึกษาเอกสารและงานวิจัยที่เกี่ยวข้องเพื่อช่วยให้ผู้วิจัยพัฒนาไปสู่การตัดสินใจยืนยันประเด็นสำคัญในการวิจัย โดยกำหนดกรอบแนวความคิดและกระบวนการวิจัยให้เด่นชัดและรัดกุมขึ้น",
+    "effective_reference_answer": "การเชื่อมโยงกับประเด็นปัญหา คือ การศึกษาเอกสารและงานวิจัยที่เกี่ยวข้องเพื่อช่วยให้ผู้วิจัยพัฒนามุ่งไปสู่การตัดสินใจยืนยันประเด็นสำคัญในการวิจัย โดยกำหนดกรอบแนวความคิดและกระบวนการวิจัยให้เด่นชัดและรัดกุมขึ้น",
+    "reference_resolution": {
+      "version": "source-only-reference-resolution-v2.1",
+      "input_hash": "fcb7615e6d61fb8d0d03add405078f158087c6ed4a64f70be4274e75b2a3b21e",
+      "initial_audit_hash": "842bd63930b82b957f4cd853b83331e1a92317f968fc132ff8bad9dd9314165b",
+      "status": "corrected",
+      "reason": "The reference answer contains a transcription error in the corpus ('พัฒนาผู้ไปสู่') which is semantically incoherent. The independently confirmed PDF literal source provides the accurate phrase 'พัฒนามุ่งไปสู่', which is grammatically and contextually correct. The corrected reference answer must reflect this verified text. The original reference answer is therefore invalid and must be replaced with the corrected version based on the confirmed PDF evidence. The supporting evidence includes the literal quote from the PDF source and relevant corpus units for context, but the corrected answer is derived solely from the verified PDF text.",
+      "supporting_evidence": [
+        {
+          "unit_id": "pdf:7e0d93c9285666b5.p0021:1669cf8aadee:0",
+          "quotes": [
+            "การศึกษาเอกสารและงานวิจัยที่เกี่ยวข้องจะช่วยให้ผู้วิจัยพัฒนามุ่งไปสู่การตัดสินใจยืนยันประเด็นสำคัญในการวิจัย โดยกำหนดกรอบแนวความคิดและกระบวนการวิจัยให้เด่นชัดและรัดกุมขึ้น"
+          ]
+        },
+        {
+          "unit_id": "7e0d93c9285666b5.p0021.1",
+          "quotes": [
+            "ด้านการเชื่อมโยงกับประเด็นปัญหา การศึกษาเอกสารและงานวิจัยที่เกี่ยวข้องจะช่วยให้ผู้วิจัยพัฒนาผู้ไปสู่การตัดสินใจยืนยันประเด็นสำคัญในการวิจัย โดยกำหนดกรอบแนวความคิดและกระบวนการวิจัยให้เด่นชัดและรัดกุมขึ้น"
+          ]
+        },
+        {
+          "unit_id": "7e0d93c9285666b5.p0021.1",
+          "quotes": [
+            "ยิ่งศึกษาเอกสารและงานวิจัยที่เกี่ยวข้องมากขึ้นเท่าใด ก็จะช่วยให้พิจารณาปัญหาของการวิจัยได้ง่ายขึ้นเท่านั้น"
+          ]
+        },
+        {
+          "unit_id": "7e0d93c9285666b5.p0021.6",
+          "quotes": [
+            "หลังจากศึกษาค้นคว้าข้อมูลแล้ว ขั้นต่อไปจะต้องตัดสินใจเลือกเอกสาร ทฤษฎี แนวคิด และงานวิจัยที่เกี่ยวข้อง โดยพิจารณาเลือกข้อมูลให้ตรงกับประเด็นปัญหาของการวิจัยที่ดำเนินการอยู่ ผู้วิจัย ให้มากที่สุด โดยจะต้องค้นหาคำตอบให้ได้ว่าเพราะเหตุใดจึงเลือกข้อมูลเหล่านั้นมาสนับสนุนการวิจัย และข้อมูลเหล่านั้นมีความสำคัญอย่างไร"
+          ]
+        },
+        {
+          "unit_id": "7e0d93c9285666b5.p0021.7",
+          "quotes": [
+            "การนำเสนอข้อมูลที่ได้จากการศึกษาค้นคว้า การเรียบเรียงข้อมูลที่ได้จากการศึกษาค้นคว้าและนำเสนอเพื่อใช้เป็นข้อมูลสนับสนุนการวิจัยเป็นขั้นตอนท้ายที่มีความสำคัญ ผู้วิจัย ควรเสนอกรอบแนวความคิดกว้าง ๆ ของเอกสารและงานวิจัยที่เกี่ยวข้องในลำดับแรก โดย นำเสนอเป็นหัวข้อ ๆ แต่ละประเด็นที่สอดคล้องตามปัญหาของการวิจัย เพื่อถ่ายทอดทฤษฎี"
+          ]
+        },
+        {
+          "unit_id": "5a14947d49a5b128.p0003.1",
+          "quotes": [
+            "ก็ตาม จะเป็นการนำเสนอความเป็นมาของประเด็นปัญหาของการวิจัยที่ระบุถึงเหตุผลหรือความ จำเป็นที่ต้องทำวิจัยในหัวข้องดังกล่าว หลักการเขียนจะมุ่งเน้นความพยายามที่ต้องการ ศึกษา ในประเด็นต่าง ๆ เพื่อให้ได้แนวคิด ทฤษฎี วิธีการ หรือองค์ความรู้ใหม่ ๆ ไปใช้ในการ แก้ปัญหา โดยจะต้องเขียนให้ชัดเจนและครอบคลุมปัญหาของการวิจัย ที่จะศึกษาว่ามีประเด็น อะไรและมีความสำคัญอย่างไร เหตุใดจึงต้องทำวิจัยเรื่องดังกล่าว พร้อมทั้งระบุแหล่งที่มาของ ปัญหาต่าง ๆ ที่ยกขึ้นมาด้วย"
+          ]
+        },
+        {
+          "unit_id": "5a14947d49a5b128.p0011.5",
+          "quotes": [
+            "5.4 การเปรียบเทียบเอกสารที่เกี่ยวข้อง ระบุแนวคิดทฤษฎีและผลงานวิจัยที่เกี่ยวข้องโดยให้สรุปแต่ละหัวข้อ ลงสู่ตัวแปร นิยามปัญหาวิจัย หรือสมมติฐานในการวิจัยที่จะทำต่อไป"
+          ]
+        },
+        {
+          "unit_id": "5a14947d49a5b128.p0011.6",
+          "quotes": [
+            "5.5 ตัวแปรและนิยามปัญหาวิจัย ให้ระบุตัวแปรต่าง ๆ ที่จะใช้พร้อมทั้งให้นิยามปัญหาวิจัยของตัวแปรที่สำคัญในการวิจัย"
+          ]
+        },
+        {
+          "unit_id": "5a14947d49a5b128.p0011.7",
+          "quotes": [
+            "5.6 สมมติฐาน ให้ระบุคำทำนายหรือคาดการณ์ผลการวิจัยแต่ละส่วนที่ต้องกับวัตถุประสงค์ของการวิจัยและมีพื้นฐานจากการเปรียบเทียบเอกสาร"
+          ]
+        },
+        {
+          "unit_id": "7e0d93c9285666b5.p0011.6",
+          "quotes": [
+            "2. ควรตั้งหัวข้อการวิจัยให้ตรงกับประเด็นของปัญหา (Keyword) ชิ้นต้น เมื่ออ่านแล้วสามารถทราบความหมายได้ทันทีว่าเป็นการวิจัยเกี่ยวกับปัญหาใด ไม่ควรตั้งหัวข้อการวิจัยที่อ่านแล้วสามารถตีความได้หลายทาง นอกจากนี้ยังไม่ควรใช้ข้อความที่สื่อความหมายว่าเป็นเรื่องที่มีความสำคัญมากเกินความจริง"
+          ]
+        }
+      ],
+      "needs_review": false,
+      "source_references": [
+        {
+          "unit_id": "5a14947d49a5b128.p0003.1",
+          "filename": "9 โครงร่างการวิจัย.pdf",
+          "pdf_page": 3,
+          "printed_page": "219"
+        },
+        {
+          "unit_id": "5a14947d49a5b128.p0011.5",
+          "filename": "9 โครงร่างการวิจัย.pdf",
+          "pdf_page": 11,
+          "printed_page": "227"
+        },
+        {
+          "unit_id": "5a14947d49a5b128.p0011.6",
+          "filename": "9 โครงร่างการวิจัย.pdf",
+          "pdf_page": 11,
+          "printed_page": "227"
+        },
+        {
+          "unit_id": "5a14947d49a5b128.p0011.7",
+          "filename": "9 โครงร่างการวิจัย.pdf",
+          "pdf_page": 11,
+          "printed_page": "227"
+        },
+        {
+          "unit_id": "7e0d93c9285666b5.p0011.6",
+          "filename": "2 ปัญหาการวิจัยและสมมติฐานการวิจัย.pdf",
+          "pdf_page": 11,
+          "printed_page": "37"
+        },
+        {
+          "unit_id": "7e0d93c9285666b5.p0021.1",
+          "filename": "2 ปัญหาการวิจัยและสมมติฐานการวิจัย.pdf",
+          "pdf_page": 21,
+          "printed_page": "47"
+        },
+        {
+          "unit_id": "7e0d93c9285666b5.p0021.6",
+          "filename": "2 ปัญหาการวิจัยและสมมติฐานการวิจัย.pdf",
+          "pdf_page": 21,
+          "printed_page": "47"
+        },
+        {
+          "unit_id": "7e0d93c9285666b5.p0021.7",
+          "filename": "2 ปัญหาการวิจัยและสมมติฐานการวิจัย.pdf",
+          "pdf_page": 21,
+          "printed_page": "47"
+        }
+      ],
+      "human_reviewed": false
+    },
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s015-t1",
+    "original_category": "definition",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ตัวแปรอิสระหรือตัวแปรต้น หมายถึง ตัวแปรที่คาดว่าเป็นต้นเหตุหรือสาเหตุที่ส่งผลให้ตัวแปรอื่น ๆ เกิดการเปลี่ยนแปลง บางครั้งจึงเรียกว่า ตัวแปรการทดลอง (Experimental Variable) ใช้ตัวอย่าง X",
+    "effective_reference_answer": "ตัวแปรอิสระหรือตัวแปรต้น หมายถึง ตัวแปรที่คาดว่าเป็นต้นเหตุหรือสาเหตุที่ส่งผลให้ตัวแปรอื่น ๆ เกิดการเปลี่ยนแปลง บางครั้งจึงเรียกว่า ตัวแปรการทดลอง (Experimental Variable) ใช้ตัวอย่าง X",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s016-t1",
+    "original_category": "term",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "การสังเกต คือ การศึกษาเหตุการณ์หรือพฤติกรรมต่าง ๆ ที่เกิดขึ้น พร้อมทั้งบันทึกพฤติกรรมที่เกิดขึ้น ในสภาพเป็นจริง",
+    "effective_reference_answer": "การสังเกต คือ การศึกษาเหตุการณ์หรือพฤติกรรมต่าง ๆ ที่เกิดขึ้น พร้อมทั้งบันทึกพฤติกรรมที่เกิดขึ้น ในสภาพเป็นจริง",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s017-t1",
+    "original_category": "term",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "บทเรียนคอมพิวเตอร์ เป็นสื่ออิเล็กทรอนิกส์ที่เข้ามามีบทบาทต่อการเรียนการสอนในปัจจุบัน อย่างมาก จนอาจกล่าวได้ว่าไม่มีสื่อนิเทศใดในสังคมสารสนเทศเช่นนี้ที่ได้รับความนิยมต่อการ",
+    "effective_reference_answer": "บทเรียนคอมพิวเตอร์ เป็นสื่ออิเล็กทรอนิกส์ที่เข้ามามีบทบาทต่อการเรียนการสอนในปัจจุบัน อย่างมาก จนอาจกล่าวได้ว่าไม่มีสื่อนิเทศใดในสังคมสารสนเทศเช่นนี้ที่ได้รับความนิยมต่อการ",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s018-t1",
+    "original_category": "term",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "การทำงานร่วมกับผู้อื่น ความรู้ความคิด การแสวงหาความรู้ จิตสำนึกสาธารณะและการแก้ปัญหา",
+    "effective_reference_answer": "การทำงานร่วมกับผู้อื่น ความรู้ความคิด การแสวงหาความรู้ จิตสำนึกสาธารณะและการแก้ปัญหา",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s019-t1",
+    "original_category": "term",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": true,
+    "reference_answer_changed": true,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": true,
+    "original_reference_answer": "การสุ่มตัวอย่างแบบเป็นระบบ (Systematic Random Sampling) เป็นวิธีการสุ่มตัวอย่างที่ เน้นการสุ่มหมายเลขใดหมายเลขหนึ่งแล้วเว้นช่วงระยะห่างที่เท่ากัน จนได้จำนวนกลุ่มตัวอย่าง ครบทามาจานวนที่ต้องการ",
+    "effective_reference_answer": "การสุ่มตัวอย่างแบบเป็นระบบ (Systematic Random Sampling) เป็นวิธีการสุ่มตัวอย่างที่ เน้นการสุ่มหมายเลขใดหมายเลขหนึ่งแล้วเว้นช่วงระยะห่างที่เท่ากัน จนได้จำนวนกลุ่มตัวอย่าง ครบตามจำนวนที่ต้องการ",
+    "reference_resolution": {
+      "version": "independent-source-scope-confirmation-v2.1",
+      "status": "approved",
+      "needs_review": false,
+      "reason": "Minimal correction of garbled reference spelling only. Independent original-image proof explicitly reads จนได้จำนวนกลุ่มตัวอย่างครบตามจำนวนที่ต้องการ. Preserve the sample concept confirmed by the book and leave the original corpus OCR unchanged.",
+      "supporting_evidence": [
+        {
+          "unit_id": "pdf:c44385afad3ccc02.p0008:b83bf2be81a1:0",
+          "quotes": [
+            "การสุ่มตัวอย่างแบบเป็นระบบ (Systematic Random Sampling) เป็นวิธีการสุ่มตัวอย่างที่เน้นการสุ่มหมายเลขใดหมายเลขหนึ่งแล้วเว้นช่วงระยะห่างที่เท่ากัน จนได้จำนวนกลุ่มตัวอย่างครบตามจำนวนที่ต้องการ"
+          ]
+        }
+      ],
+      "source_references": [],
+      "scope_confirmation": {
+        "version": "independent-source-scope-confirmation-v2.1",
+        "status": "approved",
+        "scope_rationale": "Minimal correction of garbled reference spelling only. Independent original-image proof explicitly reads จนได้จำนวนกลุ่มตัวอย่างครบตามจำนวนที่ต้องการ. Preserve the sample concept confirmed by the book and leave the original corpus OCR unchanged.",
+        "proof_record_path": "data/study_v2/scope_confirmations/s019-t1-dfbc638838f1.json",
+        "proof_record_hash": "dfbc638838f1ecf8451b9e2c12115d15488eec7dd8a69053bb26a914c71769dd",
+        "reviewer": "Codex source-only visual AI review, not human",
+        "human_reviewed": false,
+        "blinded_to_method_answers": true,
+        "prior_reference_answer_hash": "891c67d3f776262348788b94c3890011cfc1f037dcf04edeb4cfdd52e47fb8c9",
+        "literal_edits": [
+          {
+            "old": "ท",
+            "new": "ต",
+            "supported_context": "อย่างครบตามจำนวนท"
+          },
+          {
+            "old": "า",
+            "new": "",
+            "supported_context": "างครบตามจำนวนที่"
+          },
+          {
+            "old": "า",
+            "new": "ำ",
+            "supported_context": "งครบตามจำนวนที่ต้"
+          }
+        ]
+      },
+      "prior_machine_resolution_hash": "b68359a2b2d16294a3f1289fbddacb69f3f9983c702c8f6df77176da1a97b9f1",
+      "human_reviewed": false
+    },
+    "answerability_overlay": null,
+    "reference_scope_confirmation": {
+      "version": "independent-source-scope-confirmation-v2.1",
+      "status": "approved",
+      "scope_rationale": "Minimal correction of garbled reference spelling only. Independent original-image proof explicitly reads จนได้จำนวนกลุ่มตัวอย่างครบตามจำนวนที่ต้องการ. Preserve the sample concept confirmed by the book and leave the original corpus OCR unchanged.",
+      "proof_record_path": "data/study_v2/scope_confirmations/s019-t1-dfbc638838f1.json",
+      "proof_record_hash": "dfbc638838f1ecf8451b9e2c12115d15488eec7dd8a69053bb26a914c71769dd",
+      "reviewer": "Codex source-only visual AI review, not human",
+      "human_reviewed": false,
+      "blinded_to_method_answers": true,
+      "prior_reference_answer_hash": "891c67d3f776262348788b94c3890011cfc1f037dcf04edeb4cfdd52e47fb8c9",
+      "literal_edits": [
+        {
+          "old": "ท",
+          "new": "ต",
+          "supported_context": "อย่างครบตามจำนวนท"
+        },
+        {
+          "old": "า",
+          "new": "",
+          "supported_context": "างครบตามจำนวนที่"
+        },
+        {
+          "old": "า",
+          "new": "ำ",
+          "supported_context": "งครบตามจำนวนที่ต้"
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "s020-t1",
+    "original_category": "term",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": true,
+    "reference_answer_changed": true,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": true,
+    "original_reference_answer": "ตัวแปรแทรกซ้อนที่เกิดจากกลุ่มตัวอย่างหรือกลุ่มประชากรที่ใช้ในการทดลอง หมายถึง ลักษณะหรือคุณสมบัติของบุคคลที่อาจส่งผลต่อผลลัพธ์ของการทดลอง แต่ไม่ใช่ตัวแปรหลักที่ผู้วิจัยต้องการศึกษา เช่น เพศ อายุ ความรู้พื้นฐาน ระดับการศึกษา อาชีพ เข้าชาติ บุคลิกภาพ สติปัญญา สภาพครอบครัว และเจตคติ เป็นต้น",
+    "effective_reference_answer": "ตัวแปรแทรกซ้อนที่เกิดจากกลุ่มตัวอย่างหรือกลุ่มประชากรที่ใช้ในการทดลอง หมายถึง ลักษณะหรือคุณสมบัติของบุคคลที่อาจส่งผลต่อผลลัพธ์ของการทดลอง แต่ไม่ใช่ตัวแปรหลักที่ผู้วิจัยต้องการศึกษา เช่น เพศ อายุ ความรู้พื้นฐาน ระดับการศึกษา อาชีพ เชื้อชาติ บุคลิกภาพ สติปัญญา สภาพครอบครัว และเจตคติ เป็นต้น",
+    "reference_resolution": {
+      "version": "independent-source-scope-confirmation-v2.1",
+      "status": "approved",
+      "needs_review": false,
+      "reason": "Minimal correction of one example identifier only. The independently checked original page explicitly lists อาชีพ เชื้อชาติ บุคลิกภาพ. The initial corpus/reference word เข้าชาติ is an OCR error. All other reference meaning, facets and immutable question identity remain unchanged.",
+      "supporting_evidence": [
+        {
+          "unit_id": "pdf:73f313d0e7d86e06.p0003:41eada01f247:0",
+          "quotes": [
+            "3.4.1 เกิดจากกลุ่มตัวอย่างหรือกลุ่มประชากรที่ใช้ในการทดลอง ทำให้เกิดตัวแปรแทรกซ้อนได้มากมาย เช่น เพศ อายุ ความรู้พื้นฐาน ระดับการศึกษา อาชีพ เชื้อชาติ บุคลิกภาพ สติปัญญา สภาพครอบครัว และเจตคติ เป็นต้น"
+          ]
+        }
+      ],
+      "source_references": [],
+      "scope_confirmation": {
+        "version": "independent-source-scope-confirmation-v2.1",
+        "status": "approved",
+        "scope_rationale": "Minimal correction of one example identifier only. The independently checked original page explicitly lists อาชีพ เชื้อชาติ บุคลิกภาพ. The initial corpus/reference word เข้าชาติ is an OCR error. All other reference meaning, facets and immutable question identity remain unchanged.",
+        "proof_record_path": "data/study_v2/scope_confirmations/s020-t1-8293724f56e9.json",
+        "proof_record_hash": "8293724f56e999b3385be6aaec2414034df6f548353ad38aaf1e3c490cf16914",
+        "reviewer": "Codex source-only visual AI review, not human",
+        "human_reviewed": false,
+        "blinded_to_method_answers": true,
+        "prior_reference_answer_hash": "2d9fae731ad7e479a889fa25e36268ff5bc16a67953f89dd7376fb7e13a2fb10",
+        "literal_edits": [
+          {
+            "old": "ข",
+            "new": "ชื",
+            "supported_context": "ษาอาชีพเชื้อชาติบุ"
+          },
+          {
+            "old": "า",
+            "new": "อ",
+            "supported_context": "าชีพเชื้อชาติบุคล"
+          }
+        ]
+      },
+      "prior_machine_resolution_hash": "30cd97e5947530f41a6ca5e3f607d0f89969ef4e1bf4831c76a0e52d527632e3",
+      "human_reviewed": false
+    },
+    "answerability_overlay": null,
+    "reference_scope_confirmation": {
+      "version": "independent-source-scope-confirmation-v2.1",
+      "status": "approved",
+      "scope_rationale": "Minimal correction of one example identifier only. The independently checked original page explicitly lists อาชีพ เชื้อชาติ บุคลิกภาพ. The initial corpus/reference word เข้าชาติ is an OCR error. All other reference meaning, facets and immutable question identity remain unchanged.",
+      "proof_record_path": "data/study_v2/scope_confirmations/s020-t1-8293724f56e9.json",
+      "proof_record_hash": "8293724f56e999b3385be6aaec2414034df6f548353ad38aaf1e3c490cf16914",
+      "reviewer": "Codex source-only visual AI review, not human",
+      "human_reviewed": false,
+      "blinded_to_method_answers": true,
+      "prior_reference_answer_hash": "2d9fae731ad7e479a889fa25e36268ff5bc16a67953f89dd7376fb7e13a2fb10",
+      "literal_edits": [
+        {
+          "old": "ข",
+          "new": "ชื",
+          "supported_context": "ษาอาชีพเชื้อชาติบุ"
+        },
+        {
+          "old": "า",
+          "new": "อ",
+          "supported_context": "าชีพเชื้อชาติบุคล"
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "s021-t1",
+    "original_category": "term",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "โอกาสของตัวแปรที่จะมีค่าเปลี่ยนแปรไปอย่างอิสระเป็นค่าเท่าใดก็ได้",
+    "effective_reference_answer": "โอกาสของตัวแปรที่จะมีค่าเปลี่ยนแปรไปอย่างอิสระเป็นค่าเท่าใดก็ได้",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s022-t1",
+    "original_category": "term",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ประการแรก หมายถึง ข้อมูลในเชิงตัวเลข หรือจํานวนต่าง ๆ ที่ได้มาจากข้อมูลหรือสารสนเทศ เช่น สถิติผู้ใช้โทรศัพท์มือถือ สถิติการส่งออก ไมโครชิฟ สถิติผู้ใช้อินเทอร์เน็ตผ่าน ISP เป็นต้น ส่วนประการที่สองหมายถึง กระบวนการหรือ วิธีการทางวิทยาศาสตร์ในการรวบรวม จัดกลุ่ม ดําเนินการ จัดการ วิเคราะห์ แปลผล สรุปผล และ นําเสนออย่างได้ผลและถูกต้องเกี่ยวกับข้อมูลในเชิงตัวเลขหรือจํานวนต่าง ๆ ที่ได้มาจากข้อมูล หรือสารสนเทศ",
+    "effective_reference_answer": "ประการแรก หมายถึง ข้อมูลในเชิงตัวเลข หรือจํานวนต่าง ๆ ที่ได้มาจากข้อมูลหรือสารสนเทศ เช่น สถิติผู้ใช้โทรศัพท์มือถือ สถิติการส่งออก ไมโครชิฟ สถิติผู้ใช้อินเทอร์เน็ตผ่าน ISP เป็นต้น ส่วนประการที่สองหมายถึง กระบวนการหรือ วิธีการทางวิทยาศาสตร์ในการรวบรวม จัดกลุ่ม ดําเนินการ จัดการ วิเคราะห์ แปลผล สรุปผล และ นําเสนออย่างได้ผลและถูกต้องเกี่ยวกับข้อมูลในเชิงตัวเลขหรือจํานวนต่าง ๆ ที่ได้มาจากข้อมูล หรือสารสนเทศ",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s023-t1",
+    "original_category": "term",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "วงจรชีวิตการพัฒนาซอฟต์แวร์ (Software Development Life Cycle : SDLC) เป็นตัวแบบพื้นฐานในการพัฒนาซอฟต์แวร์หรือโปรแกรมประยุกต์ต่าง ๆ ที่ใช้งานแพร่หลาย เนื่องจากเป็นขั้นตอนที่ครอบคลุมการพัฒนาซอฟต์แวร์ ตั้งแต่การศึกษาความเป็นไปได้จนถึงการบํารุงรักษา",
+    "effective_reference_answer": "วงจรชีวิตการพัฒนาซอฟต์แวร์ (Software Development Life Cycle : SDLC) เป็นตัวแบบพื้นฐานในการพัฒนาซอฟต์แวร์หรือโปรแกรมประยุกต์ต่าง ๆ ที่ใช้งานแพร่หลาย เนื่องจากเป็นขั้นตอนที่ครอบคลุมการพัฒนาซอฟต์แวร์ ตั้งแต่การศึกษาความเป็นไปได้จนถึงการบํารุงรักษา",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s024-t1",
+    "original_category": "term",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ข้อมูลชั้นทุติยภูมิ คือ ข้อมูลที่ไม่ได้เป็นข้อมูลโดยตรงจากผู้ที่อยู่ในเหตุการณ์ดังกล่าว",
+    "effective_reference_answer": "ข้อมูลชั้นทุติยภูมิ คือ ข้อมูลที่ไม่ได้เป็นข้อมูลโดยตรงจากผู้ที่อยู่ในเหตุการณ์ดังกล่าว",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s025-t1",
+    "original_category": "term",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "พิสัยระหว่างควอไทล์ คือ ค่าที่ได้จากการนำควอไทล์ที่ 3 ลบด้วยควอไทล์ที่ 1",
+    "effective_reference_answer": "พิสัยระหว่างควอไทล์ คือ ค่าที่ได้จากการนำควอไทล์ที่ 3 ลบด้วยควอไทล์ที่ 1",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s026-t1",
+    "original_category": "term",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "วงจรชีวิตการพัฒนาซอฟต์แวร์คือ ขั้นตอนที่มีการนําไปใช้ใน การพัฒนาซอฟต์แวร์ทั่ว ๆ ไป",
+    "effective_reference_answer": "วงจรชีวิตการพัฒนาซอฟต์แวร์คือ ขั้นตอนที่มีการนําไปใช้ใน การพัฒนาซอฟต์แวร์ทั่ว ๆ ไป",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s027-t1",
+    "original_category": "term",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "อานาจจำแนกเป็นองค์ประกอบที่สำคัญ ที่ส่งผลต่อคุณภาพของแบบทดสอบหรือแบบสอบถาม โดยเฉพาะแบบทดสอบที่ใช้ในการเรียนการสอน",
+    "effective_reference_answer": "อานาจจำแนกเป็นองค์ประกอบที่สำคัญ ที่ส่งผลต่อคุณภาพของแบบทดสอบหรือแบบสอบถาม โดยเฉพาะแบบทดสอบที่ใช้ในการเรียนการสอน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s028-t1",
+    "original_category": "term",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "เป็นส่วนที่ระบุให้เห็นถึงความคาดหวังของผู้วิจัยที่มีต่อผลการวิจัย โดยการระบุถึงประโยชน์ที่จะนำไปสู่การทำงานหรือการปฏิบัติงาน",
+    "effective_reference_answer": "เป็นส่วนที่ระบุให้เห็นถึงความคาดหวังของผู้วิจัยที่มีต่อผลการวิจัย โดยการระบุถึงประโยชน์ที่จะนำไปสู่การทำงานหรือการปฏิบัติงาน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s029-t1",
+    "original_category": "term",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ค่าความยากง่ายของข้อสอบข้อที่ 1 คือ .46 หรือเท่ากับ 46% ซึ่งสามารถแปลความได้ว่าเป็นข้อสอบที่มีความยากง่ายในเกณฑ์เหมาะสม (มีค่าระหว่าง .20 - .80) สามารถนำไปใช้งานได้",
+    "effective_reference_answer": "ค่าความยากง่ายของข้อสอบข้อที่ 1 คือ .46 หรือเท่ากับ 46% ซึ่งสามารถแปลความได้ว่าเป็นข้อสอบที่มีความยากง่ายในเกณฑ์เหมาะสม (มีค่าระหว่าง .20 - .80) สามารถนำไปใช้งานได้",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s030-t1",
+    "original_category": "term",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "แบบแผนการทดลองแบบ Solomon Four Group Design เป็นการทดลองที่ผนวกแบบแผนการทดลองแบบ Pretest Posttest Control Group Design กับ Posttest-Only Control Group Design เข้าด้วยกัน โดยแบ่งกลุ่มตัวอย่างออกเป็น 4 กลุ่มจำนวนเท่า ๆ กัน ได้แก่ กลุ่มทดลองและกลุ่มควบคุมอย่างละ 2 กลุ่ม โดยใช้วิธีการสุ่มเพื่อกระจายกลุ่มตัวอย่างให้มีโอกาสได้เข้าร่วมในกลุ่มต่าง ๆ อย่างเท่าเทียมกัน และดำเนินการทดลองครั้งเดียวพร้อม ๆ กันตามแบบแผนการทดลองที่แสดงไว้ เพื่อให้เกิดความมั่นใจว่าสามารถควบคุมตัวแปรแทรกซ้อนและปัญหาอื่น ๆ ได้ทั้งหมด โดยมีเฉพาะกลุ่มทดลอง 2 กลุ่มเท่านั้นที่ได้รับการทดลอง ส่วนกลุ่มควบคุมอีก 2 กลุ่ม ไม่ได้ถูกกระทำใด ๆ หลังจากเสร็จสิ้นการดำเนินการทดลองแล้ว จึงทำการวัดหรือการสังเกตผลก่อนสิ้นสุดกระบวนการ แล้วนำผลที่ได้ไปเปรียบเทียบกันภายในกลุ่มหรือเปรียบเทียบกันระหว่างกลุ่มทั้ง 4 ตามสมมติฐานที่ตั้งไว้ ตามแบบแผนการทดลองแบบนี้สามารถดึงสมมติฐานได้หลายข้อ ทำให้ได้ประเด็นของการวิจัยที่หลากหลายมากยิ่งขึ้น",
+    "effective_reference_answer": "แบบแผนการทดลองแบบ Solomon Four Group Design เป็นการทดลองที่ผนวกแบบแผนการทดลองแบบ Pretest Posttest Control Group Design กับ Posttest-Only Control Group Design เข้าด้วยกัน โดยแบ่งกลุ่มตัวอย่างออกเป็น 4 กลุ่มจำนวนเท่า ๆ กัน ได้แก่ กลุ่มทดลองและกลุ่มควบคุมอย่างละ 2 กลุ่ม โดยใช้วิธีการสุ่มเพื่อกระจายกลุ่มตัวอย่างให้มีโอกาสได้เข้าร่วมในกลุ่มต่าง ๆ อย่างเท่าเทียมกัน และดำเนินการทดลองครั้งเดียวพร้อม ๆ กันตามแบบแผนการทดลองที่แสดงไว้ เพื่อให้เกิดความมั่นใจว่าสามารถควบคุมตัวแปรแทรกซ้อนและปัญหาอื่น ๆ ได้ทั้งหมด โดยมีเฉพาะกลุ่มทดลอง 2 กลุ่มเท่านั้นที่ได้รับการทดลอง ส่วนกลุ่มควบคุมอีก 2 กลุ่ม ไม่ได้ถูกกระทำใด ๆ หลังจากเสร็จสิ้นการดำเนินการทดลองแล้ว จึงทำการวัดหรือการสังเกตผลก่อนสิ้นสุดกระบวนการ แล้วนำผลที่ได้ไปเปรียบเทียบกันภายในกลุ่มหรือเปรียบเทียบกันระหว่างกลุ่มทั้ง 4 ตามสมมติฐานที่ตั้งไว้ ตามแบบแผนการทดลองแบบนี้สามารถดึงสมมติฐานได้หลายข้อ ทำให้ได้ประเด็นของการวิจัยที่หลากหลายมากยิ่งขึ้น",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s031-t1",
+    "original_category": "comparison",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": true,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "หางเดียวเรียกว่า One-Tailed Test ใช้เมื่อ H₁ มีทิศทาง ส่วนสองหางเรียกว่า Two-Tailed Test ใช้เมื่อ H₁ ไม่มีทิศทาง",
+    "effective_reference_answer": "หางเดียวเรียกว่า One-Tailed Test ใช้เมื่อ H₁ มีทิศทาง ส่วนสองหางเรียกว่า Two-Tailed Test ใช้เมื่อ H₁ ไม่มีทิศทาง",
+    "reference_resolution": {
+      "version": "source-only-reference-resolution-v2.1",
+      "input_hash": "de413ec0932691ee291c2edd2105bbe407a5f461a801047805c53936c198f373",
+      "initial_audit_hash": "b403529fc01fc53f5faaf04e726397ef6dc5d843549c948e23b58021da8b0489",
+      "status": "approved",
+      "reason": "The reference answer is semantically supported by the corpus and PDF literal sources. The PDF literal source confirms that 'Negative Two-Tailed' is explicitly written in the text at unit_id 'pdf:140739e95d1afa6e.p0015:d397ab7cd82d:3', and this matches the supplied corpus text. Although 'Negative Two-Tailed' is a clear OCR or transcription error (as it contradicts standard statistical terminology and the context of 'Negative One-Tailed'), the independent visual validation confirms the literal text in the PDF contains this exact phrase. Since the source text itself contains the error and no higher authority corrects it, the reference answer must reflect the actual printed content. The original reference answer correctly identifies 'One-Tailed Test' and 'Two-Tailed Test' with their respective directional conditions, and the error in the PDF does not invalidate the overall correctness of the answer. Therefore, the answer is approved as faithful to the source material.",
+      "supporting_evidence": [
+        {
+          "unit_id": "pdf:140739e95d1afa6e.p0015:d397ab7cd82d:3",
+          "quotes": [
+            "และแบบหางเดียวทางซ้ายมือ (Negative Two-Tailed) เมื่อ H₁ : μ₁ < μ₂"
+          ]
+        },
+        {
+          "unit_id": "140739e95d1afa6e.p0015.b04",
+          "quotes": [
+            "1. การทดสอบสมมติฐานแบบหางเดียว (One-Tailed Test)"
+          ]
+        },
+        {
+          "unit_id": "140739e95d1afa6e.p0015.b05",
+          "quotes": [
+            "2. การทดสอบสมมติฐานแบบสองหาง (Two-Tailed Test)"
+          ]
+        },
+        {
+          "unit_id": "140739e95d1afa6e.p0015.b06",
+          "quotes": [
+            "การทดสอบสมมติฐานแบบหางเดียวกับแบบสองหาง ขึ้นอยู่กับสมมติฐานตรงข้าม (H1) ที่ กําหนดไว้ในสมมติฐานการวิจัย โดยมีเงื่อนไขว่าถ้าสมมติฐานตรงข้ามเป็นแบบมีทิศทาง จะต้อง ทดสอบสมมติฐานเป็นกลาง (H0) แบบหางเดียว แต่ถ้าสมมติฐานตรงข้ามเป็นแบบไม่มีทิศทาง ก็จะต้องทดสอบสมมติฐานเป็นกลาง (H0) แบบสองหาง"
+          ]
+        },
+        {
+          "unit_id": "140739e95d1afa6e.p0015.b08",
+          "quotes": [
+            "การทดสอบสมมติฐานแบบหางเดียว (One-Tailed Test) หรือแบบด้านเดียว (One-Sided Test) ใช้ในกรณีที่กําหนดสมมติฐานตรงข้าม (H1) เป็นแบบมีทิศทาง"
+          ]
+        },
+        {
+          "unit_id": "140739e95d1afa6e.p0015.b06",
+          "quotes": [
+            "การทดสอบสมมติฐานแบบหางเดียวกับแบบสองหาง ขึ้นอยู่กับสมมติฐานตรงข้าม (H1) ที่ กําหนดไว้ในสมมติฐานการวิจัย โดยมีเงื่อนไขว่าถ้าสมมติฐานตรงข้ามเป็นแบบมีทิศทาง จะต้อง ทดสอบสมมติฐานเป็นกลาง (H0) แบบหางเดียว แต่ถ้าสมมติฐานตรงข้ามเป็นแบบไม่มีทิศทาง ก็จะต้องทดสอบสมมติฐานเป็นกลาง (H0) แบบสองหาง"
+          ]
+        },
+        {
+          "unit_id": "140739e95d1afa6e.p0015.b04",
+          "quotes": [
+            "1. การทดสอบสมมติฐานแบบหางเดียว (One-Tailed Test)"
+          ]
+        },
+        {
+          "unit_id": "140739e95d1afa6e.p0015.b05",
+          "quotes": [
+            "2. การทดสอบสมมติฐานแบบสองหาง (Two-Tailed Test)"
+          ]
+        }
+      ],
+      "needs_review": false,
+      "source_references": [
+        {
+          "unit_id": "140739e95d1afa6e.p0015.b04",
+          "filename": "11 การแจกแจงทางสถิติ.pdf",
+          "pdf_page": 15,
+          "printed_page": "293"
+        },
+        {
+          "unit_id": "140739e95d1afa6e.p0015.b05",
+          "filename": "11 การแจกแจงทางสถิติ.pdf",
+          "pdf_page": 15,
+          "printed_page": "293"
+        },
+        {
+          "unit_id": "140739e95d1afa6e.p0015.b06",
+          "filename": "11 การแจกแจงทางสถิติ.pdf",
+          "pdf_page": 15,
+          "printed_page": "293"
+        },
+        {
+          "unit_id": "140739e95d1afa6e.p0015.b08",
+          "filename": "11 การแจกแจงทางสถิติ.pdf",
+          "pdf_page": 15,
+          "printed_page": "293"
+        }
+      ],
+      "human_reviewed": false
+    },
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s032-t1",
+    "original_category": "comparison",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ค่าเฉลี่ยใช้ $\\bar X=\\sum X/N$ โดยตัวหารคือ N ส่วนส่วนเบี่ยงเบนมาตรฐานใช้ $SD=\\sqrt{\\sum(X-\\bar X)^2/(n-1)}$ โดยตัวหารภายในรากคือ n-1",
+    "effective_reference_answer": "ค่าเฉลี่ยใช้ $\\bar X=\\sum X/N$ โดยตัวหารคือ N ส่วนส่วนเบี่ยงเบนมาตรฐานใช้ $SD=\\sqrt{\\sum(X-\\bar X)^2/(n-1)}$ โดยตัวหารภายในรากคือ n-1",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s033-t1",
+    "original_category": "comparison",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "จะต้องใช้สูตร t = (X̄ - μ₀) / (S / √n) และค่าที่ต้องเปรียบเทียบคือ t(α/2, n-1) แทนที่จะเป็น z(α/2)",
+    "effective_reference_answer": "จะต้องใช้สูตร t = (X̄ - μ₀) / (S / √n) และค่าที่ต้องเปรียบเทียบคือ t(α/2, n-1) แทนที่จะเป็น z(α/2)",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s034-t1",
+    "original_category": "comparison",
+    "original_grounding": "mixed",
+    "effective_grounding": "mixed",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "1. ลำดับขั้นตอนหลัก: การวิจัยเชิงทดลองเริ่มจากวิเคราะห์ความต้องการก่อนแล้วจึงกำหนดสมมติฐานเพื่อทดสอบปัญหา ตามด้วยการออกแบบแผนการทดลองหรือสร้างเครื่องมือทดลอง แล้วจึงดำเนินการทดลองกับกลุ่มตัวอย่าง ขั้นตอนสุดท้ายคือวิเคราะห์ผลการทดลองและสรุปผล ซึ่งตรงกับลำดับขั้นตอนของ SDLC ที่เริ่มจาก การศึกษาความเป็นไปได้ ตามด้วย การวิเคราะห์ความต้องการของระบบใหม่ การวิเคราะห์และออกแบบระบบ การพัฒนาระบบ การทดสอบระบบ (Implementation) การทดสอบระบบ (System Testing) และการดูแลรักษาระบบ 2. จุดประสงค์หลัก: ขั้นตอนการวิจัยเชิงทดลองมีจุดประสงค์เพื่อทดสอบสมมติฐานเกี่ยวกับปัญหาที่ตั้งไว้ ในขณะที่ SDLC มีจุดประสงค์เพื่อพัฒนาระบบซอฟต์แวร์อย่างเป็นระบบตั้งแต่เริ่มต้นจนถึงการดูแลรักษา 3. ความแตกต่างในการใช้เครื่องมือทดลอง: การวิจัยเชิงทดลองใช้เครื่องมือทดลอง เช่น ระบบ เครื่องมือ อุปกรณ์ หรือซอฟต์แวร์ ซึ่งเป็นส่วนหนึ่งของแผนการทดลอง ในขณะที่ SDLC ใช้เครื่องมือในการพัฒนา เช่น แผนภาพ แบบฟอร์ม หรือโค้ด ซึ่งเป็นผลลัพธ์ของแต่ละขั้นตอน 4. ความสัมพันธ์ระหว่างการวิเคราะห์ความต้องการกับการทดสอบระบบ: การวิเคราะห์ความต้องการในขั้นตอนการวิจัยเชิงทดลองเป็นพื้นฐานในการกำหนดสมมติฐานที่จะทดสอบ ในขณะที่ใน SDLC การวิเคราะห์ความต้องการของระบบใหม่เป็นจุดเริ่มต้นของการพัฒนาระบบ และมีผลโดยตรงต่อการออกแบบและทดสอบระบบในขั้นตอนถัดไป",
+    "effective_reference_answer": "1. ลำดับขั้นตอนหลัก: การวิจัยเชิงทดลองเริ่มจากวิเคราะห์ความต้องการก่อนแล้วจึงกำหนดสมมติฐานเพื่อทดสอบปัญหา ตามด้วยการออกแบบแผนการทดลองหรือสร้างเครื่องมือทดลอง แล้วจึงดำเนินการทดลองกับกลุ่มตัวอย่าง ขั้นตอนสุดท้ายคือวิเคราะห์ผลการทดลองและสรุปผล ซึ่งตรงกับลำดับขั้นตอนของ SDLC ที่เริ่มจาก การศึกษาความเป็นไปได้ ตามด้วย การวิเคราะห์ความต้องการของระบบใหม่ การวิเคราะห์และออกแบบระบบ การพัฒนาระบบ การทดสอบระบบ (Implementation) การทดสอบระบบ (System Testing) และการดูแลรักษาระบบ 2. จุดประสงค์หลัก: ขั้นตอนการวิจัยเชิงทดลองมีจุดประสงค์เพื่อทดสอบสมมติฐานเกี่ยวกับปัญหาที่ตั้งไว้ ในขณะที่ SDLC มีจุดประสงค์เพื่อพัฒนาระบบซอฟต์แวร์อย่างเป็นระบบตั้งแต่เริ่มต้นจนถึงการดูแลรักษา 3. ความแตกต่างในการใช้เครื่องมือทดลอง: การวิจัยเชิงทดลองใช้เครื่องมือทดลอง เช่น ระบบ เครื่องมือ อุปกรณ์ หรือซอฟต์แวร์ ซึ่งเป็นส่วนหนึ่งของแผนการทดลอง ในขณะที่ SDLC ใช้เครื่องมือในการพัฒนา เช่น แผนภาพ แบบฟอร์ม หรือโค้ด ซึ่งเป็นผลลัพธ์ของแต่ละขั้นตอน 4. ความสัมพันธ์ระหว่างการวิเคราะห์ความต้องการกับการทดสอบระบบ: การวิเคราะห์ความต้องการในขั้นตอนการวิจัยเชิงทดลองเป็นพื้นฐานในการกำหนดสมมติฐานที่จะทดสอบ ในขณะที่ใน SDLC การวิเคราะห์ความต้องการของระบบใหม่เป็นจุดเริ่มต้นของการพัฒนาระบบ และมีผลโดยตรงต่อการออกแบบและทดสอบระบบในขั้นตอนถัดไป",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s035-t1",
+    "original_category": "comparison",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ขั้นที่ 1 คือการเลือกหัวข้อปัญหาที่จะทำการวิจัย เป็นขั้นตอนแรกเพื่อเลือกหัวข้อปัญหาที่น่าสนใจที่สามารถค้นหาคำตอบได้ด้วยการวิจัย ปัญหาการวิจัยที่ได้จะนำไปใช้กำหนดวัตถุประสงค์ กำหนดขอบเขตของงานวิจัย และกำหนดวิธีดำเนินการวิจัยต่อไป ส่วนขั้นที่ 2 คือการศึกษาค้นคว้ารวมความรู้ เป็นการศึกษาความรู้จากเอกสาร วรรณคดี และงานวิจัยที่เกี่ยวข้อง เพื่อให้ทราบพัฒนาการขององค์ความรู้หรือทฤษฎีที่ต่าง ๆ ว่าเป็นมาอย่างไร เคยมีการวิจัยในหัวเรื่องใกล้เคียงมาบ้างหรือไม่ ตัวแปรแทรกซ้อนหรือข้อจำกัดในการวิจัยมีประเด็นใดบ้าง เพื่อหาทางแก้ไขในปัญหาที่จะเกิดขึ้น",
+    "effective_reference_answer": "ขั้นที่ 1 คือการเลือกหัวข้อปัญหาที่จะทำการวิจัย เป็นขั้นตอนแรกเพื่อเลือกหัวข้อปัญหาที่น่าสนใจที่สามารถค้นหาคำตอบได้ด้วยการวิจัย ปัญหาการวิจัยที่ได้จะนำไปใช้กำหนดวัตถุประสงค์ กำหนดขอบเขตของงานวิจัย และกำหนดวิธีดำเนินการวิจัยต่อไป ส่วนขั้นที่ 2 คือการศึกษาค้นคว้ารวมความรู้ เป็นการศึกษาความรู้จากเอกสาร วรรณคดี และงานวิจัยที่เกี่ยวข้อง เพื่อให้ทราบพัฒนาการขององค์ความรู้หรือทฤษฎีที่ต่าง ๆ ว่าเป็นมาอย่างไร เคยมีการวิจัยในหัวเรื่องใกล้เคียงมาบ้างหรือไม่ ตัวแปรแทรกซ้อนหรือข้อจำกัดในการวิจัยมีประเด็นใดบ้าง เพื่อหาทางแก้ไขในปัญหาที่จะเกิดขึ้น",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s036-t1",
+    "original_category": "comparison",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "นามบัญญัติจำแนกเป็นกลุ่มหรือประเภท ตัวเลขไม่มีความหมายเชิงปริมาณ เช่น เพศหรือศาสนา ส่วนเรียงลำดับจัดเป็นกลุ่มและเรียงอันดับได้ แต่ไม่ได้สรุปว่าปริมาณต่างกันเท่าไร เช่น ขนาดใหญ่/กลาง/เล็ก หรือระดับรายได้สูง/ปานกลาง/ต่ำ",
+    "effective_reference_answer": "นามบัญญัติจำแนกเป็นกลุ่มหรือประเภท ตัวเลขไม่มีความหมายเชิงปริมาณ เช่น เพศหรือศาสนา ส่วนเรียงลำดับจัดเป็นกลุ่มและเรียงอันดับได้ แต่ไม่ได้สรุปว่าปริมาณต่างกันเท่าไร เช่น ขนาดใหญ่/กลาง/เล็ก หรือระดับรายได้สูง/ปานกลาง/ต่ำ",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s037-t1",
+    "original_category": "comparison",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ความยากง่ายพิจารณาสัดส่วนผู้ตอบถูกและผิด โดยช่วง .20–.80 ถือว่าเหมาะสม ส่วนอำนาจจำแนกพิจารณาความสามารถแยกกลุ่ม เช่น กลุ่มเก่งกับกลุ่มอ่อน ค่า D เป็นบวกสูงแสดงว่าแยกได้ดี และ D > .40 จัดว่าดีมาก",
+    "effective_reference_answer": "ความยากง่ายพิจารณาสัดส่วนผู้ตอบถูกและผิด โดยช่วง .20–.80 ถือว่าเหมาะสม ส่วนอำนาจจำแนกพิจารณาความสามารถแยกกลุ่ม เช่น กลุ่มเก่งกับกลุ่มอ่อน ค่า D เป็นบวกสูงแสดงว่าแยกได้ดี และ D > .40 จัดว่าดีมาก",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s038-t1",
+    "original_category": "comparison",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "แบบแผน One-Shot Repeated Measured Design ใช้กลุ่มทดลองเพียงกลุ่มเดียวที่ถูกวัดผลซ้ำ 3 ครั้งภายใต้สภาพแวดล้อมเดิม โดยไม่มีกลุ่มควบคุม ซึ่งอาจทำให้สรุปผลได้ไม่ชัดเจน เนื่องจากไม่มีการเปรียบเทียบกับกลุ่มที่ไม่ได้รับการรักษา ขณะที่แบบแผน Randomized Groups Repeated Measures Design มีทั้งกลุ่มทดลอง (ER) และกลุ่มควบคุม (CR) ที่มีจำนวนเท่ากัน และได้มาจากการสุ่มจากกลุ่มที่มีคุณลักษณะเหมือนกัน ทำให้สามารถเปรียบเทียบผลการทดลองได้อย่างมีนัยสำคัญ",
+    "effective_reference_answer": "แบบแผน One-Shot Repeated Measured Design ใช้กลุ่มทดลองเพียงกลุ่มเดียวที่ถูกวัดผลซ้ำ 3 ครั้งภายใต้สภาพแวดล้อมเดิม โดยไม่มีกลุ่มควบคุม ซึ่งอาจทำให้สรุปผลได้ไม่ชัดเจน เนื่องจากไม่มีการเปรียบเทียบกับกลุ่มที่ไม่ได้รับการรักษา ขณะที่แบบแผน Randomized Groups Repeated Measures Design มีทั้งกลุ่มทดลอง (ER) และกลุ่มควบคุม (CR) ที่มีจำนวนเท่ากัน และได้มาจากการสุ่มจากกลุ่มที่มีคุณลักษณะเหมือนกัน ทำให้สามารถเปรียบเทียบผลการทดลองได้อย่างมีนัยสำคัญ",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s039-t1",
+    "original_category": "comparison",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ตัวอย่างทางเดียวกำหนด $H_1:\\mu_1>\\mu_2$ และปฏิเสธ H₀ เมื่อ z มากกว่าหรือเท่ากับ 1.645 ส่วนสองทางกำหนด $H_1:\\mu_1\\ne\\mu_2$ และปฏิเสธ H₀ เมื่อ z มากกว่าหรือเท่ากับ 1.96 หรือน้อยกว่าหรือเท่ากับ -1.96",
+    "effective_reference_answer": "ตัวอย่างทางเดียวกำหนด $H_1:\\mu_1>\\mu_2$ และปฏิเสธ H₀ เมื่อ z มากกว่าหรือเท่ากับ 1.645 ส่วนสองทางกำหนด $H_1:\\mu_1\\ne\\mu_2$ และปฏิเสธ H₀ เมื่อ z มากกว่าหรือเท่ากับ 1.96 หรือน้อยกว่าหรือเท่ากับ -1.96",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s040-t1",
+    "original_category": "comparison",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "การทดสอบซ้ำใช้ฉบับเดียวกันสองครั้งต่างเวลาแล้วหาสหสัมพันธ์ ปัญหาคือการเคยตอบคำถามอาจกระทบค่าสหสัมพันธ์ ส่วนการใช้ข้อสอบเหมือนกันใช้สองฉบับที่มีคุณลักษณะเหมือนกันแล้วหาสหสัมพันธ์ ปัญหาคือจัดหาสองฉบับที่เหมือนกันทุกประการตามเงื่อนไขได้ยาก",
+    "effective_reference_answer": "การทดสอบซ้ำใช้ฉบับเดียวกันสองครั้งต่างเวลาแล้วหาสหสัมพันธ์ ปัญหาคือการเคยตอบคำถามอาจกระทบค่าสหสัมพันธ์ ส่วนการใช้ข้อสอบเหมือนกันใช้สองฉบับที่มีคุณลักษณะเหมือนกันแล้วหาสหสัมพันธ์ ปัญหาคือจัดหาสองฉบับที่เหมือนกันทุกประการตามเงื่อนไขได้ยาก",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s041-t1",
+    "original_category": "comparison",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "การทดสอบซ้ำทำสองครั้งต่างเวลาด้วยฉบับเดียวกัน และหาสหสัมพันธ์ระหว่างคะแนนสองครั้ง ส่วนแบบแบ่งครึ่งทดสอบครั้งเดียวด้วยฉบับเดียว แล้วหาสหสัมพันธ์ระหว่างคะแนนข้อคู่กับข้อคี่",
+    "effective_reference_answer": "การทดสอบซ้ำทำสองครั้งต่างเวลาด้วยฉบับเดียวกัน และหาสหสัมพันธ์ระหว่างคะแนนสองครั้ง ส่วนแบบแบ่งครึ่งทดสอบครั้งเดียวด้วยฉบับเดียว แล้วหาสหสัมพันธ์ระหว่างคะแนนข้อคู่กับข้อคี่",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s042-t1",
+    "original_category": "comparison",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "การสํารวจชุมชนศึกษาหลายประเด็นพร้อมกัน เช่น พัฒนาการของชุมชนจากดิจิทัลปัจจุบัน สถานะทางภูมิศาสตร์และเศรษฐกิจ ประเพณีและวัฒนธรรม การปกครองชุมชน ส่วนการสํารวจประชาชนมุ่งศึกษาความคิดเห็นหรือเจตคติของประชาชนเพียงประเด็นเดียวเท่านั้น",
+    "effective_reference_answer": "การสํารวจชุมชนศึกษาหลายประเด็นพร้อมกัน เช่น พัฒนาการของชุมชนจากดิจิทัลปัจจุบัน สถานะทางภูมิศาสตร์และเศรษฐกิจ ประเพณีและวัฒนธรรม การปกครองชุมชน ส่วนการสํารวจประชาชนมุ่งศึกษาความคิดเห็นหรือเจตคติของประชาชนเพียงประเด็นเดียวเท่านั้น",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s043-t1",
+    "original_category": "comparison",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "Pretest มีค่าเฉลี่ย 78.5, SD 1.286 และ CS .0163 ส่วน Posttest มีค่าเฉลี่ย 82, SD .978 และ CS .0119",
+    "effective_reference_answer": "Pretest มีค่าเฉลี่ย 78.5, SD 1.286 และ CS .0163 ส่วน Posttest มีค่าเฉลี่ย 82, SD .978 และ CS .0119",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s044-t1",
+    "original_category": "comparison",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "การสุ่มตัวอย่างแบบแบ่งชั้นชนิดสัดส่วนใช้เมื่อประชากรมีขนาดไม่เท่ากันในแต่ละชั้น ต้องคัดเลือกตัวอย่างจากแต่ละชั้นตามสัดส่วนที่มีอยู่จริง เช่น อัตราส่วน 4:3:2 การสุ่มตัวอย่างแบบกลุ่ม (Cluster Sampling) ใช้เมื่อประชากรถูกแบ่งเป็นกลุ่มย่อยที่มีลักษณะคล้ายกัน และเลือกกลุ่มตัวอย่างทั้งกลุ่ม ไม่ใช่เลือกสมาชิกจากทุกกลุ่ม",
+    "effective_reference_answer": "การสุ่มตัวอย่างแบบแบ่งชั้นชนิดสัดส่วนใช้เมื่อประชากรมีขนาดไม่เท่ากันในแต่ละชั้น ต้องคัดเลือกตัวอย่างจากแต่ละชั้นตามสัดส่วนที่มีอยู่จริง เช่น อัตราส่วน 4:3:2 การสุ่มตัวอย่างแบบกลุ่ม (Cluster Sampling) ใช้เมื่อประชากรถูกแบ่งเป็นกลุ่มย่อยที่มีลักษณะคล้ายกัน และเลือกกลุ่มตัวอย่างทั้งกลุ่ม ไม่ใช่เลือกสมาชิกจากทุกกลุ่ม",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s045-t1",
+    "original_category": "comparison",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "เทคโนโลยีสารสนเทศมีประโยชน์ต่อการจัดการทรัพยากรธรรมชาติโดยการใช้ข้อมูลภาพถ่ายดาวเทียม การติดตามข้อมูลสภาพอากาศ การพยากรณ์อากาศ การจำลองรูปแบบสภาวะสิ่งแวดล้อมเพื่อปรับปรุงแก้ไข การเก็บรวบรวมข้อมูลคุณภาพของน้ำในแม่น้ำ การตรวจวัดมลภาวะ ตลอดจนการใช้ระบบการตรวจวัดระยะไกล ซึ่งมีความจำเป็นอย่างยิ่งต่อการป้องกันและดูแลระบบสิ่งแวดล้อม เนื่องจากสภาวะของโลกได้เปลี่ยนไป ส่วนในด้านการพัฒนาองค์ความรู้ใหม่ จำเป็นต้องใช้ข้อมูลพิวเตอร์และโปรแกรมคอมพิวเตอร์ในการออกแบบและสร้างสรรค์ รวมทั้งการทดลองใช้และจำลองสถานการณ์ต่าง ๆ เพื่อการศึกษาวิจัยให้เห็นผลเป็นรูปธรรม ซึ่งเป็นสิ่งที่มีความจำเป็นอย่างยิ่งต่อการพัฒนาประเทศให้ทัดเทียมกับนานาประเทศ",
+    "effective_reference_answer": "เทคโนโลยีสารสนเทศมีประโยชน์ต่อการจัดการทรัพยากรธรรมชาติโดยการใช้ข้อมูลภาพถ่ายดาวเทียม การติดตามข้อมูลสภาพอากาศ การพยากรณ์อากาศ การจำลองรูปแบบสภาวะสิ่งแวดล้อมเพื่อปรับปรุงแก้ไข การเก็บรวบรวมข้อมูลคุณภาพของน้ำในแม่น้ำ การตรวจวัดมลภาวะ ตลอดจนการใช้ระบบการตรวจวัดระยะไกล ซึ่งมีความจำเป็นอย่างยิ่งต่อการป้องกันและดูแลระบบสิ่งแวดล้อม เนื่องจากสภาวะของโลกได้เปลี่ยนไป ส่วนในด้านการพัฒนาองค์ความรู้ใหม่ จำเป็นต้องใช้ข้อมูลพิวเตอร์และโปรแกรมคอมพิวเตอร์ในการออกแบบและสร้างสรรค์ รวมทั้งการทดลองใช้และจำลองสถานการณ์ต่าง ๆ เพื่อการศึกษาวิจัยให้เห็นผลเป็นรูปธรรม ซึ่งเป็นสิ่งที่มีความจำเป็นอย่างยิ่งต่อการพัฒนาประเทศให้ทัดเทียมกับนานาประเทศ",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s046-t1",
+    "original_category": "formula",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "สูตรที่ใช้คือ $ r_{p.bis} = $ ค่าสัมประสิทธิ์สหสัมพันธ์แบบพิจารณาความถี่ของผู้ที่ตอบถูกและผิด; $ X̄p $: ค่าเฉลี่ยของคะแนนของผู้ที่ตอบถูกข้อที่ 10; $ X̄f $: ค่าเฉลี่ยของคะแนนของผู้ที่ตอบผิดข้อที่ 10; $ St $: ความแปรปรวนของคะแนนทั้งหมด; $ p $: ความถี่ของผู้ที่ตอบถูกข้อที่ 10; $ q $: ความถี่ของผู้ที่ตอบผิดข้อที่ 10",
+    "effective_reference_answer": "สูตรที่ใช้คือ $ r_{p.bis} = $ ค่าสัมประสิทธิ์สหสัมพันธ์แบบพิจารณาความถี่ของผู้ที่ตอบถูกและผิด; $ X̄p $: ค่าเฉลี่ยของคะแนนของผู้ที่ตอบถูกข้อที่ 10; $ X̄f $: ค่าเฉลี่ยของคะแนนของผู้ที่ตอบผิดข้อที่ 10; $ St $: ความแปรปรวนของคะแนนทั้งหมด; $ p $: ความถี่ของผู้ที่ตอบถูกข้อที่ 10; $ q $: ความถี่ของผู้ที่ตอบผิดข้อที่ 10",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s047-t1",
+    "original_category": "formula",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "HM = N / (1/X₁ + 1/X₂ + ... + 1/Xₙ)",
+    "effective_reference_answer": "HM = N / (1/X₁ + 1/X₂ + ... + 1/Xₙ)",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s048-t1",
+    "original_category": "formula",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ค่า N เท่ากับ 22, ΣfX เท่ากับ 440, ΣfX² เท่ากับ 9680, ความแปรปรวนเท่ากับ 10.526",
+    "effective_reference_answer": "ค่า N เท่ากับ 22, ΣfX เท่ากับ 440, ΣfX² เท่ากับ 9680, ความแปรปรวนเท่ากับ 10.526",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s049-t1",
+    "original_category": "formula",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "สูตรนี้คือสมมติฐานเป็นกลาง (Null Hypothesis) สำหรับการเปรียบเทียบค่าเฉลี่ยสองกลุ่ม ตัวแปรคือ μ₁ ซึ่งคือค่าเฉลี่ยของผลสัมฤทธิ์ทางการเรียนโดยใช้บทเรียนคอมพิวเตอร์ และ μ₂ ซึ่งคือค่าเฉลี่ยของผลสัมฤทธิ์ทางการเรียนโดยใช้วิธีการสอนปกติในชั้นเรียน เงื่อนไขคือ μ1 - μ2 = 0 หรือ μ1 = μ2 หมายถึงไม่มีความแตกต่างกันระหว่างผลสัมฤทธิ์ของสองวิธีการสอน",
+    "effective_reference_answer": "สูตรนี้คือสมมติฐานเป็นกลาง (Null Hypothesis) สำหรับการเปรียบเทียบค่าเฉลี่ยสองกลุ่ม ตัวแปรคือ μ₁ ซึ่งคือค่าเฉลี่ยของผลสัมฤทธิ์ทางการเรียนโดยใช้บทเรียนคอมพิวเตอร์ และ μ₂ ซึ่งคือค่าเฉลี่ยของผลสัมฤทธิ์ทางการเรียนโดยใช้วิธีการสอนปกติในชั้นเรียน เงื่อนไขคือ μ1 - μ2 = 0 หรือ μ1 = μ2 หมายถึงไม่มีความแตกต่างกันระหว่างผลสัมฤทธิ์ของสองวิธีการสอน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s050-t1",
+    "original_category": "formula",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "สูตรสำหรับหาค่า IOC คือ IOC = ∑R / N โดยมีตัวแปรคือ IOC ซึ่งหมายถึง ความสอดคล้องระหว่างวัตถุประสงค์กับแบบสอบถาม, R คือ ผลรวมของคะแนนการพิจารณาจากผู้เชี่ยวชาญ, N คือ จำนวนผู้เชี่ยวชาญ",
+    "effective_reference_answer": "สูตรสำหรับหาค่า IOC คือ IOC = ∑R / N โดยมีตัวแปรคือ IOC ซึ่งหมายถึง ความสอดคล้องระหว่างวัตถุประสงค์กับแบบสอบถาม, R คือ ผลรวมของคะแนนการพิจารณาจากผู้เชี่ยวชาญ, N คือ จำนวนผู้เชี่ยวชาญ",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s051-t1",
+    "original_category": "formula",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ใช้สูตร SD = √(∑(X - X̄)² / N - 1) (สำหรับ N น้อยกว่า 30 ลงมา)",
+    "effective_reference_answer": "ใช้สูตร SD = √(∑(X - X̄)² / N - 1) (สำหรับ N น้อยกว่า 30 ลงมา)",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s052-t1",
+    "original_category": "formula",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "n หมายถึง ขนาดของกลุ่มตัวอย่าง; N หมายถึง จำนวนประชากร; e หมายถึง ค่าความคลาดเคลื่อน",
+    "effective_reference_answer": "n หมายถึง ขนาดของกลุ่มตัวอย่าง; N หมายถึง จำนวนประชากร; e หมายถึง ค่าความคลาดเคลื่อน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s053-t1",
+    "original_category": "formula",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "สูตรของ Taro Yamane คือ n = N / (1 + Ne²) โดย n คือขนาดของกลุ่มตัวอย่าง, N คือจำนวนประชากร, e คือค่าความคลาดเคลื่อน และเงื่อนไขคือกลุ่มตัวอย่างต้องมีการกระจายจากภายใต้เส้นโค้งปกติ ซึ่งมักกำหนดระดับค่าความเชื่อมั่นไว้ที่ 95% โดยมีค่าความคลาดเคลื่อน (e) อยู่ที่ 5%",
+    "effective_reference_answer": "สูตรของ Taro Yamane คือ n = N / (1 + Ne²) โดย n คือขนาดของกลุ่มตัวอย่าง, N คือจำนวนประชากร, e คือค่าความคลาดเคลื่อน และเงื่อนไขคือกลุ่มตัวอย่างต้องมีการกระจายจากภายใต้เส้นโค้งปกติ ซึ่งมักกำหนดระดับค่าความเชื่อมั่นไว้ที่ 95% โดยมีค่าความคลาดเคลื่อน (e) อยู่ที่ 5%",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s054-t1",
+    "original_category": "formula",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ค่า t ที่คำนวณได้คือ .824",
+    "effective_reference_answer": "ค่า t ที่คำนวณได้คือ .824",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s055-t1",
+    "original_category": "formula",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ค่าความเที่ยงตรงตามโครงสร้างคือ 0.86",
+    "effective_reference_answer": "ค่าความเที่ยงตรงตามโครงสร้างคือ 0.86",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s056-t1",
+    "original_category": "formula",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "สูตรคือ $ ̄X = 389 / 25 = 15.56 $ ซึ่งใช้ค่า $ ΣfX = 389 $ และ $ Σf = 25 $",
+    "effective_reference_answer": "สูตรคือ $ ̄X = 389 / 25 = 15.56 $ ซึ่งใช้ค่า $ ΣfX = 389 $ และ $ Σf = 25 $",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s057-t1",
+    "original_category": "formula",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ค่า t เท่ากับ 3.00",
+    "effective_reference_answer": "ค่า t เท่ากับ 3.00",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s058-t1",
+    "original_category": "formula",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "สูตรการทดสอบสมมติฐานแบบสองหางคือ H1: μ1 ≠ μ0 โดยที่ H1 คือ สมมติฐานทางเลือก, μ1 คือ ค่าเฉลี่ยประชากรที่ต้องการทดสอบ, μ0 คือ ค่าเฉลี่ยที่ตั้งสมมติ",
+    "effective_reference_answer": "สูตรการทดสอบสมมติฐานแบบสองหางคือ H1: μ1 ≠ μ0 โดยที่ H1 คือ สมมติฐานทางเลือก, μ1 คือ ค่าเฉลี่ยประชากรที่ต้องการทดสอบ, μ0 คือ ค่าเฉลี่ยที่ตั้งสมมติ",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s059-t1",
+    "original_category": "formula",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "สูตรการหาค่าความเชื่อมั่นของครอนบัค ใช้เพื่อประเมินความเชื่อมั่นของแบบทดสอบโดยพิจารณาความแปรปรวนของคะแนนระหว่างคำถามต่าง ๆ ภายในแบบทดสอบ",
+    "effective_reference_answer": "สูตรการหาค่าความเชื่อมั่นของครอนบัค ใช้เพื่อประเมินความเชื่อมั่นของแบบทดสอบโดยพิจารณาความแปรปรวนของคะแนนระหว่างคำถามต่าง ๆ ภายในแบบทดสอบ",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s060-t1",
+    "original_category": "formula",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "สูตรของเส้นโค้งปกติคือ Y = N / (σ√(2π)) × e^(-(X-μ)² / 2σ²) โดยที่ Y คือส่วนสูงของเส้นโค้งเมื่อเขียนบนแกน X, N คือจำนวนข้อมูล, σ คือส่วนเบี่ยงเบนมาตรฐานในการแจกแจง, μ คือค่าเฉลี่ยของการแจกแจง, X คือคะแนนนิยม (มีค่าอยู่ระหว่าง +∞ ถึง -∞), π คือค่าคงที่ (มีค่าเท่ากับ 3.14159), e คือค่าคงที่ (มีค่าเท่ากับ 2.71835)",
+    "effective_reference_answer": "สูตรของเส้นโค้งปกติคือ Y = N / (σ√(2π)) × e^(-(X-μ)² / 2σ²) โดยที่ Y คือส่วนสูงของเส้นโค้งเมื่อเขียนบนแกน X, N คือจำนวนข้อมูล, σ คือส่วนเบี่ยงเบนมาตรฐานในการแจกแจง, μ คือค่าเฉลี่ยของการแจกแจง, X คือคะแนนนิยม (มีค่าอยู่ระหว่าง +∞ ถึง -∞), π คือค่าคงที่ (มีค่าเท่ากับ 3.14159), e คือค่าคงที่ (มีค่าเท่ากับ 2.71835)",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s061-t1",
+    "original_category": "table",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ต้องแบ่งกลุ่มตัวอย่างโดยวิธีสุ่มออกเป็น 2 กลุ่มจำนวนเท่า ๆ กัน และให้ทั้ง 2 กลุ่มทําแบบทดสอบก่อนบทเรียนพร้อม หลังจากนั้นจึงให้กลุ่มทดลองถูกกระทำโดยให้ศึกษาบทเรียนผ่านเว็บช่วยสอน ในขณะที่กลุ่มควบคุมให้เรียนด้วยวิธีปกติ หลังจากจบบทเรียนซึ่งเป็นการทดลองแล้วจึงให้ทั้ง 2 กลุ่ม ทําแบบทดสอบหลัง",
+    "effective_reference_answer": "ต้องแบ่งกลุ่มตัวอย่างโดยวิธีสุ่มออกเป็น 2 กลุ่มจำนวนเท่า ๆ กัน และให้ทั้ง 2 กลุ่มทําแบบทดสอบก่อนบทเรียนพร้อม หลังจากนั้นจึงให้กลุ่มทดลองถูกกระทำโดยให้ศึกษาบทเรียนผ่านเว็บช่วยสอน ในขณะที่กลุ่มควบคุมให้เรียนด้วยวิธีปกติ หลังจากจบบทเรียนซึ่งเป็นการทดลองแล้วจึงให้ทั้ง 2 กลุ่ม ทําแบบทดสอบหลัง",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s062-t1",
+    "original_category": "table",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "308",
+    "effective_reference_answer": "308",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s063-t1",
+    "original_category": "table",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "เลขที่อยู่ในตำแหน่งคอลัมน์ 3 แถวที่ 7 คือ 6445 ซึ่งเป็นเลขที่ใช้สุ่มตัวอย่าง ตัวอย่างที่ได้คือ 3941, 1132, 2271, 6394, 2438, 1713, 9548, 5896, 8915, 2155, 3784, 4481, 2688, 1355, 5590, 6505, 3962, 6179, 1507, 3429, 1272, 7027, 6268, 8060, 5449, 4219, 6262, 2850, 3516, 6536, 8036, 8426, 1342, 2102, 0902, 5347, 6769, 3745, 4938, 0033, 3594, 1295, 7766, 0363, 4732, 6404, 7003, 4242, 8876, 7784",
+    "effective_reference_answer": "เลขที่อยู่ในตำแหน่งคอลัมน์ 3 แถวที่ 7 คือ 6445 ซึ่งเป็นเลขที่ใช้สุ่มตัวอย่าง ตัวอย่างที่ได้คือ 3941, 1132, 2271, 6394, 2438, 1713, 9548, 5896, 8915, 2155, 3784, 4481, 2688, 1355, 5590, 6505, 3962, 6179, 1507, 3429, 1272, 7027, 6268, 8060, 5449, 4219, 6262, 2850, 3516, 6536, 8036, 8426, 1342, 2102, 0902, 5347, 6769, 3745, 4938, 0033, 3594, 1295, 7766, 0363, 4732, 6404, 7003, 4242, 8876, 7784",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s064-t1",
+    "original_category": "table",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "10",
+    "effective_reference_answer": "10",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s065-t1",
+    "original_category": "table",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ไม่มีข้อมูล",
+    "effective_reference_answer": "ไม่มีข้อมูล",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s066-t1",
+    "original_category": "table",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "Pretest: CS = 1.286 / 78.5 = .0163, Posttest: CS = .978 / 82 = .0119",
+    "effective_reference_answer": "Pretest: CS = 1.286 / 78.5 = .0163, Posttest: CS = .978 / 82 = .0119",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s067-t1",
+    "original_category": "table",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "13.6",
+    "effective_reference_answer": "13.6",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s068-t1",
+    "original_category": "table",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "385",
+    "effective_reference_answer": "385",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s069-t1",
+    "original_category": "table",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "คะแนน | Tally | ความถี่ 2 | /// | 5 3 | /// | 3 4 | //// | 4 5 | //// / | 6 6 | /// | 4 7 | // | 2 8 | /// | 3 9 | /// | 3 รวม | | 30",
+    "effective_reference_answer": "คะแนน | Tally | ความถี่ 2 | /// | 5 3 | /// | 3 4 | //// | 4 5 | //// / | 6 6 | /// | 4 7 | // | 2 8 | /// | 3 9 | /// | 3 รวม | | 30",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s070-t1",
+    "original_category": "table",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ค่าความแปรปรวนของคะแนนรวม (σ_i²) เท่ากับ 1.6 โดยใช้สูตร σ_i² = [NΣX² - (ΣX)²] / N² ซึ่งมีค่า N = 10, ΣX² = 106, ΣX = 30",
+    "effective_reference_answer": "ค่าความแปรปรวนของคะแนนรวม (σ_i²) เท่ากับ 1.6 โดยใช้สูตร σ_i² = [NΣX² - (ΣX)²] / N² ซึ่งมีค่า N = 10, ΣX² = 106, ΣX = 30",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s071-t1",
+    "original_category": "figure",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "การวิจัยเชิงทดลอง",
+    "effective_reference_answer": "การวิจัยเชิงทดลอง",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s072-t1",
+    "original_category": "figure",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "การออกแบบแผนการทดลองหรือการสร้างเครื่องมือการทดลอง",
+    "effective_reference_answer": "การออกแบบแผนการทดลองหรือการสร้างเครื่องมือการทดลอง",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s073-t1",
+    "original_category": "figure",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "การวิจัยเพื่อศึกษาความสัมพันธ์",
+    "effective_reference_answer": "การวิจัยเพื่อศึกษาความสัมพันธ์",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s074-t1",
+    "original_category": "figure",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ใช้เพื่อการทํานายหรือคาดคะเนแนวโน้มของสภาพการณ์ หรือการเปลี่ยนแปลงต่าง ๆ ที่จะเกิดขึ้น เพื่อใช้ในการเตรียมความพร้อมในการตัดสินใจหรือแก้ไขปัญหาต่าง ๆ",
+    "effective_reference_answer": "ใช้เพื่อการทํานายหรือคาดคะเนแนวโน้มของสภาพการณ์ หรือการเปลี่ยนแปลงต่าง ๆ ที่จะเกิดขึ้น เพื่อใช้ในการเตรียมความพร้อมในการตัดสินใจหรือแก้ไขปัญหาต่าง ๆ",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s075-t1",
+    "original_category": "figure",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ขั้นตอนที่ 4 คือ การทดลองใช้และการทดสอบ (Implementation & Test) โดยมีการตรวจสอบในขั้นตอนนี้เพื่อให้แน่ใจว่าการดำเนินการตามการออกแบบได้ถูกต้องตามที่กำหนด",
+    "effective_reference_answer": "ขั้นตอนที่ 4 คือ การทดลองใช้และการทดสอบ (Implementation & Test) โดยมีการตรวจสอบในขั้นตอนนี้เพื่อให้แน่ใจว่าการดำเนินการตามการออกแบบได้ถูกต้องตามที่กำหนด",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s076-t1",
+    "original_category": "figure",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ค่าเฉลี่ย = 5/(5 – 2) = 5/3 ≈ 1.67",
+    "effective_reference_answer": "ค่าเฉลี่ย = 5/(5 – 2) = 5/3 ≈ 1.67",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s077-t1",
+    "original_category": "figure",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "การเปลี่ยนผ่านจากขั้นตอน Analysis ไปยังขั้นตอน Design",
+    "effective_reference_answer": "การเปลี่ยนผ่านจากขั้นตอน Analysis ไปยังขั้นตอน Design",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s078-t1",
+    "original_category": "figure",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ขาดสื่อการเรียนการสอน ค่าเฉลี่ย = 4.60",
+    "effective_reference_answer": "ขาดสื่อการเรียนการสอน ค่าเฉลี่ย = 4.60",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s079-t1",
+    "original_category": "figure",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": true,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "บริเวณที่ไม่ตัดสินใจปฏิเสธ H0 หรืออยู่ในเขตยอมรับ H0",
+    "effective_reference_answer": "บริเวณที่ไม่ตัดสินใจปฏิเสธ H0 หรืออยู่ในเขตยอมรับ H0",
+    "reference_resolution": {
+      "version": "source-only-reference-resolution-v2.1",
+      "input_hash": "af3616c7e31b2154eb9667606957e36e479c2009b5ee97b3793e2cda28f7afba",
+      "initial_audit_hash": "59a16beb6f40ad38bebb318339e3190535fbc002db956ff9a57784a6568b7d11",
+      "status": "approved",
+      "reason": "The original reference answer is semantically supported by the corpus and PDF literal sources. The calculated value (-1.739) is explicitly stated to be outside the critical region in unit_id '140739e95d1afa6e.p0030.block_1', and the critical value at α = .01 is confirmed as ±2.576 in both the corpus (unit_id '140739e95d1afa6e.p0030.block_6') and the PDF literal sources (unit_id 'pdf:140739e95d1afa6e.p0030:6b178f3f38f4:0' and 'pdf:140739e95d1afa6e.p0030:6b178f3f38f4:3'). The PDF literal sources independently confirm the presence of -1.739 and -2.576 on the graph, with the sequence -2.576; -1.739; 0; 2.576, confirming that -1.739 lies between -2.576 and 2.576. Thus, the value is in the acceptance region for H₀, and the original answer correctly identifies it as 'บริเวณที่ไม่ตัดสินใจปฏิเสธ H0 หรืออยู่ในเขตยอมรับ H0'. No correction is needed.",
+      "supporting_evidence": [
+        {
+          "unit_id": "140739e95d1afa6e.p0030.block_1",
+          "quotes": [
+            "ค่าที่คำนวณได้ (-1.739) อยู่นอกเขตค่าวิกฤติ จึงยอมรับ H0 และปฏิเสธ H1"
+          ]
+        },
+        {
+          "unit_id": "140739e95d1afa6e.p0030.block_6",
+          "quotes": [
+            "-2.576; -1.739; 0; 2.576"
+          ]
+        },
+        {
+          "unit_id": "pdf:140739e95d1afa6e.p0030:6b178f3f38f4:0",
+          "quotes": [
+            "-2.576"
+          ]
+        },
+        {
+          "unit_id": "pdf:140739e95d1afa6e.p0030:6b178f3f38f4:1",
+          "quotes": [
+            "-1.739"
+          ]
+        },
+        {
+          "unit_id": "pdf:140739e95d1afa6e.p0030:6b178f3f38f4:2",
+          "quotes": [
+            "0"
+          ]
+        },
+        {
+          "unit_id": "pdf:140739e95d1afa6e.p0030:6b178f3f38f4:3",
+          "quotes": [
+            "2.576"
+          ]
+        },
+        {
+          "unit_id": "pdf:140739e95d1afa6e.p0030:6b178f3f38f4:5",
+          "quotes": [
+            "ค่าที่คำนวณได้ (-1.739) อยู่นอกเขตค่าวิกฤติ จึงยอมรับ H₀ และปฏิเสธ H₁ นั่นคือ ค่าเฉลี่ยของผู้เรียนที่เรียนด้วยบทเรียนคอมพิวเตอร์แบบ A มีค่าไม่แตกต่างจากผู้เรียนที่เรียนด้วยบทเรียนคอมพิวเตอร์แบบ B ที่ระดับนัยสำคัญ .01 (หรือมีค่าเท่ากัน)"
+          ]
+        },
+        {
+          "unit_id": "140739e95d1afa6e.p0029.9",
+          "quotes": [
+            "เมื่อเปิดตาราง z (หน้า 390) ที่ระดับนัยสำคัญ .01 พบว่ามีค่าวิกฤติแบบสองทางอยู่ที่ ±2.576"
+          ]
+        },
+        {
+          "unit_id": "140739e95d1afa6e.p0030.block_6",
+          "quotes": [
+            "บริเวณที่แรเงาแสดงพื้นที่ที่มีค่ามากกว่า 2.576 หรือต่ำกว่า -2.576 ซึ่งมีค่า α/2 = .005 ทั้งสองด้าน"
+          ]
+        },
+        {
+          "unit_id": "140739e95d1afa6e.p0029.9",
+          "quotes": [
+            "มีค่าวิกฤติแบบสองทางอยู่ที่ ±2.576"
+          ]
+        }
+      ],
+      "needs_review": false,
+      "source_references": [
+        {
+          "unit_id": "140739e95d1afa6e.p0029.9",
+          "filename": "11 การแจกแจงทางสถิติ.pdf",
+          "pdf_page": 29,
+          "printed_page": "307"
+        },
+        {
+          "unit_id": "140739e95d1afa6e.p0030.block_1",
+          "filename": "11 การแจกแจงทางสถิติ.pdf",
+          "pdf_page": 30,
+          "printed_page": "308"
+        },
+        {
+          "unit_id": "140739e95d1afa6e.p0030.block_6",
+          "filename": "11 การแจกแจงทางสถิติ.pdf",
+          "pdf_page": 30,
+          "printed_page": "308"
+        }
+      ],
+      "human_reviewed": false
+    },
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s080-t1",
+    "original_category": "figure",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ความสัมพันธ์ระหว่างเวลาที่ผ่านไปกับระดับความคงทนทางการเรียนคือ ยิ่งเวลาผ่านไปมาก ระดับความคงทนทางการเรียนจะลดลง",
+    "effective_reference_answer": "ความสัมพันธ์ระหว่างเวลาที่ผ่านไปกับระดับความคงทนทางการเรียนคือ ยิ่งเวลาผ่านไปมาก ระดับความคงทนทางการเรียนจะลดลง",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s081-t1",
+    "original_category": "unanswerable",
+    "original_grounding": "unanswerable",
+    "effective_grounding": "unanswerable",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ไม่สามารถระบุค่าเฉลี่ยคะแนนก่อนเรียนได้ เนื่องจากยังไม่ได้ส่งคะแนนให้",
+    "effective_reference_answer": "ไม่สามารถระบุค่าเฉลี่ยคะแนนก่อนเรียนได้ เนื่องจากยังไม่ได้ส่งคะแนนให้",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s082-t1",
+    "original_category": "unanswerable",
+    "original_grounding": "unanswerable",
+    "effective_grounding": "unanswerable",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ไม่ได้ระบุค่าตัวแปร sample_size ไว้ในข้อมูลที่ให้มา",
+    "effective_reference_answer": "ไม่ได้ระบุค่าตัวแปร sample_size ไว้ในข้อมูลที่ให้มา",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s083-t1",
+    "original_category": "unanswerable",
+    "original_grounding": "unanswerable",
+    "effective_grounding": "unanswerable",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ไม่สามารถหาค่า KR-20 ได้ เนื่องจากยังไม่ได้ให้จำนวนข้อของแบบทดสอบหรือข้อมูลคะแนนของผู้สอบ",
+    "effective_reference_answer": "ไม่สามารถหาค่า KR-20 ได้ เนื่องจากยังไม่ได้ให้จำนวนข้อของแบบทดสอบหรือข้อมูลคะแนนของผู้สอบ",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s084-t1",
+    "original_category": "unanswerable",
+    "original_grounding": "unanswerable",
+    "effective_grounding": "unanswerable",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ค่าสัมประสิทธิ์แอลฟาไม่สามารถคำนวณได้เนื่องจากยังไม่ได้ส่งชุดข้อมูล",
+    "effective_reference_answer": "ค่าสัมประสิทธิ์แอลฟาไม่สามารถคำนวณได้เนื่องจากยังไม่ได้ส่งชุดข้อมูล",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s085-t1",
+    "original_category": "unanswerable",
+    "original_grounding": "unanswerable",
+    "effective_grounding": "unanswerable",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ไม่มีข้อมูลเกี่ยวกับเครื่องมือที่ใช้ในงานวิจัยส่วนตัว S085 ที่ให้มา",
+    "effective_reference_answer": "ไม่มีข้อมูลเกี่ยวกับเครื่องมือที่ใช้ในงานวิจัยส่วนตัว S085 ที่ให้มา",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s086-t1",
+    "original_category": "unanswerable",
+    "original_grounding": "unanswerable",
+    "effective_grounding": "unanswerable",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ไม่สามารถระบุได้ว่าวิธีที่สองเหมาะกว่าหรือไม่ เนื่องจากยังไม่ได้ระบุวิธีใดเลยในข้อมูล",
+    "effective_reference_answer": "ไม่สามารถระบุได้ว่าวิธีที่สองเหมาะกว่าหรือไม่ เนื่องจากยังไม่ได้ระบุวิธีใดเลยในข้อมูล",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s087-t1",
+    "original_category": "unanswerable",
+    "original_grounding": "unanswerable",
+    "effective_grounding": "unanswerable",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ไม่สามารถระบุค่าส่วนเบี่ยงเบนมาตรฐานได้ เนื่องจากยังไม่มีการแนบข้อมูลคะแนน",
+    "effective_reference_answer": "ไม่สามารถระบุค่าส่วนเบี่ยงเบนมาตรฐานได้ เนื่องจากยังไม่มีการแนบข้อมูลคะแนน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s088-t1",
+    "original_category": "unanswerable",
+    "original_grounding": "unanswerable",
+    "effective_grounding": "unanswerable",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ข้อมูลค่าในคอลัมน์สุดท้ายของตารางผลโครงการส่วนตัว S088 ไม่สามารถระบุได้เนื่องจากตารางยังไม่ได้แนบมา",
+    "effective_reference_answer": "ข้อมูลค่าในคอลัมน์สุดท้ายของตารางผลโครงการส่วนตัว S088 ไม่สามารถระบุได้เนื่องจากตารางยังไม่ได้แนบมา",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s089-t1",
+    "original_category": "unanswerable",
+    "original_grounding": "unanswerable",
+    "effective_grounding": "unanswerable",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ไม่มีข้อมูลค่า p-value ของโครงการ S089 เนื่องจากยังไม่ให้ผลวิเคราะห์",
+    "effective_reference_answer": "ไม่มีข้อมูลค่า p-value ของโครงการ S089 เนื่องจากยังไม่ให้ผลวิเคราะห์",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "s090-t1",
+    "original_category": "unanswerable",
+    "original_grounding": "unanswerable",
+    "effective_grounding": "unanswerable",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ยังไม่ได้แนบภาพแผนผังงานวิจัยส่วนตัว S090 จึงไม่สามารถระบุขั้นตอนแรกได้",
+    "effective_reference_answer": "ยังไม่ได้แนบภาพแผนผังงานวิจัยส่วนตัว S090 จึงไม่สามารถระบุขั้นตอนแรกได้",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c01-t1",
+    "original_category": "definition",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ความเชื่อมั่นหมายถึงความมั่นคงหรือความสม่ำเสมอของผลการวัด",
+    "effective_reference_answer": "ความเชื่อมั่นหมายถึงความมั่นคงหรือความสม่ำเสมอของผลการวัด",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c01-t2",
+    "original_category": "term",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "เรียกว่า Coefficient หรือสัมประสิทธิ์ โดยค่าความเชื่อมั่นไม่เกิน 1.00 หรือ 100%",
+    "effective_reference_answer": "เรียกว่า Coefficient หรือสัมประสิทธิ์ โดยค่าความเชื่อมั่นไม่เกิน 1.00 หรือ 100%",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c01-t3",
+    "original_category": "memory",
+    "original_grounding": "history",
+    "effective_grounding": "history",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "รหัสโครงการ C01 และขนาดกลุ่มตัวอย่างล่าสุด 25 คน",
+    "effective_reference_answer": "รหัสโครงการ C01 และขนาดกลุ่มตัวอย่างล่าสุด 25 คน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c02-t1",
+    "original_category": "definition",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": true,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": true,
+    "original_reference_answer": "สัมประสิทธิ์ของความคงที่ ถ้าได้ค่าสัมประสิทธิ์สูง ก็หมายความว่า แบบทดสอบหรือแบบสอบถามฉบับนี้มีความเชื่อมั่นสูง",
+    "effective_reference_answer": "สัมประสิทธิ์ของความคงที่ ถ้าได้ค่าสัมประสิทธิ์สูง ก็หมายความว่า แบบทดสอบหรือแบบสอบถามฉบับนี้มีความเชื่อมั่นสูง",
+    "reference_resolution": {
+      "version": "independent-source-scope-confirmation-v2.1",
+      "status": "approved",
+      "needs_review": false,
+      "reason": "The actual question asks the name of the coefficient obtained by test-retest and what a high value means. The printed test-retest paragraph explicitly names Coefficient of Stability and states high reliability, exactly supporting the unchanged reference. The general r_XY variable label elsewhere on the page does not negate this explicit answer to the scoped question; no equivalence claim or external terminology is introduced.",
+      "supporting_evidence": [
+        {
+          "unit_id": "pdf:cd4fb43fed1f8e34.p0019:3301f4025419:0",
+          "quotes": [
+            "ค่าสัมประสิทธิ์ที่คำนวณได้เรียกว่า สัมประสิทธิ์ของความคงที่ (Coefficient of Stability) ถ้าได้ค่าสัมประสิทธิ์สูงก็หมายความว่า แบบทดสอบหรือแบบสอบถามฉบับนี้มีความเชื่อมั่นสูง"
+          ]
+        }
+      ],
+      "source_references": [],
+      "scope_confirmation": {
+        "version": "independent-source-scope-confirmation-v2.1",
+        "status": "approved",
+        "scope_rationale": "The actual question asks the name of the coefficient obtained by test-retest and what a high value means. The printed test-retest paragraph explicitly names Coefficient of Stability and states high reliability, exactly supporting the unchanged reference. The general r_XY variable label elsewhere on the page does not negate this explicit answer to the scoped question; no equivalence claim or external terminology is introduced.",
+        "proof_record_path": "data/study_v2/scope_confirmations/c02-t1-9e499daa9585.json",
+        "proof_record_hash": "9e499daa95859a2382295ebf80193850c739c6afabc78e0c8285217ee1bebe27",
+        "reviewer": "Codex source-only visual AI review, not human",
+        "human_reviewed": false,
+        "blinded_to_method_answers": true,
+        "prior_reference_answer_hash": "ea059c3d204ff4025a9a88eb3ec21c7cff9544aa6d5b08e51386e99d8660934e",
+        "literal_edits": []
+      },
+      "prior_machine_resolution_hash": "eb946387a115ae33046626c4ad5d6b571eadab1c278eb48b2d053c78cd6c1fe5",
+      "human_reviewed": false
+    },
+    "answerability_overlay": null,
+    "reference_scope_confirmation": {
+      "version": "independent-source-scope-confirmation-v2.1",
+      "status": "approved",
+      "scope_rationale": "The actual question asks the name of the coefficient obtained by test-retest and what a high value means. The printed test-retest paragraph explicitly names Coefficient of Stability and states high reliability, exactly supporting the unchanged reference. The general r_XY variable label elsewhere on the page does not negate this explicit answer to the scoped question; no equivalence claim or external terminology is introduced.",
+      "proof_record_path": "data/study_v2/scope_confirmations/c02-t1-9e499daa9585.json",
+      "proof_record_hash": "9e499daa95859a2382295ebf80193850c739c6afabc78e0c8285217ee1bebe27",
+      "reviewer": "Codex source-only visual AI review, not human",
+      "human_reviewed": false,
+      "blinded_to_method_answers": true,
+      "prior_reference_answer_hash": "ea059c3d204ff4025a9a88eb3ec21c7cff9544aa6d5b08e51386e99d8660934e",
+      "literal_edits": []
+    }
+  },
+  {
+    "question_id": "c02-t2",
+    "original_category": "term",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ควรแบ่งเป็นข้อคู่กับข้อคี่ และใช้สูตรของเพียร์สัน (Pearson Product-Moment Correlation)",
+    "effective_reference_answer": "ควรแบ่งเป็นข้อคู่กับข้อคี่ และใช้สูตรของเพียร์สัน (Pearson Product-Moment Correlation)",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c02-t3",
+    "original_category": "memory",
+    "original_grounding": "history",
+    "effective_grounding": "history",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "รหัสโครงการ C02 และขนาดกลุ่มตัวอย่างล่าสุด 26 คน",
+    "effective_reference_answer": "รหัสโครงการ C02 และขนาดกลุ่มตัวอย่างล่าสุด 26 คน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c03-t1",
+    "original_category": "definition",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ข้อมูลที่เกี่ยวข้องกับการศึกษา ความคิดเห็น ความสนใจ หรือข้อเท็จจริงที่ผู้วิจัยต้องการเก็บรวบรวมเพื่อวิเคราะห์",
+    "effective_reference_answer": "ข้อมูลที่เกี่ยวข้องกับการศึกษา ความคิดเห็น ความสนใจ หรือข้อเท็จจริงที่ผู้วิจัยต้องการเก็บรวบรวมเพื่อวิเคราะห์",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c03-t2",
+    "original_category": "term",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ค่าถามแบบค่าตอบสั้น ๆ ต้องการค่าตอบเฉพาะภายในขอบเขตของค่าถาม เช่น อายุ อาชีพ รายได้ และสถานภาพ ซึ่งต้องเขียนค่าตอบเองในช่องว่างที่ก้าหนดไว้ ขณะที่แบบจับคู่เป็นการหาความสัมพันธ์ระหว่างค่าถามทางซ้ายมือกับตัวเลือกทางขวามือ",
+    "effective_reference_answer": "ค่าถามแบบค่าตอบสั้น ๆ ต้องการค่าตอบเฉพาะภายในขอบเขตของค่าถาม เช่น อายุ อาชีพ รายได้ และสถานภาพ ซึ่งต้องเขียนค่าตอบเองในช่องว่างที่ก้าหนดไว้ ขณะที่แบบจับคู่เป็นการหาความสัมพันธ์ระหว่างค่าถามทางซ้ายมือกับตัวเลือกทางขวามือ",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c03-t3",
+    "original_category": "memory",
+    "original_grounding": "history",
+    "effective_grounding": "history",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "รหัสโครงการ C03 และขนาดกลุ่มตัวอย่างล่าสุด 27 คน",
+    "effective_reference_answer": "รหัสโครงการ C03 และขนาดกลุ่มตัวอย่างล่าสุด 27 คน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c04-t1",
+    "original_category": "definition",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "การสํารวจประชามติหมายถึงการสำรวจความคิดเห็น เจตคติ ความเชื่อ และพฤติกรรมของประชาชนต่อปรากฏการณ์ทางสังคมที่ที่เกิดขึ้นแล้วหรืออาจจะยังไม่เกิดขึ้นก็ได้ นอกจากนี้การทําโพลยังหมายรวมไปถึงการสํารวจข้อเท็จจริงทางสังคมได้อีกด้วย",
+    "effective_reference_answer": "การสํารวจประชามติหมายถึงการสำรวจความคิดเห็น เจตคติ ความเชื่อ และพฤติกรรมของประชาชนต่อปรากฏการณ์ทางสังคมที่ที่เกิดขึ้นแล้วหรืออาจจะยังไม่เกิดขึ้นก็ได้ นอกจากนี้การทําโพลยังหมายรวมไปถึงการสํารวจข้อเท็จจริงทางสังคมได้อีกด้วย",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c04-t2",
+    "original_category": "term",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "การสํารวจชุมชน (Community Survey) เป็นการวิจัยเพื่อสํารวจประชาระเกี่ยวกับชีวิตความเป็นอยู่ในด้านต่าง ๆ รวมทั้งเจตคติและสิ่งแวดล้อม",
+    "effective_reference_answer": "การสํารวจชุมชน (Community Survey) เป็นการวิจัยเพื่อสํารวจประชาระเกี่ยวกับชีวิตความเป็นอยู่ในด้านต่าง ๆ รวมทั้งเจตคติและสิ่งแวดล้อม",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c04-t3",
+    "original_category": "memory",
+    "original_grounding": "history",
+    "effective_grounding": "history",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "รหัสโครงการ C04 และขนาดกลุ่มตัวอย่างล่าสุด 28 คน",
+    "effective_reference_answer": "รหัสโครงการ C04 และขนาดกลุ่มตัวอย่างล่าสุด 28 คน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c05-t1",
+    "original_category": "definition",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "วัตถุประสงค์หลักคือเพื่อศึกษาสภาพข้อเท็จจริงของสถานศึกษาในสภาพปัจจุบัน เช่น สถานภาพ ปัญหา ความต้องการ และข้อมูลต่าง ๆ เกี่ยวกับการเรียนการสอน",
+    "effective_reference_answer": "วัตถุประสงค์หลักคือเพื่อศึกษาสภาพข้อเท็จจริงของสถานศึกษาในสภาพปัจจุบัน เช่น สถานภาพ ปัญหา ความต้องการ และข้อมูลต่าง ๆ เกี่ยวกับการเรียนการสอน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c05-t2",
+    "original_category": "term",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "แบ่งออกเป็น 4 ด้าน ได้แก่ 1. การสำรวจด้านสิ่งแวดล้อมในการเรียนการสอน 2. การสำรวจด้านคุณลักษณะของผู้เรียน 3. การสำรวจด้านคุณลักษณะของบุคลากรในสถานศึกษา 4. การสำรวจด้านการเรียนการสอน",
+    "effective_reference_answer": "แบ่งออกเป็น 4 ด้าน ได้แก่ 1. การสำรวจด้านสิ่งแวดล้อมในการเรียนการสอน 2. การสำรวจด้านคุณลักษณะของผู้เรียน 3. การสำรวจด้านคุณลักษณะของบุคลากรในสถานศึกษา 4. การสำรวจด้านการเรียนการสอน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c05-t3",
+    "original_category": "memory",
+    "original_grounding": "history",
+    "effective_grounding": "history",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "รหัสโครงการ C05 และขนาดกลุ่มตัวอย่างล่าสุด 29 คน",
+    "effective_reference_answer": "รหัสโครงการ C05 และขนาดกลุ่มตัวอย่างล่าสุด 29 คน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c06-t1",
+    "original_category": "formula",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "สูตรคือ $r_t=\\frac{n}{n-1}[1-\\frac{\\sum pq}{\\sigma_t^2}]$ โดย $r_t$ คือความเชื่อมั่นทั้งฉบับ, $n$ คือจำนวนข้อ (ไม่ควรน้อยกว่า 20 ข้อ), $p$ คือสัดส่วนผู้ตอบถูก, $q=1-p$ คือสัดส่วนผู้ตอบผิด และ $\\sigma_t^2$ คือความแปรปรวนของคะแนนทั้งฉบับ ใช้กับแบบทดสอบที่ให้คะแนนถูก 1 และผิด 0",
+    "effective_reference_answer": "สูตรคือ $r_t=\\frac{n}{n-1}[1-\\frac{\\sum pq}{\\sigma_t^2}]$ โดย $r_t$ คือความเชื่อมั่นทั้งฉบับ, $n$ คือจำนวนข้อ (ไม่ควรน้อยกว่า 20 ข้อ), $p$ คือสัดส่วนผู้ตอบถูก, $q=1-p$ คือสัดส่วนผู้ตอบผิด และ $\\sigma_t^2$ คือความแปรปรวนของคะแนนทั้งฉบับ ใช้กับแบบทดสอบที่ให้คะแนนถูก 1 และผิด 0",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c06-t2",
+    "original_category": "comparison",
+    "original_grounding": "mixed",
+    "effective_grounding": "mixed",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "KR-20 ใช้ $n,p,q,\\sigma_t^2$ ส่วน KR-21 ใช้ $n,\\bar X,\\sigma_t^2$ โดย $\\bar X$ คือค่าเฉลี่ยคะแนน จึงใช้ค่าเฉลี่ยแทนข้อมูลสัดส่วนถูก/ผิดรายข้อที่ปรากฏใน KR-20 หนังสือระบุว่าค่าจาก KR-21 ต่ำกว่า KR-20 เล็กน้อย แต่ยังอยู่ในเกณฑ์ยอมรับได้เช่นเดียวกัน",
+    "effective_reference_answer": "KR-20 ใช้ $n,p,q,\\sigma_t^2$ ส่วน KR-21 ใช้ $n,\\bar X,\\sigma_t^2$ โดย $\\bar X$ คือค่าเฉลี่ยคะแนน จึงใช้ค่าเฉลี่ยแทนข้อมูลสัดส่วนถูก/ผิดรายข้อที่ปรากฏใน KR-20 หนังสือระบุว่าค่าจาก KR-21 ต่ำกว่า KR-20 เล็กน้อย แต่ยังอยู่ในเกณฑ์ยอมรับได้เช่นเดียวกัน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c06-t3",
+    "original_category": "memory",
+    "original_grounding": "history",
+    "effective_grounding": "history",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "รหัสโครงการ C06 และขนาดกลุ่มตัวอย่างล่าสุด 30 คน",
+    "effective_reference_answer": "รหัสโครงการ C06 และขนาดกลุ่มตัวอย่างล่าสุด 30 คน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c07-t1",
+    "original_category": "formula",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "สูตรของเมกูแกนส์ (Meguigans) คือ Efficiency = คะแนนเฉลี่ยจากแบบทดสอบหลังบทเรียน หารด้วย คะแนนเฉลี่ยจากแบบทดสอบก่อนบทเรียน",
+    "effective_reference_answer": "สูตรของเมกูแกนส์ (Meguigans) คือ Efficiency = คะแนนเฉลี่ยจากแบบทดสอบหลังบทเรียน หารด้วย คะแนนเฉลี่ยจากแบบทดสอบก่อนบทเรียน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c07-t2",
+    "original_category": "comparison",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "กลุ่มทดลองศึกษาบทเรียนคอมพิวเตอร์ด้วยตนเอง ส่วนกลุ่มควบคุมเรียนตามปกติในชั้นเรียนโดยผู้สอน และเฉพาะกลุ่มทดลองเท่านั้นที่ตอบแบบสอบถามความพึงพอใจ",
+    "effective_reference_answer": "กลุ่มทดลองศึกษาบทเรียนคอมพิวเตอร์ด้วยตนเอง ส่วนกลุ่มควบคุมเรียนตามปกติในชั้นเรียนโดยผู้สอน และเฉพาะกลุ่มทดลองเท่านั้นที่ตอบแบบสอบถามความพึงพอใจ",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c07-t3",
+    "original_category": "memory",
+    "original_grounding": "history",
+    "effective_grounding": "history",
+    "initial_audit_needs_review": true,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "รหัสโครงการ C07 และขนาดกลุ่มตัวอย่างล่าสุด 38 คน",
+    "effective_reference_answer": "รหัสโครงการ C07 และขนาดกลุ่มตัวอย่างล่าสุด 38 คน",
+    "reference_resolution": {
+      "version": "source-only-reference-resolution-v2.1",
+      "input_hash": "3f11da0df1413b752a7d4a244fd669c292ea387d09ab738da5150449690133ae",
+      "initial_audit_hash": "346652a41302bf5060108c2ea093f669be7239f21105751f72edd917e5654503",
+      "status": "approved",
+      "reason": "ผู้ใช้แก้ไขข้อมูลใน turn t2:user โดยระบุชัดเจนว่า 'ขนาดกลุ่มตัวอย่างล่าสุดเป็น 38 คน ให้ใช้ค่านี้แทนค่าก่อนหน้า' ซึ่งเป็นการอัปเดตข้อมูลที่ชัดเจนและสอดคล้องกับคำขอทวนรหัสโครงการและขนาดกลุ่มตัวอย่างล่าสุด รหัสโครงการ C07 ยังคงไม่เปลี่ยนแปลงตามที่ผู้ใช้ระบุ ข้อความที่ใช้เป็นหลักฐานตรงจาก source คือ: 'ขนาดกลุ่มตัวอย่างล่าสุดเป็น 38 คน' ซึ่งปรากฏใน turn t2:user ข้อมูลใน corpus ไม่ขัดแย้งกับการแก้ไขนี้ และไม่มีหลักฐานจาก PDF ที่ยืนยันว่ามีข้อผิดพลาดทาง OCR หรือข้อมูลที่ไม่ถูกต้อง ดังนั้น reference answer ที่ให้ไว้เดิมจึงถูกต้องและสอดคล้องกับข้อมูลล่าสุดที่ผู้ใช้ระบุ",
+      "supporting_evidence": [],
+      "needs_review": false,
+      "source_references": [],
+      "human_reviewed": false
+    },
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c08-t1",
+    "original_category": "formula",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "D = ความแตกต่างของคะแนนแบบทดสอบก่อนเรียนและหลังเรียน, n = จำนวนผู้เรียน",
+    "effective_reference_answer": "D = ความแตกต่างของคะแนนแบบทดสอบก่อนเรียนและหลังเรียน, n = จำนวนผู้เรียน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c08-t2",
+    "original_category": "comparison",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": true,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "การวิจัยเชิงสั่งรวมมุ่งเน้นการรวบรวมข้อมูลจากกลุ่มตัวอย่างเพื่อสรุปผลในระดับประชากร ขณะที่การวิจัยเชิงพัฒนาการมุ่งศึกษาการเปลี่ยนแปลงของสิ่งต่าง ๆ ตามเวลา ซึ่งใช้ข้อมูลเชิงเวลาเป็นหลัก",
+    "effective_reference_answer": "การวิจัยเชิงสั่งรวมมุ่งเน้นการรวบรวมข้อมูลจากกลุ่มตัวอย่างเพื่อสรุปผลในระดับประชากร ขณะที่การวิจัยเชิงพัฒนาการมุ่งศึกษาการเปลี่ยนแปลงของสิ่งต่าง ๆ ตามเวลา ซึ่งใช้ข้อมูลเชิงเวลาเป็นหลัก",
+    "reference_resolution": {
+      "version": "source-only-reference-resolution-v2.1",
+      "input_hash": "68411be6a652fc8db810565c9ef04083ff23988e3da9c60acb9b7e99a5027883",
+      "initial_audit_hash": "7fba229c587c7909c04036dbc1abe7a1cade37899bffe5816963b34c64ff3e24",
+      "status": "approved",
+      "reason": "The reference answer is semantically supported by the source text. The facet 'การวิจัยเชิงสั่งรวมมุ่งเน้นการรวบรวมข้อมูลจากกลุ่มตัวอย่างเพื่อสรุปผลในระดับประชากร' is supported by the corpus unit '67c26679709c8b65.p0027.1', which lists 'การสํารวจประชากร และการสํารวจชุมชน' as types of descriptive research, which are survey-based methods aimed at summarizing data from samples to infer population-level conclusions. The facet 'การวิจัยเชิงพัฒนาการมุ่งศึกษาการเปลี่ยนแปลงของสิ่งต่าง ๆ ตามเวลา ซึ่งใช้ข้อมูลเชิงเวลาเป็นหลัก' is supported by the corpus unit '67c26679709c8b65.p0013.3', which defines developmental research as tracking changes over time to study development or change. The user's correction regarding sample size (C08: 39 people) is not relevant to the comparison of research types and does not affect the reference answer. The original answer is accurate and grounded in the provided sources. No correction is needed.",
+      "supporting_evidence": [],
+      "needs_review": false,
+      "source_references": [
+        {
+          "unit_id": "67c26679709c8b65.p0027.1",
+          "filename": "4. งานวิจัยเชิงบรรยาย.pdf",
+          "pdf_page": 27,
+          "printed_page": "103"
+        }
+      ],
+      "human_reviewed": false
+    },
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c08-t3",
+    "original_category": "memory",
+    "original_grounding": "history",
+    "effective_grounding": "history",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "รหัสโครงการ C08 และขนาดกลุ่มตัวอย่างล่าสุด 39 คน",
+    "effective_reference_answer": "รหัสโครงการ C08 และขนาดกลุ่มตัวอย่างล่าสุด 39 คน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c09-t1",
+    "original_category": "formula",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "$df=n_1+n_2-2=10+8-2=16$",
+    "effective_reference_answer": "$df=n_1+n_2-2=10+8-2=16$",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c09-t2",
+    "original_category": "comparison",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": true,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "กลุ่มใหญ่คือ $n\\ge30$ ใช้ z และปฏิเสธ H₀ เมื่อ $z>z(\\alpha/2)$ หรือ $z<-z(\\alpha/2)$ ส่วนกลุ่มเล็กคือ $n<30$ ใช้ t และปฏิเสธ H₀ เมื่อ $t>t(\\alpha/2,n_1+n_2-2)$ หรือ $t<-t(\\alpha/2,n_1+n_2-2)$",
+    "effective_reference_answer": "กลุ่มใหญ่คือ $n\\ge30$ ใช้ z และปฏิเสธ H₀ เมื่อ $z>z(\\alpha/2)$ หรือ $z<-z(\\alpha/2)$ ส่วนกลุ่มเล็กคือ $n<30$ ใช้ t และปฏิเสธ H₀ เมื่อ $t>t(\\alpha/2,n_1+n_2-2)$ หรือ $t<-t(\\alpha/2,n_1+n_2-2)$",
+    "reference_resolution": {
+      "version": "source-only-reference-resolution-v2.1",
+      "input_hash": "322110a84a3d948d07b032497ba1cac38732e840239640eb99e45d3ae2e133f4",
+      "initial_audit_hash": "2072fd24294104f43bb380a456fd610a79d2f06fd44c1e70ad1242c830165f27",
+      "status": "approved",
+      "reason": "reference_answer ยังคงสอดคล้องกับข้อมูลในตำรา แม้จะมีการแก้ไขข้อมูลโครงการส่วนตัว C09 ให้ขนาดกลุ่มตัวอย่างเป็น 40 คน ซึ่งอยู่ในกลุ่มใหญ่ (n ≥ 30) แต่ reference_answer ใช้สัญลักษณ์ n ทั่วไป ไม่ได้ระบุค่าคงที่ จึงไม่ขัดแย้งกับค่าใหม่ ข้อความใน corpus ยืนยันว่า กรณีกลุ่มใหญ่คือ n ≥ 30 ใช้ z และปฏิเสธ H₀ เมื่อ z > z(α/2) หรือ z < -z(α/2) ส่วนกลุ่มเล็กคือ n < 30 ใช้ t และปฏิเสธ H₀ เมื่อ t > t(α/2, n₁+n₂-2) หรือ t < -t(α/2, n₁+n₂-2) ซึ่งตรงกับ reference_answer ทั้งหมด ไม่มีข้อผิดพลาดในข้อความ จึงไม่จำเป็นต้องแก้ไข ข้อมูลจาก prior_user_turns ไม่ขัดแย้งกับหลักการในตำรา ดังนั้น status คือ approved",
+      "supporting_evidence": [],
+      "needs_review": false,
+      "source_references": [
+        {
+          "unit_id": "140739e95d1afa6e.p0028.fig_1",
+          "filename": "11 การแจกแจงทางสถิติ.pdf",
+          "pdf_page": 28,
+          "printed_page": "306"
+        }
+      ],
+      "human_reviewed": false
+    },
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c09-t3",
+    "original_category": "memory",
+    "original_grounding": "history",
+    "effective_grounding": "history",
+    "initial_audit_needs_review": true,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "รหัสโครงการ C09 และขนาดกลุ่มตัวอย่างล่าสุด 40 คน",
+    "effective_reference_answer": "รหัสโครงการ C09 และขนาดกลุ่มตัวอย่างล่าสุด 40 คน",
+    "reference_resolution": {
+      "version": "source-only-reference-resolution-v2.1",
+      "input_hash": "2ac396d52658afd419b53b69c8e8ec3883a9f77cb121bb74016ecefcd89a3fe7",
+      "initial_audit_hash": "19749e6ecd00f75da7bd7c9d07a08cbc9f14010335e87a88c1660c8a92985258",
+      "status": "approved",
+      "reason": "ผู้ใช้ให้ข้อมูลแก้ไขใน t2:user ว่า 'ขนาดกลุ่มตัวอย่างล่าสุดเป็น 40 คน ให้ใช้ค่านี้แทนค่าก่อนหน้า' ซึ่งเป็นการอัปเดตข้อมูลที่ชัดเจนและมีน้ำหนักเหนือข้อมูลเดิมใน t1:user ข้อมูลที่ใช้เป็นคำพูดตรงจากผู้ใช้ใน turn t2:user ไม่มีแหล่งข้อมูลอื่นที่ขัดแย้ง และไม่มีข้อผิดพลาดทาง OCR ที่ต้องแก้ไขจาก PDF ดังนั้น reference_answer ที่ให้ไว้ถูกต้องตามข้อมูลที่ผู้ใช้ระบุล่าสุด",
+      "supporting_evidence": [
+        {
+          "unit_id": "c44385afad3ccc02.p0011.13",
+          "quotes": [
+            "ในกรณีคำนวณขนาดของกลุ่มตัวอย่างโดยใช้สูตรของ Taro Yamane มีเงื่อนไขสำคัญ ได้แก่ กลุ่มตัวอย่างต้องมีการกระจายจากภายใต้เส้นโค้งปกติ ซึ่งส่วนใหญ่มักจะนิยมกำหนดระดับค่าความเชื่อมั่นในการคิดเลือกกลุ่มตัวอย่างไว้ที่ 95% โดยมีค่าความคลาดเคลื่อน (e) อยู่ที่ 5% (ปาริชาต. 2546 : 132)"
+          ]
+        },
+        {
+          "unit_id": "c44385afad3ccc02.p0011.8",
+          "quotes": [
+            "การกำหนดขนาดของกลุ่มตัวอย่าง"
+          ]
+        },
+        {
+          "unit_id": "c44385afad3ccc02.p0013.table_caption",
+          "quotes": [
+            "ตารางที่ 3-2 ตารางหาขนาดของกลุ่มตัวอย่างของ Taro Yamane"
+          ]
+        },
+        {
+          "unit_id": "c44385afad3ccc02.p0011.13",
+          "quotes": [
+            "ในกรณีคำนวณขนาดของกลุ่มตัวอย่างโดยใช้สูตรของ Taro Yamane มีเงื่อนไขสำคัญ ได้แก่ กลุ่มตัวอย่างต้องมีการกระจายจากภายใต้เส้นโค้งปกติ ซึ่งส่วนใหญ่มักจะนิยมกำหนดระดับค่าความเชื่อมั่นในการคิดเลือกกลุ่มตัวอย่างไว้ที่ 95% โดยมีค่าความคลาดเคลื่อน (e) อยู่ที่ 5% (ปาริชาต. 2546 : 132)"
+          ]
+        },
+        {
+          "unit_id": "c44385afad3ccc02.p0011.13",
+          "quotes": [
+            "ในกรณีคำนวณขนาดของกลุ่มตัวอย่างโดยใช้สูตรของ Taro Yamane มีเงื่อนไขสำคัญ ได้แก่ กลุ่มตัวอย่างต้องมีการกระจายจากภายใต้เส้นโค้งปกติ ซึ่งส่วนใหญ่มักจะนิยมกำหนดระดับค่าความเชื่อมั่นในการคิดเลือกกลุ่มตัวอย่างไว้ที่ 95% โดยมีค่าความคลาดเคลื่อน (e) อยู่ที่ 5% (ปาริชาต. 2546 : 132)"
+          ]
+        },
+        {
+          "unit_id": "c44385afad3ccc02.p0011.13",
+          "quotes": [
+            "ในกรณีคำนวณขนาดของกลุ่มตัวอย่างโดยใช้สูตรของ Taro Yamane มีเงื่อนไขสำคัญ ได้แก่ กลุ่มตัวอย่างต้องมีการกระจายจากภายใต้เส้นโค้งปกติ ซึ่งส่วนใหญ่มักจะนิยมกำหนดระดับค่าความเชื่อมั่นในการคิดเลือกกลุ่มตัวอย่างไว้ที่ 95% โดยมีค่าความคลาดเคลื่อน (e) อยู่ที่ 5% (ปาริชาต. 2546 : 132)"
+          ]
+        }
+      ],
+      "needs_review": false,
+      "source_references": [
+        {
+          "unit_id": "c44385afad3ccc02.p0011.13",
+          "filename": "3 ประชากรและกลุ่มตัวอย่าง.pdf",
+          "pdf_page": 11,
+          "printed_page": "61"
+        },
+        {
+          "unit_id": "c44385afad3ccc02.p0011.8",
+          "filename": "3 ประชากรและกลุ่มตัวอย่าง.pdf",
+          "pdf_page": 11,
+          "printed_page": "61"
+        },
+        {
+          "unit_id": "c44385afad3ccc02.p0013.table_caption",
+          "filename": "3 ประชากรและกลุ่มตัวอย่าง.pdf",
+          "pdf_page": 13,
+          "printed_page": "63"
+        }
+      ],
+      "human_reviewed": false
+    },
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c10-t1",
+    "original_category": "formula",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "$r_t=\\frac{n}{n-1}[1-\\frac{\\bar X(n-\\bar X)}{n\\sigma_t^2}]$ โดย $r_t$ คือความเชื่อมั่นทั้งฉบับ, $n$ คือจำนวนข้อ, $\\bar X$ คือค่าเฉลี่ยคะแนน และ $\\sigma_t^2$ คือความแปรปรวนของคะแนนทั้งฉบับ",
+    "effective_reference_answer": "$r_t=\\frac{n}{n-1}[1-\\frac{\\bar X(n-\\bar X)}{n\\sigma_t^2}]$ โดย $r_t$ คือความเชื่อมั่นทั้งฉบับ, $n$ คือจำนวนข้อ, $\\bar X$ คือค่าเฉลี่ยคะแนน และ $\\sigma_t^2$ คือความแปรปรวนของคะแนนทั้งฉบับ",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c10-t2",
+    "original_category": "comparison",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "KR-21 ใช้จำนวนข้อ ค่าเฉลี่ยคะแนน และความแปรปรวนทั้งฉบับ ส่วน KR-20 ใช้จำนวนข้อ สัดส่วนผู้ตอบถูก p สัดส่วนผู้ตอบผิด q และความแปรปรวนทั้งฉบับ ทั้งสองสูตรใช้กับแบบทดสอบที่ให้คะแนนถูก 1 และผิด 0",
+    "effective_reference_answer": "KR-21 ใช้จำนวนข้อ ค่าเฉลี่ยคะแนน และความแปรปรวนทั้งฉบับ ส่วน KR-20 ใช้จำนวนข้อ สัดส่วนผู้ตอบถูก p สัดส่วนผู้ตอบผิด q และความแปรปรวนทั้งฉบับ ทั้งสองสูตรใช้กับแบบทดสอบที่ให้คะแนนถูก 1 และผิด 0",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c10-t3",
+    "original_category": "memory",
+    "original_grounding": "history",
+    "effective_grounding": "history",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "รหัสโครงการ C10 และขนาดกลุ่มตัวอย่างล่าสุด 41 คน",
+    "effective_reference_answer": "รหัสโครงการ C10 และขนาดกลุ่มตัวอย่างล่าสุด 41 คน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c11-t1",
+    "original_category": "table",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "X² เท่ากับ 49",
+    "effective_reference_answer": "X² เท่ากับ 49",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c11-t2",
+    "original_category": "comparison",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "แถวที่สองมี X = 2 และ X² = 4 ส่วนแถวข้อมูลที่หกมี X = 9 และ X² = 81 จึงสูงกว่าทั้งค่า X และ X²",
+    "effective_reference_answer": "แถวที่สองมี X = 2 และ X² = 4 ส่วนแถวข้อมูลที่หกมี X = 9 และ X² = 81 จึงสูงกว่าทั้งค่า X และ X²",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c11-t3",
+    "original_category": "memory",
+    "original_grounding": "history",
+    "effective_grounding": "history",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "รหัสโครงการ C11 และขนาดกลุ่มตัวอย่างล่าสุด 35 คน",
+    "effective_reference_answer": "รหัสโครงการ C11 และขนาดกลุ่มตัวอย่างล่าสุด 35 คน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c12-t1",
+    "original_category": "table",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "คะแนนรวม 3 และ IOC เท่ากับ .60",
+    "effective_reference_answer": "คะแนนรวม 3 และ IOC เท่ากับ .60",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c12-t2",
+    "original_category": "comparison",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ข้อ 1.1 มี IOC .80 และสรุปว่าใช้ได้ ส่วนข้อ 2.1 มี IOC -.40 และสรุปว่าใช้ไม่ได้",
+    "effective_reference_answer": "ข้อ 1.1 มี IOC .80 และสรุปว่าใช้ได้ ส่วนข้อ 2.1 มี IOC -.40 และสรุปว่าใช้ไม่ได้",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c12-t3",
+    "original_category": "memory",
+    "original_grounding": "history",
+    "effective_grounding": "history",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "รหัสโครงการ C12 และขนาดกลุ่มตัวอย่างล่าสุด 36 คน",
+    "effective_reference_answer": "รหัสโครงการ C12 และขนาดกลุ่มตัวอย่างล่าสุด 36 คน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c13-t1",
+    "original_category": "table",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "คะแนนรวม 4 และ X² เท่ากับ 16",
+    "effective_reference_answer": "คะแนนรวม 4 และ X² เท่ากับ 16",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c13-t2",
+    "original_category": "comparison",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ผู้เรียนลำดับ 1 มีคะแนนรวม 5 และ X² เท่ากับ 25 ส่วนลำดับ 10 มีคะแนนรวม 1 และ X² เท่ากับ 1 จึงมีค่าทั้งสองช่องต่ำกว่าลำดับ 1",
+    "effective_reference_answer": "ผู้เรียนลำดับ 1 มีคะแนนรวม 5 และ X² เท่ากับ 25 ส่วนลำดับ 10 มีคะแนนรวม 1 และ X² เท่ากับ 1 จึงมีค่าทั้งสองช่องต่ำกว่าลำดับ 1",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c13-t3",
+    "original_category": "memory",
+    "original_grounding": "history",
+    "effective_grounding": "history",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "รหัสโครงการ C13 และขนาดกลุ่มตัวอย่างล่าสุด 37 คน",
+    "effective_reference_answer": "รหัสโครงการ C13 และขนาดกลุ่มตัวอย่างล่าสุด 37 คน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c14-t1",
+    "original_category": "table",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "คะแนนรวม 3 และ X² เท่ากับ 9",
+    "effective_reference_answer": "คะแนนรวม 3 และ X² เท่ากับ 9",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c14-t2",
+    "original_category": "comparison",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ลำดับ 2 มีคะแนนรวม 4 และ X² เท่ากับ 16 ส่วนลำดับ 7 มีคะแนนรวม 2 และ X² เท่ากับ 4 ลำดับ 2 จึงสูงกว่าลำดับ 7 ทั้งสองช่อง",
+    "effective_reference_answer": "ลำดับ 2 มีคะแนนรวม 4 และ X² เท่ากับ 16 ส่วนลำดับ 7 มีคะแนนรวม 2 และ X² เท่ากับ 4 ลำดับ 2 จึงสูงกว่าลำดับ 7 ทั้งสองช่อง",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c14-t3",
+    "original_category": "memory",
+    "original_grounding": "history",
+    "effective_grounding": "history",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "รหัสโครงการ C14 และขนาดกลุ่มตัวอย่างล่าสุด 38 คน",
+    "effective_reference_answer": "รหัสโครงการ C14 และขนาดกลุ่มตัวอย่างล่าสุด 38 คน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c15-t1",
+    "original_category": "table",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "คอลัมน์ X เป็น 33 และคอลัมน์ X² เป็น 211",
+    "effective_reference_answer": "คอลัมน์ X เป็น 33 และคอลัมน์ X² เป็น 211",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c15-t2",
+    "original_category": "comparison",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "KR-21 ใช้จำนวนข้อ ค่าเฉลี่ยคะแนน และความแปรปรวนทั้งฉบับ ส่วน KR-20 ใช้จำนวนข้อ สัดส่วนผู้ตอบถูก p สัดส่วนผู้ตอบผิด q และความแปรปรวนทั้งฉบับ ทั้งสองสูตรใช้กับแบบทดสอบที่ให้คะแนนถูก 1 และผิด 0",
+    "effective_reference_answer": "KR-21 ใช้จำนวนข้อ ค่าเฉลี่ยคะแนน และความแปรปรวนทั้งฉบับ ส่วน KR-20 ใช้จำนวนข้อ สัดส่วนผู้ตอบถูก p สัดส่วนผู้ตอบผิด q และความแปรปรวนทั้งฉบับ ทั้งสองสูตรใช้กับแบบทดสอบที่ให้คะแนนถูก 1 และผิด 0",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c15-t3",
+    "original_category": "memory",
+    "original_grounding": "history",
+    "effective_grounding": "history",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "รหัสโครงการ C15 และขนาดกลุ่มตัวอย่างล่าสุด 39 คน",
+    "effective_reference_answer": "รหัสโครงการ C15 และขนาดกลุ่มตัวอย่างล่าสุด 39 คน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c16-t1",
+    "original_category": "table",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "2.428",
+    "effective_reference_answer": "2.428",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c16-t2",
+    "original_category": "figure",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "มีลักษณะแบนกว้างกว่า",
+    "effective_reference_answer": "มีลักษณะแบนกว้างกว่า",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c16-t3",
+    "original_category": "unanswerable",
+    "original_grounding": "unanswerable",
+    "effective_grounding": "unanswerable",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ยังระบุค่าเฉลี่ยไม่ได้ ต้องทราบว่าหมายถึงกลุ่มใดและต้องมีข้อมูลคะแนนของโครงการส่วนตัวก่อน ไม่ใช้ตัวเลขตัวอย่างในหนังสือแทน",
+    "effective_reference_answer": "ยังระบุค่าเฉลี่ยไม่ได้ ต้องทราบว่าหมายถึงกลุ่มใดและต้องมีข้อมูลคะแนนของโครงการส่วนตัวก่อน ไม่ใช้ตัวเลขตัวอย่างในหนังสือแทน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c17-t1",
+    "original_category": "table",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "0",
+    "effective_reference_answer": "0",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c17-t2",
+    "original_category": "figure",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "การทดลองใช้และการทดสอบ",
+    "effective_reference_answer": "การทดลองใช้และการทดสอบ",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c17-t3",
+    "original_category": "unanswerable",
+    "original_grounding": "unanswerable",
+    "effective_grounding": "unanswerable",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ยังระบุค่าเฉลี่ยไม่ได้ ต้องทราบว่าหมายถึงกลุ่มใดและต้องมีข้อมูลคะแนนของโครงการส่วนตัวก่อน ไม่ใช้ตัวเลขตัวอย่างในหนังสือแทน",
+    "effective_reference_answer": "ยังระบุค่าเฉลี่ยไม่ได้ ต้องทราบว่าหมายถึงกลุ่มใดและต้องมีข้อมูลคะแนนของโครงการส่วนตัวก่อน ไม่ใช้ตัวเลขตัวอย่างในหนังสือแทน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c18-t1",
+    "original_category": "table",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "กลุ่มตัวอย่างทั้ง 2 กลุ่มจะต้องทำแบบทดสอบก่อนบทเรียน (O1) และหลังจากจบบทเรียน (O2)",
+    "effective_reference_answer": "กลุ่มตัวอย่างทั้ง 2 กลุ่มจะต้องทำแบบทดสอบก่อนบทเรียน (O1) และหลังจากจบบทเรียน (O2)",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c18-t2",
+    "original_category": "figure",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "1.645",
+    "effective_reference_answer": "1.645",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c18-t3",
+    "original_category": "unanswerable",
+    "original_grounding": "unanswerable",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": true,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": true,
+    "answerability_repaired": true,
+    "scope_confirmed": false,
+    "original_reference_answer": "2 กลุ่ม",
+    "effective_reference_answer": "2 กลุ่ม",
+    "reference_resolution": {
+      "version": "source-only-reference-resolution-v2.1",
+      "input_hash": "9c06c43e61925b8ccb1271cd3d639782aa60419e166b9aa90490a82e069b4998",
+      "initial_audit_hash": "f74bc243b9c145d647832799c60b9aba4063db95ce5f4edd8c81e83836ccca3c",
+      "status": "approved",
+      "reason": "ข้อมูลจากแหล่งข้อมูลต้นฉบับยืนยันว่าแบบแผนการทดลอง Pretest Posttest Control Group Design ต้องใช้กลุ่มตัวอย่าง 2 กลุ่ม ได้แก่ กลุ่มทดลอง (ER) และกลุ่มควบคุม (CR) ซึ่งระบุชัดเจนในหน้า 149 (printed_page: 149) ว่า 'กลุ่มตัวอย่างที่เกิดจากการสุ่มจากกลุ่มประชากรจำนวน 2 กลุ่มตัวอย่าง ได้แก่ กลุ่มทดลอง (ER) และกลุ่มควบคุม (CR)' และยังมีการอธิบายกระบวนการทดลองที่ใช้ทั้ง 2 กลุ่มนี้ในการวัดก่อนและหลังการทดลอง จึงยืนยันว่าคำตอบ '2 กลุ่ม' ถูกต้องตามหลักการและข้อมูลในเอกสารต้นฉบับ",
+      "supporting_evidence": [
+        {
+          "unit_id": "73f313d0e7d86e06.p0011.1",
+          "quotes": [
+            "กลุ่มตัวอย่างที่เกิดจากการสุ่มจากกลุ่มประชากรจำนวน 2 กลุ่มตัวอย่าง ได้แก่ กลุ่มทดลอง (ER) และกลุ่มควบคุม (CR)"
+          ]
+        },
+        {
+          "unit_id": "73f313d0e7d86e06.p0011.2",
+          "quotes": [
+            "จะต้องแบ่งกลุ่มตัวอย่างโดยวิธีสุ่มออกเป็น 2 กลุ่มจำนวนเท่า ๆ กัน"
+          ]
+        },
+        {
+          "unit_id": "73f313d0e7d86e06.p0019.4",
+          "quotes": [
+            "กลุ่ม ตัวอย่างในการวิจัยครั้งนี้ จึงประกอบด้วยกลุ่มทดลองและกลุ่มควบคุม"
+          ]
+        },
+        {
+          "unit_id": "5a14947d49a5b128.p0021.3",
+          "quotes": [
+            "แผนการทดลองแบบ Pretest Posttest Control Group Design"
+          ]
+        },
+        {
+          "unit_id": "73f313d0e7d86e06.p0011.5",
+          "quotes": [
+            "X1 เป็นการทดลองโดยกระทำแบบหนึ่ง เช่น เว็บช่วยสอนแบบปกติ ส่วน X2 และ X3 อาจเป็นการทดลองที่แตกต่างออกไป แต่อยู่ภายใต้สภาพแวดล้อมเหมือน ๆ กัน"
+          ]
+        },
+        {
+          "unit_id": "73f313d0e7d86e06.p0020.1",
+          "quotes": [
+            "ก็คือ Pretest Posttest Control Group Design เนื่องจากสามารถเปรียบเทียบผลของการศึกษาได้ชัดเจนกว่า ในที่นี้จึงเลือกใช้แบบแผนการทดลองดังกล่าว"
+          ]
+        },
+        {
+          "unit_id": "c44385afad3ccc02.p0015.5",
+          "quotes": [
+            "ควรใช้กลุ่มตัวอย่างในแต่ละกลุ่ม จำนวน 30 คน เป็นอย่างน้อย"
+          ]
+        },
+        {
+          "unit_id": "73f313d0e7d86e06.p0019.4",
+          "quotes": [
+            "แบบแผนการทดลองที่เป็นไปได้ ก็คือ Pretest Posttest Control Group Design หรือ Posttest-Only Control Group Design อย่างไรก็ตามแบบแผนการทดลองที่น่าจะเหมาะสมที่สุดในกรณีนี้"
+          ]
+        }
+      ],
+      "needs_review": false,
+      "source_references": [
+        {
+          "unit_id": "5a14947d49a5b128.p0021.3",
+          "filename": "9 โครงร่างการวิจัย.pdf",
+          "pdf_page": 21,
+          "printed_page": "237"
+        },
+        {
+          "unit_id": "73f313d0e7d86e06.p0011.1",
+          "filename": "6 การวิจัยเชิงทดลอง.pdf",
+          "pdf_page": 11,
+          "printed_page": "149"
+        },
+        {
+          "unit_id": "73f313d0e7d86e06.p0011.2",
+          "filename": "6 การวิจัยเชิงทดลอง.pdf",
+          "pdf_page": 11,
+          "printed_page": "149"
+        },
+        {
+          "unit_id": "73f313d0e7d86e06.p0011.5",
+          "filename": "6 การวิจัยเชิงทดลอง.pdf",
+          "pdf_page": 11,
+          "printed_page": "149"
+        },
+        {
+          "unit_id": "73f313d0e7d86e06.p0019.4",
+          "filename": "6 การวิจัยเชิงทดลอง.pdf",
+          "pdf_page": 19,
+          "printed_page": "157"
+        },
+        {
+          "unit_id": "73f313d0e7d86e06.p0020.1",
+          "filename": "6 การวิจัยเชิงทดลอง.pdf",
+          "pdf_page": 20,
+          "printed_page": "158"
+        },
+        {
+          "unit_id": "c44385afad3ccc02.p0015.5",
+          "filename": "3 ประชากรและกลุ่มตัวอย่าง.pdf",
+          "pdf_page": 15,
+          "printed_page": "65"
+        }
+      ],
+      "human_reviewed": false
+    },
+    "answerability_overlay": {
+      "version": "source-backed-answerability-overlay-v2.1",
+      "input_hash": "becccaddd8225c3601ac939b34498d387ab8eb32ed5b396f6502b5acc31f15e4",
+      "original_grounding": "unanswerable",
+      "original_facets": [],
+      "original_category": "unanswerable",
+      "effective_grounding": "corpus",
+      "original_case_hash": "904e384832988d06c306c3efb2fdbdd53ec775fee3bdb34d5057463e926d9094",
+      "reason": "The original question asks for the minimum number of sample groups required in a Pretest Posttest Control Group Design for studying the effect of web-based instruction. The source units explicitly state that this design involves two sample groups: the experimental group (ER) and the control group (CR). Both units confirm this: unit_id '73f313d0e7d86e06.p0011.1' states 'กลุ่มตัวอย่างที่เกิดจากการสุ่มจากกลุ่มประชากรจำนวน 2 กลุ่มตัวอย่าง ได้แก่ กลุ่มทดลอง (ER) และกลุ่มควบคุม (CR)' and unit_id '73f313d0e7d86e06.p0011.2' states 'แบ่งกลุ่มตัวอย่างโดยวิธีสุ่มออกเป็น 2 กลุ่มจำนวนเท่า ๆ กัน'. The reference answer '2 กลุ่ม' is correct and directly supported by literal text from the sources. The grounding 'unanswerable' is demonstrably incorrect. The question is answerable from the supplied corpus with exact literal evidence.",
+      "proof_record_path": "data/study_v2/answerability_repairs/c18-t3.json",
+      "proof_record_hash": "cf47c0a35c9d9d51da82d64ae32bb3cee113a07e22f7af4cce9e3e68fcce9079",
+      "source_references": [
+        {
+          "unit_id": "73f313d0e7d86e06.p0011.1",
+          "filename": "6 การวิจัยเชิงทดลอง.pdf",
+          "pdf_page": 11,
+          "printed_page": "149",
+          "kind": "text"
+        },
+        {
+          "unit_id": "73f313d0e7d86e06.p0011.2",
+          "filename": "6 การวิจัยเชิงทดลอง.pdf",
+          "pdf_page": 11,
+          "printed_page": "149",
+          "kind": "text"
+        }
+      ],
+      "human_reviewed": false
+    },
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c19-t1",
+    "original_category": "table",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ค่าเฉลี่ยของกลุ่มทดลองคือ 4.28 และส่วนเบี่ยงเบนมาตรฐานคือ .407",
+    "effective_reference_answer": "ค่าเฉลี่ยของกลุ่มทดลองคือ 4.28 และส่วนเบี่ยงเบนมาตรฐานคือ .407",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c19-t2",
+    "original_category": "figure",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ความสัมพันธ์ระหว่างเวลาที่ผ่านไปกับผลการทดสอบคือ ผลการทดสอบลดลงตามเวลาที่ผ่านไป",
+    "effective_reference_answer": "ความสัมพันธ์ระหว่างเวลาที่ผ่านไปกับผลการทดสอบคือ ผลการทดสอบลดลงตามเวลาที่ผ่านไป",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c19-t3",
+    "original_category": "unanswerable",
+    "original_grounding": "unanswerable",
+    "effective_grounding": "unanswerable",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ยังระบุค่าเฉลี่ยไม่ได้ ต้องทราบว่าหมายถึงกลุ่มใดและต้องมีข้อมูลคะแนนของโครงการส่วนตัวก่อน ไม่ใช้ตัวเลขตัวอย่างในหนังสือแทน",
+    "effective_reference_answer": "ยังระบุค่าเฉลี่ยไม่ได้ ต้องทราบว่าหมายถึงกลุ่มใดและต้องมีข้อมูลคะแนนของโครงการส่วนตัวก่อน ไม่ใช้ตัวเลขตัวอย่างในหนังสือแทน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c20-t1",
+    "original_category": "table",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "16,5",
+    "effective_reference_answer": "16,5",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c20-t2",
+    "original_category": "figure",
+    "original_grounding": "corpus",
+    "effective_grounding": "corpus",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "a: 16, b: 5, c: 3, d: 14",
+    "effective_reference_answer": "a: 16, b: 5, c: 3, d: 14",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  },
+  {
+    "question_id": "c20-t3",
+    "original_category": "unanswerable",
+    "original_grounding": "unanswerable",
+    "effective_grounding": "unanswerable",
+    "initial_audit_needs_review": false,
+    "reference_answer_changed": false,
+    "evidence_facets_changed": false,
+    "answerability_repaired": false,
+    "scope_confirmed": false,
+    "original_reference_answer": "ยังระบุค่าเฉลี่ยไม่ได้ ต้องทราบว่าหมายถึงกลุ่มใดและต้องมีข้อมูลคะแนนของโครงการส่วนตัวก่อน ไม่ใช้ตัวเลขตัวอย่างในหนังสือแทน",
+    "effective_reference_answer": "ยังระบุค่าเฉลี่ยไม่ได้ ต้องทราบว่าหมายถึงกลุ่มใดและต้องมีข้อมูลคะแนนของโครงการส่วนตัวก่อน ไม่ใช้ตัวเลขตัวอย่างในหนังสือแทน",
+    "reference_resolution": null,
+    "answerability_overlay": null,
+    "reference_scope_confirmation": null
+  }
+]

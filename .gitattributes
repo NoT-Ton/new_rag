@@ -1,0 +1,7 @@
+# Preserve exact research bytes and reconstruction hashes on every platform.
+* -text
+*.docx binary
+*.xlsx binary
+*.png binary
+*.jpg binary
+*.jpeg binary

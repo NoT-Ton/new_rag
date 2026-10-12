@@ -1,0 +1,433 @@
+{
+  "version": "independent-source-only-new50-chat-semantic-inspection-v1",
+  "test_lock_hash": "c8ca48aa3495cb94118fda909f98787e367e0d59788e0c429e4e1db4437a1548",
+  "plan_hash": "9d4c66e04466301b6deda00448af38577f075aeaa2eb72b9067c2bdc9c9f7636",
+  "findings": [
+    {
+      "job_id": "nc01",
+      "question_id": "nc01-t2",
+      "status": "confirmed unsupported source scope",
+      "checkpoint_path": "data/study_v2/new_question_jobs/nc01.json",
+      "checkpoint_hash": "64ea3f21b5e0e05df0e9a1acc37027efed0256b8af5dd8045e2fc5f62ddc2674",
+      "case_hash": "867ebf41003b5c23c41f1a84695dcae1b67db9eccaf203baf79b5a71f3fede53",
+      "question": "สูตรนี้กับสูตรมัธยมเรขาคณิตมีความแตกต่างกันอย่างไรในด้านการใช้งานและข้อมูลที่ต้องการ",
+      "reference_answer": "สูตรฐานนิยม (Mo = 3Mdn - 2X̄) ใช้กับข้อมูลที่มีการแจกแจงไม่สมมาตร โดยใช้ค่าเฉลี่ยและค่ามัธยฐานในการคำนวณ ขณะที่สูตรมัธยมเรขาคณิต (GM = √[N]{X₁.X₂...Xₙ}) ใช้กับข้อมูลที่มีค่าต่อเนื่องและต้องการหาค่ากลางที่สะท้อนอัตราการเติบโตหรืออัตราส่วน เช่น อัตราดอกเบี้ยหรืออัตราการเติบโตของประชากร",
+      "source_groups": [
+        "1664d88f6c3001ca.p0017.1",
+        "1664d88f6c3001ca.p0030.1"
+      ],
+      "inspected_reserved_source_unit_ids": [
+        "1664d88f6c3001ca.p0017.1",
+        "1664d88f6c3001ca.p0017.2",
+        "1664d88f6c3001ca.p0017.3",
+        "1664d88f6c3001ca.p0017.4",
+        "1664d88f6c3001ca.p0017.5",
+        "1664d88f6c3001ca.p0017.6",
+        "1664d88f6c3001ca.p0017.7",
+        "1664d88f6c3001ca.p0017.8",
+        "1664d88f6c3001ca.p0017.9",
+        "1664d88f6c3001ca.p0017.10",
+        "1664d88f6c3001ca.p0017.11",
+        "1664d88f6c3001ca.p0017.12",
+        "1664d88f6c3001ca.p0017.13",
+        "1664d88f6c3001ca.p0017.14",
+        "1664d88f6c3001ca.p0030.1",
+        "1664d88f6c3001ca.p0030.2",
+        "1664d88f6c3001ca.p0030.3",
+        "1664d88f6c3001ca.p0030.4",
+        "1664d88f6c3001ca.p0030.5",
+        "1664d88f6c3001ca.p0030.6",
+        "1664d88f6c3001ca.p0030.7",
+        "1664d88f6c3001ca.p0030.8",
+        "1664d88f6c3001ca.p0030.9",
+        "1664d88f6c3001ca.p0030.10"
+      ],
+      "inspected_source_pack_hash": "071b4c97a4a1ee45c4ba9f8bed61bd33adf20c13b4f74d4928006c5db387175f",
+      "finding": "The reference assigns asymmetric-data conditions to the mode formula and continuous-data/growth/interest-rate use to GM. The reserved page defines GM as an Nth root of products of scores. The reserved continuous-data condition belongs to CORRELATION, not GM. These added reference claims are unsupported by the reserved source pack.",
+      "source_only_repair_direction": "Keep the reference formula chat and compare the two named formulas on their literal calculation structure and required input values; do not transfer correlation conditions to GM or add external application examples.",
+      "literal_proofs": [
+        {
+          "unit_id": "1664d88f6c3001ca.p0017.2",
+          "filename": "10 สถิติสำหรับหารวิเคราะห์ข้อมูล.pdf",
+          "pdf_page": 17,
+          "printed_page": "263",
+          "kind": "text",
+          "unit_hash": "f1a43feb5e6a9f70baf1e00bf8c38649ce2bd264ddfdf968a0e7464ab560c1c6",
+          "quote": "การหาค่าฐานนิยมเมื่อทราบค่าเฉลี่ยและค่ามัธยฐาน สามารถหาได้จากสูตรดังนี้"
+        },
+        {
+          "unit_id": "1664d88f6c3001ca.p0017.9",
+          "filename": "10 สถิติสำหรับหารวิเคราะห์ข้อมูล.pdf",
+          "pdf_page": 17,
+          "printed_page": "263",
+          "kind": "text",
+          "unit_hash": "2311733a704470a3fd11c96be101f6cd855644361ea8f1a2e6c7b5ccb451068a",
+          "quote": "เป็นรากที่ N ของผลคูณของคะแนนทุกตัวที่อยู่ในกลุ่ม"
+        },
+        {
+          "unit_id": "1664d88f6c3001ca.p0017.10",
+          "filename": "10 สถิติสำหรับหารวิเคราะห์ข้อมูล.pdf",
+          "pdf_page": 17,
+          "printed_page": "263",
+          "kind": "formula",
+          "unit_hash": "54d5a03db2f7dc47102ee731bdb8a0e74972963c351df0f6e7636bffe7dbf8a3",
+          "quote": "GM = √[N]{X₁.X₂...Xₙ}"
+        },
+        {
+          "unit_id": "1664d88f6c3001ca.p0030.5",
+          "filename": "10 สถิติสำหรับหารวิเคราะห์ข้อมูล.pdf",
+          "pdf_page": 30,
+          "printed_page": "276",
+          "kind": "text",
+          "unit_hash": "587425b16b02aa7b4b2e37fa818656695ce695d54ac507c62f21dc32931bbb27",
+          "quote": "สามารถหาค่าสัมพันธ์ได้โดยการคำนวณหาค่าสหสัมพันธ์โดยใช้สูตร"
+        }
+      ]
+    },
+    {
+      "job_id": "nc02",
+      "question_id": "nc02-t2",
+      "status": "confirmed unsupported comparison scope",
+      "checkpoint_path": "data/study_v2/new_question_jobs/nc02.json",
+      "checkpoint_hash": "3f95255c0a4aff06ab582f1bc7616f7bc16bea82c4c52c38522e1eb10b7a4c57",
+      "case_hash": "c95c0ab24e137de2b34ec0b714455e46b3c48e80f2bf33b8fb0062777a0ce2f7",
+      "question": "สูตรนี้ใช้หาค่าความเชื่อมั่นแบบแบ่งครึ่งของแบบสอบถาม แล้วเปรียบเทียบกับการสัมภาษณ์แบบไม่มีโครงสร้างในแง่ของความยืดหยุ่นในการตั้งคำถามและข้อจำกัดด้านการบันทึกข้อมูล\nขอแก้ไขข้อมูลโครงการส่วนตัว NC02: ขนาดกลุ่มตัวอย่างล่าสุดเป็น 79 คน ให้ใช้ค่านี้แทนค่าก่อนหน้า",
+      "reference_answer": "สูตรนี้ใช้หาค่าความเชื่อมั่นแบบแบ่งครึ่งของแบบสอบถาม โดยใช้สัมประสิทธิ์ของความเชื่อมโยงแบบครึ่งจับบับ (r_{1/2}) เพื่อคำนวณค่าความเชื่อมั่นทั้งจับบับ (r_t) ผ่านสูตรของเปียร์แมน บราวน์ ซึ่งมีความแม่นยำสูงเมื่อใช้กับแบบสอบถามที่มีข้อคำถามจำนวนมากและมีการวัดค่าเชิงปริมาณ ตรงกันข้ามกับการสัมภาษณ์แบบไม่มีโครงสร้าง ซึ่งมีความยืดหยุ่นสูงในการตั้งคำถามเนื่องจากไม่มีกฎเกณฑ์ตายตัว แต่ข้อจำกัดคือการบันทึกข้อมูลทำได้ยาก เนื่องจากผู้ถูกสัมภาษณ์ตอบอย่างอิสระและไม่เป็นระบบ",
+      "source_groups": [
+        "cd4fb43fed1f8e34.p0020.1",
+        "cd4fb43fed1f8e34.p0005.b01"
+      ],
+      "inspected_reserved_source_unit_ids": [
+        "cd4fb43fed1f8e34.p0020.1",
+        "cd4fb43fed1f8e34.p0020.2",
+        "cd4fb43fed1f8e34.p0020.3",
+        "cd4fb43fed1f8e34.p0020.4",
+        "cd4fb43fed1f8e34.p0020.5",
+        "cd4fb43fed1f8e34.p0020.6",
+        "cd4fb43fed1f8e34.p0020.7",
+        "cd4fb43fed1f8e34.p0020.8",
+        "cd4fb43fed1f8e34.p0005.b01",
+        "cd4fb43fed1f8e34.p0005.b02",
+        "cd4fb43fed1f8e34.p0005.b03",
+        "cd4fb43fed1f8e34.p0005.b04",
+        "cd4fb43fed1f8e34.p0005.b05",
+        "cd4fb43fed1f8e34.p0005.b06",
+        "cd4fb43fed1f8e34.p0005.b07",
+        "cd4fb43fed1f8e34.p0005.b08",
+        "cd4fb43fed1f8e34.p0005.b09",
+        "cd4fb43fed1f8e34.p0005.b10",
+        "cd4fb43fed1f8e34.p0005.b11",
+        "cd4fb43fed1f8e34.p0005.b12",
+        "cd4fb43fed1f8e34.p0005.b13"
+      ],
+      "inspected_source_pack_hash": "a03830a0823616ee469b076728c41c9090aab9c50afc05c63b1c68a25af4c526",
+      "finding": "The follow-up compares a split-half reliability FORMULA with an unstructured INTERVIEW on question flexibility and recording constraints. Its first facet cites Spearman-Brown calculation text, which does not establish questionnaire flexibility. Its reference also adds high accuracy with many items, absent from the reserved sources. The source pack contains actual Questionnaire and Unstructured Interview definitions that could ground a coherent two-aspect comparison without a formula-versus-interview claim.",
+      "source_only_repair_direction": "Keep table/correction/memory pattern. Read the two named respondent rows in turn1, then compare the same respondents by the two actual score columns in turn2. Private sample-size correction is appended by the harness and never changes a source table cell.",
+      "literal_proofs": [
+        {
+          "unit_id": "cd4fb43fed1f8e34.p0020.1",
+          "filename": "5 เครื่องมือที่ใช้ในการวิจัยและการหาคุณภาพ.pdf",
+          "pdf_page": 20,
+          "printed_page": "124",
+          "kind": "text",
+          "unit_hash": "769b6608c0f3a6f8bc53e42445bafbf6e9d7497c373d4431522b8b46db1e72d6",
+          "quote": "โดยใช้สูตรของเปียร์แมน บราวน์ (Spearman-Brown)"
+        },
+        {
+          "unit_id": "cd4fb43fed1f8e34.p0020.7",
+          "filename": "5 เครื่องมือที่ใช้ในการวิจัยและการหาคุณภาพ.pdf",
+          "pdf_page": 20,
+          "printed_page": "124",
+          "kind": "formula",
+          "unit_hash": "57517a51ec9575ba381708522993b11d5dc073d6a8bb86df0d017366e0a0b392",
+          "quote": "r_{XY} = \\frac{10(595) - (75)(78)}"
+        },
+        {
+          "unit_id": "cd4fb43fed1f8e34.p0005.b01",
+          "filename": "5 เครื่องมือที่ใช้ในการวิจัยและการหาคุณภาพ.pdf",
+          "pdf_page": 5,
+          "printed_page": "109",
+          "kind": "text",
+          "unit_hash": "dd5365e046c6efdc88bb9d24fcb25be5f65f8d7ad0974aa82a7235b961fb09a3",
+          "quote": "การตั้งคําถามจึงไม่มี กฎเกณฑ์ตายตัว"
+        },
+        {
+          "unit_id": "cd4fb43fed1f8e34.p0005.b01",
+          "filename": "5 เครื่องมือที่ใช้ในการวิจัยและการหาคุณภาพ.pdf",
+          "pdf_page": 5,
+          "printed_page": "109",
+          "kind": "text",
+          "unit_hash": "dd5365e046c6efdc88bb9d24fcb25be5f65f8d7ad0974aa82a7235b961fb09a3",
+          "quote": "ข้อเสียก็คือยากต่อการบันทึกและ การจับประเด็นของคําตอบ"
+        },
+        {
+          "unit_id": "cd4fb43fed1f8e34.p0005.b13",
+          "filename": "5 เครื่องมือที่ใช้ในการวิจัยและการหาคุณภาพ.pdf",
+          "pdf_page": 5,
+          "printed_page": "109",
+          "kind": "text",
+          "unit_hash": "1e6cf80b60606779aa273af3ea34d9cf4d5f896107b5b983e5693c02dd6ec915",
+          "quote": "แบบสอบถาม (Questionnaire) เป็นชุดของข้อคําถามที่สร้างขึ้นเพื่อให้ผู้ตอบให้ข้อมูล"
+        }
+      ]
+    },
+    {
+      "job_id": "nc03",
+      "question_id": "nc03-t2",
+      "status": "confirmed unsupported purpose and unresolved referent",
+      "checkpoint_path": "data/study_v2/new_question_jobs/nc03.json",
+      "checkpoint_hash": "4b4f5a0eb2ec371913fdb4d1eb9db056a1a3090cdfaec545cbb39ac86a8b7756",
+      "case_hash": "c2914fcb08d2fb0745d3575715f0e7d55808eff96b17d91c24267fb7180357cf",
+      "question": "สูตรนี้เปรียบเทียบสมมติฐานการวิจัยกับสมมติฐานทางสถิติอย่างไรในแง่ของวัตถุประสงค์การใช้งาน?",
+      "reference_answer": "สมมติฐานการวิจัยมุ่งเน้นการบ่งบอกความสัมพันธ์ของตัวแปรที่คาดการณ์ไว้ ขณะที่สมมติฐานทางสถิติใช้เพื่อทดสอบความสัมพันธ์เชิงปริมาณระหว่างตัวแปร",
+      "source_groups": [
+        "7e0d93c9285666b5.p0015.1",
+        "7e0d93c9285666b5.p0024.1"
+      ],
+      "inspected_reserved_source_unit_ids": [
+        "7e0d93c9285666b5.p0015.1",
+        "7e0d93c9285666b5.p0015.2",
+        "7e0d93c9285666b5.p0015.3",
+        "7e0d93c9285666b5.p0015.4",
+        "7e0d93c9285666b5.p0015.5",
+        "7e0d93c9285666b5.p0015.6",
+        "7e0d93c9285666b5.p0015.7",
+        "7e0d93c9285666b5.p0015.8",
+        "7e0d93c9285666b5.p0015.9",
+        "7e0d93c9285666b5.p0015.10",
+        "7e0d93c9285666b5.p0024.1",
+        "7e0d93c9285666b5.p0024.2",
+        "7e0d93c9285666b5.p0024.3",
+        "7e0d93c9285666b5.p0024.4",
+        "7e0d93c9285666b5.p0024.5",
+        "7e0d93c9285666b5.p0024.6",
+        "7e0d93c9285666b5.p0024.7",
+        "7e0d93c9285666b5.p0024.8",
+        "7e0d93c9285666b5.p0024.9",
+        "7e0d93c9285666b5.p0024.10",
+        "7e0d93c9285666b5.p0024.11",
+        "7e0d93c9285666b5.p0024.12",
+        "7e0d93c9285666b5.p0024.13",
+        "7e0d93c9285666b5.p0024.14",
+        "7e0d93c9285666b5.p0024.15",
+        "7e0d93c9285666b5.p0024.16",
+        "7e0d93c9285666b5.p0024.17",
+        "7e0d93c9285666b5.p0024.18",
+        "7e0d93c9285666b5.p0024.19",
+        "7e0d93c9285666b5.p0024.20",
+        "7e0d93c9285666b5.p0024.21",
+        "7e0d93c9285666b5.p0024.22",
+        "7e0d93c9285666b5.p0024.23",
+        "7e0d93c9285666b5.p0024.24"
+      ],
+      "inspected_source_pack_hash": "1c79dfa62c260ecd6d88de809cb8a1ce5523d02985ade4f73a82d52cc5aaecd3",
+      "finding": "Turn 1 defines Hypothesis and supplies no formula, yet turn 2 starts with the nonexistent referent สูตรนี้. The reference claims Statistical Hypothesis tests quantitative variable relationships, but the cited source merely lists Research Hypothesis and Statistical Hypothesis as two types. The full reserved pack contains research-hypothesis relational/comparative definitions and exercises, not the statistical-hypothesis purpose required by this comparison. Facets 1/3 and 2/4 also duplicate evidence/aspects.",
+      "source_only_repair_direction": "Keep the term/comparison/memory chat and use a comparison actually defined in the reserved pack, such as Relational Hypothesis versus Comparative Hypothesis. Name both referents and exactly the requested aspects; preserve the actual private code/sample-size history.",
+      "literal_proofs": [
+        {
+          "unit_id": "7e0d93c9285666b5.p0015.2",
+          "filename": "2 ปัญหาการวิจัยและสมมติฐานการวิจัย.pdf",
+          "pdf_page": 15,
+          "printed_page": "41",
+          "kind": "text",
+          "unit_hash": "8020a5721b4ec88a7afbf4500bc0768b6abdf371839bb5e8e45ecd28dfc8fa45",
+          "quote": "สมมติฐาน (Hypothesis) หมายถึง"
+        },
+        {
+          "unit_id": "7e0d93c9285666b5.p0015.3",
+          "filename": "2 ปัญหาการวิจัยและสมมติฐานการวิจัย.pdf",
+          "pdf_page": 15,
+          "printed_page": "41",
+          "kind": "text",
+          "unit_hash": "47bf3192e4cc0a923bbf99b0d540508b86fbbb47c1e56ee0644f6e1ec257c0c6",
+          "quote": "สมมติฐานจำแนกออกเป็น 2 ประเภทใหญ่ ๆ ได้แก่ 1) สมมติฐานการวิจัย (Research Hypothesis) และ 2) สมมติฐานทางสถิติ (Statistical Hypothesis)"
+        },
+        {
+          "unit_id": "7e0d93c9285666b5.p0015.7",
+          "filename": "2 ปัญหาการวิจัยและสมมติฐานการวิจัย.pdf",
+          "pdf_page": 15,
+          "printed_page": "41",
+          "kind": "text",
+          "unit_hash": "072d19f4397d371bc4a917c61e1a900b7864c6cb1a1dea10bf0437a1ac2729e6",
+          "quote": "สมมติฐานเชิงความสัมพันธ์ (Relational Hypothesis)"
+        },
+        {
+          "unit_id": "7e0d93c9285666b5.p0015.9",
+          "filename": "2 ปัญหาการวิจัยและสมมติฐานการวิจัย.pdf",
+          "pdf_page": 15,
+          "printed_page": "41",
+          "kind": "text",
+          "unit_hash": "c654d6f2fbb2f3877834c4f1751f649ead050915b23c908e10370067f781e288",
+          "quote": "สมมติฐานเชิงเปรียบเทียบ (Comparative Hypothesis)"
+        }
+      ]
+    },
+    {
+      "job_id": "nc04",
+      "status": "confirmed literal quote failure plus source scope restriction",
+      "draft_path": "data/study_v2/new_question_drafts/nc04.json",
+      "draft_hash": "7283b891d0a7f0770eb9c1bf2eba63390e2f8633c080cc5e7c5b34d2bc26d6e2",
+      "finding": "Definition quote normalized source สําหรับ into สำหรับ, so it was not literal. The figure source also mentions .01 with a repeated .05 sentence; the blueprint intentionally asks only the first paragraph .05 z-point and decision. No external statistical correction is introduced.",
+      "source_only_repair_direction": "Use figure .p0024.2 first paragraph only, then explicitly change topic to Content definition .p0004.b02 with a short literal clause that contains no สำ/สํา normalization-sensitive term.",
+      "literal_proofs": [
+        {
+          "unit_id": "140739e95d1afa6e.p0024.2",
+          "filename": "11 การแจกแจงทางสถิติ.pdf",
+          "pdf_page": 24,
+          "printed_page": "302",
+          "kind": "figure",
+          "unit_hash": "aeba9b23f5ba97da9599a8fd4c9652710b8ecfb9906a4ea2cf1e6a2509e1c30d",
+          "quote": "กราฟเส้นโค้งปกติ",
+          "source_locator": {
+            "paragraph_index": 0,
+            "restriction": "Use first paragraph only; no .01 paragraph or inferred correction"
+          }
+        },
+        {
+          "unit_id": "140739e95d1afa6e.p0024.2",
+          "filename": "11 การแจกแจงทางสถิติ.pdf",
+          "pdf_page": 24,
+          "printed_page": "302",
+          "kind": "figure",
+          "unit_hash": "aeba9b23f5ba97da9599a8fd4c9652710b8ecfb9906a4ea2cf1e6a2509e1c30d",
+          "quote": "ที่ระดับนัยสำคัญ .05",
+          "source_locator": {
+            "paragraph_index": 0
+          }
+        },
+        {
+          "unit_id": "5a14947d49a5b128.p0004.b02",
+          "filename": "9 โครงร่างการวิจัย.pdf",
+          "pdf_page": 4,
+          "printed_page": "220",
+          "kind": "text",
+          "unit_hash": "b1050e91bc62f88d65fbeedd0048681e830ac055cddae9fc3164541a0eff192b",
+          "quote": "เนื้อหาสาระ (Content) ได้แก่ หัวข้อเรื่อง รายละเอียดของระบบงาน เนื้อหา แนวคิด องค์ประกอบ หรือเหตุการณ์ต่าง ๆ"
+        }
+      ],
+      "source_groups": [
+        "140739e95d1afa6e.p0024.1",
+        "5a14947d49a5b128.p0004.b01"
+      ],
+      "inspected_reserved_source_unit_ids": [
+        "140739e95d1afa6e.p0024.1",
+        "140739e95d1afa6e.p0024.2",
+        "140739e95d1afa6e.p0024.3",
+        "140739e95d1afa6e.p0024.4",
+        "5a14947d49a5b128.p0004.b01",
+        "5a14947d49a5b128.p0004.b02",
+        "5a14947d49a5b128.p0004.b03",
+        "5a14947d49a5b128.p0004.b04",
+        "5a14947d49a5b128.p0004.b05",
+        "5a14947d49a5b128.p0004.b06"
+      ],
+      "inspected_source_pack_hash": "620e952f7424750d8e7628a1a85076d2192913dd3d756f6ed4fcfbec14848756"
+    },
+    {
+      "job_id": "nc05",
+      "question_id": "nc05-t1",
+      "status": "confirmed example list is not a definition",
+      "checkpoint_path": "data/study_v2/new_question_jobs/nc05.json",
+      "checkpoint_hash": "6e7bae3d0dd7181329696e6e208490f01e32dce17fadf29ac93d68dd70a96858",
+      "case_hash": "559a875bf4ff4495e6a8fa665ca83db4bc1c49b69406a9cb85e96a14d0d0485d",
+      "question": "ให้คำนิยามของตัวแปรแทรกซ้อนตามที่ระบุในเอกสาร\nข้อมูลโครงการส่วนตัวของฉันสำหรับจำในบทสนทนานี้: รหัส NC05 ขนาดกลุ่มตัวอย่าง 75 คน",
+      "reference_answer": "ตัวแปรแทรกซ้อน ได้แก่ วุฒิภาวะ อารมณ์ สภาพแวดล้อม สภาพความพร้อมของผู้ใช้ ความสนใจ และสิ่งเร้าภายนอกอื่น ๆ",
+      "finding": "The source .p0024.1 only enumerates example extraneous variables. The approved draft asks for a definition, but returns examples and adds three unrelated causal facets about data collection, sampling error and method selection. Those claims are not stated by their quoted passages.",
+      "source_only_repair_direction": "Define กลุ่มตัวอย่าง and ask its three good-sample traits from explicit .p0024.4. Preserve the exact canonical missing-private-mean follow-up and user-memory turn.",
+      "literal_proofs": [
+        {
+          "unit_id": "c44385afad3ccc02.p0024.1",
+          "filename": "3 ประชากรและกลุ่มตัวอย่าง.pdf",
+          "pdf_page": 24,
+          "printed_page": "74",
+          "kind": "text",
+          "unit_hash": "ce1e512d48396f10cfb99a96e889999332dc9971206e8439de50e6e631d5a87b",
+          "source_locator": {
+            "definition_absent_example_list_only": true
+          }
+        },
+        {
+          "unit_id": "c44385afad3ccc02.p0024.4",
+          "filename": "3 ประชากรและกลุ่มตัวอย่าง.pdf",
+          "pdf_page": 24,
+          "printed_page": "74",
+          "kind": "text",
+          "unit_hash": "746b37d51bc6b77218bb46e5d320b119890d48501cde66cd7f47b76c6740f857",
+          "quote": "เนื่องจากกลุ่มตัวอย่างเป็นตัวแทนของประชากร"
+        },
+        {
+          "unit_id": "c44385afad3ccc02.p0024.4",
+          "filename": "3 ประชากรและกลุ่มตัวอย่าง.pdf",
+          "pdf_page": 24,
+          "printed_page": "74",
+          "kind": "text",
+          "unit_hash": "746b37d51bc6b77218bb46e5d320b119890d48501cde66cd7f47b76c6740f857",
+          "quote": "ประการแรกมีจํานวนเหมาะสม"
+        },
+        {
+          "unit_id": "c44385afad3ccc02.p0024.4",
+          "filename": "3 ประชากรและกลุ่มตัวอย่าง.pdf",
+          "pdf_page": 24,
+          "printed_page": "74",
+          "kind": "text",
+          "unit_hash": "746b37d51bc6b77218bb46e5d320b119890d48501cde66cd7f47b76c6740f857",
+          "quote": "ประการที่สองมีลักษณะสอดคล้องกับวัตถุประสงค์ของการวิจัย"
+        },
+        {
+          "unit_id": "c44385afad3ccc02.p0024.4",
+          "filename": "3 ประชากรและกลุ่มตัวอย่าง.pdf",
+          "pdf_page": 24,
+          "printed_page": "74",
+          "kind": "text",
+          "unit_hash": "746b37d51bc6b77218bb46e5d320b119890d48501cde66cd7f47b76c6740f857",
+          "quote": "ประการที่สาม มีลักษณะเป็นตัวแทนที่ดีของประชากร"
+        }
+      ],
+      "source_groups": [
+        "c44385afad3ccc02.p0024.1"
+      ],
+      "inspected_reserved_source_unit_ids": [
+        "c44385afad3ccc02.p0024.1",
+        "c44385afad3ccc02.p0024.2",
+        "c44385afad3ccc02.p0024.3",
+        "c44385afad3ccc02.p0024.4"
+      ],
+      "inspected_source_pack_hash": "12f2d52b959ca2aba5f1990fb9c11546ebd5a87f2b572805426aa9a7c6a49f2a"
+    }
+  ],
+  "reviewer": "independent Codex source-only inspection",
+  "human_reviewed": false,
+  "no_API_calls": true,
+  "no_method_answers_or_scores_read": true,
+  "no_external_facts_used": true,
+  "created_at": "2026-10-04T04:57:59.663258+00:00",
+  "independent_scope_blueprints": [
+    {
+      "job_id": "nc01",
+      "path": "data/study_v2/new_question_scope_blueprints/nc01.json",
+      "hash": "a4169d442c8eb716c86eb35912dddd21980a7e48a2de087f3b855ab253eaedd6"
+    },
+    {
+      "job_id": "nc02",
+      "path": "data/study_v2/new_question_scope_blueprints/nc02.json",
+      "hash": "f7de9e2d989aa8eac504dc59b118841959939c77f4f5a34aa60e74b9aff208ad"
+    },
+    {
+      "job_id": "nc03",
+      "path": "data/study_v2/new_question_scope_blueprints/nc03.json",
+      "hash": "c1e5e6210c2ccf052e1bb65702dcd3397135589a823037c2cafec2ba30ce0ad7"
+    },
+    {
+      "job_id": "nc04",
+      "path": "data/study_v2/new_question_scope_blueprints/nc04.json",
+      "hash": "a1fb5c929d779e6c70366c44d55ecd15beb6bf9f176b5cb451289383f98d623c"
+    },
+    {
+      "job_id": "nc05",
+      "path": "data/study_v2/new_question_scope_blueprints/nc05.json",
+      "hash": "c8f7d8179ceef1207f34d9d08693fe572a4d698b32500b30824c87f87afecb84"
+    }
+  ],
+  "scope_review_note": "Source-only question blueprints with no authored gold answers; same Qwen author and independent verifier must regenerate and verify references before freeze. nc02 uses actual table-row comparisons, preserving private correction separately.",
+  "scope_reviewed_at": "2026-10-04T05:12:19.625267+00:00"
+}

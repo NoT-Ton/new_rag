@@ -1,0 +1,38 @@
+{
+  "embedding_model": "qwen/qwen3-embedding-8b",
+  "answer_model": "qwen/qwen3-30b-a3b-instruct-2507",
+  "vision_model": "qwen/qwen3-vl-30b-a3b-instruct",
+  "embedding_dimensions": 4096,
+  "query_instruction": "Given a question about Thai research methodology textbooks, retrieve passages that provide evidence to answer the question.",
+  "temperature": 0.0,
+  "chunk_tokens": 512,
+  "overlap_tokens": 64,
+  "context_tokens": 4096,
+  "candidate_k": 50,
+  "m2_candidates": 100,
+  "rrf_constant": 60,
+  "m1_term_weight": 0.2,
+  "m2_coverage_weight": 0.6,
+  "m2_relevance_weight": 0.3,
+  "m2_redundancy_weight": 0.1,
+  "mmr_lambda": 0.7,
+  "max_facets": 4,
+  "max_batch_usd": 30.0,
+  "seed": 20261003,
+  "render_dpi": 144,
+  "support_batch_size": 5,
+  "rates_usd_per_million": {
+    "embedding": {
+      "input": 0.1,
+      "output": 0.0
+    },
+    "answer": {
+      "input": 1.0,
+      "output": 5.0
+    },
+    "vision": {
+      "input": 2.0,
+      "output": 10.0
+    }
+  }
+}

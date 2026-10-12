@@ -1,0 +1,25 @@
+{
+  "pilot_answers": 36,
+  "generation_mean_usd": {
+    "B0": 0.0006081511111111111,
+    "M1": 0.00063524,
+    "M2": 0.004273352222222223,
+    "M3": 0.004222493333333333
+  },
+  "grade_mean_usd": 0.0043901,
+  "estimated_remaining_usd": 1.5802966666666667,
+  "remaining_with_50pct_buffer_usd": 2.620445,
+  "checked_at": "2026-10-04T06:28:57.047032+00:00",
+  "remaining_credits_usd": 11.679405553,
+  "budget": {
+    "batch": "preparation-v1",
+    "cap_usd": 30.0,
+    "used_and_reserved_usd": 14.76076741495,
+    "remaining_cap_usd": 15.23923258505,
+    "completed_cost_usd": 10.27665531495,
+    "retained_reservations_usd": 4.4841121
+  },
+  "within_cap": true,
+  "enough_credit": true,
+  "suggested_topup_usd": 0.0
+}

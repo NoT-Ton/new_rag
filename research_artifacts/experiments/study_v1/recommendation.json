@@ -1,0 +1,14 @@
+{
+  "status": "ai_evaluated",
+  "method": "B0",
+  "main_answers": 450,
+  "human_reviewed": false,
+  "statistically_unresolved_methods": [
+    "M1",
+    "B0"
+  ],
+  "decision_status": "awaiting_user_review",
+  "automatic_web_selection": false,
+  "quality_superiority_demonstrated": false,
+  "rationale": "AI score; unresolved 95% clustered interval uses logical cost then estimated uncached latency"
+}

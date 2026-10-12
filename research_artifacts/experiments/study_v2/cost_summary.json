@@ -1,0 +1,152 @@
+{
+  "batch": "preparation-v1",
+  "completed_cost_usd": 10.74607064495,
+  "retained_reservations_usd": 4.293251,
+  "current_v2_confirmed_cost_usd": 7.79790055,
+  "stages": [
+    {
+      "stage": "answer_generation",
+      "confirmed_usd": 0.60878888,
+      "unconfirmed_reserved_usd": 0.241507
+    },
+    {
+      "stage": "gold_answerability_repair",
+      "confirmed_usd": 0.0003491,
+      "unconfirmed_reserved_usd": 0.0
+    },
+    {
+      "stage": "gold_audit",
+      "confirmed_usd": 0.055275000000000005,
+      "unconfirmed_reserved_usd": 0.0
+    },
+    {
+      "stage": "gold_audit_vision",
+      "confirmed_usd": 0.00319965,
+      "unconfirmed_reserved_usd": 0.0
+    },
+    {
+      "stage": "gold_reference_resolution",
+      "confirmed_usd": 0.013298800000000001,
+      "unconfirmed_reserved_usd": 0.0
+    },
+    {
+      "stage": "grading_v1",
+      "confirmed_usd": 0.4264614,
+      "unconfirmed_reserved_usd": 0.0
+    },
+    {
+      "stage": "grading_v2",
+      "confirmed_usd": 6.0662082999999996,
+      "unconfirmed_reserved_usd": 1.463628
+    },
+    {
+      "stage": "new_question_authoring",
+      "confirmed_usd": 0.1162871,
+      "unconfirmed_reserved_usd": 0.0
+    },
+    {
+      "stage": "original_experiment",
+      "confirmed_usd": 1.16637439,
+      "unconfirmed_reserved_usd": 0.5046379999999999
+    },
+    {
+      "stage": "preparation",
+      "confirmed_usd": 1.36527372495,
+      "unconfirmed_reserved_usd": 2.083478
+    },
+    {
+      "stage": "reranking",
+      "confirmed_usd": 0.9245543,
+      "unconfirmed_reserved_usd": 0.0
+    }
+  ],
+  "source_reuse_has_original_logical_cost": true,
+  "includes_all_batch_preparation_and_prior_pilots": true,
+  "includes_discarded_development_calls": true,
+  "discarded_development_generation_known_paid_usd": 0.14630257,
+  "discarded_development_cost_is_already_in_ledger_not_added_again": true,
+  "discarded_development_cost_interpretation": "Known paid generation recorded in discarded dev answers, included in the batch ledger, never added to its total again. This is a lower bound: rejected/unfinished requests may have no saved answer. Archived grading may be validly reused by exact-input cache and is not allocated as discarded generation overhead.",
+  "source_usage_paid_cost_label": "Previously measured source expense; not billed again for reuse",
+  "current_generation_paid_cost_label": "New v2 generation calls only; grading listed separately",
+  "answer_and_grading_event_usage_by_phase": [
+    {
+      "scope": "new_v2_generation",
+      "phase": "v2_answer",
+      "api_calls": 1760,
+      "cache_hits": 61,
+      "logical_cost_usd": 0.4348625699999992,
+      "source_paid_cost_usd": 0.4322592299999993,
+      "current_paid_cost_usd": 0.4322592299999993
+    },
+    {
+      "scope": "new_v2_generation",
+      "phase": "v2_rerank",
+      "api_calls": 1798,
+      "cache_hits": 14,
+      "logical_cost_usd": 0.7873198999999991,
+      "source_paid_cost_usd": 0.7817275999999992,
+      "current_paid_cost_usd": 0.7817275999999992
+    },
+    {
+      "scope": "reused_v1_source",
+      "phase": "study_answer",
+      "api_calls": 3341,
+      "cache_hits": 1634,
+      "logical_cost_usd": 1.1064635400000022,
+      "source_paid_cost_usd": 0.8775259400000021,
+      "current_paid_cost_usd": 0.0
+    },
+    {
+      "scope": "v2_grading",
+      "phase": "study_v2_judge_adjudication",
+      "api_calls": 286,
+      "cache_hits": 18,
+      "logical_cost_usd": 0.8172880999999994,
+      "source_paid_cost_usd": 0.7701175999999994,
+      "current_paid_cost_usd": 0.7701175999999994
+    },
+    {
+      "scope": "v2_grading",
+      "phase": "study_v2_judge_evidence_first",
+      "api_calls": 963,
+      "cache_hits": 99,
+      "logical_cost_usd": 2.289206000000006,
+      "source_paid_cost_usd": 2.1084839000000017,
+      "current_paid_cost_usd": 2.1084839000000017
+    },
+    {
+      "scope": "v2_grading",
+      "phase": "study_v2_judge_request_first",
+      "api_calls": 947,
+      "cache_hits": 107,
+      "logical_cost_usd": 2.2627352999999992,
+      "source_paid_cost_usd": 2.069100999999998,
+      "current_paid_cost_usd": 2.069100999999998
+    }
+  ],
+  "generation_source_runs": [
+    {
+      "run_id": "528511bcbceeac31458b",
+      "main_and_matched_control_rows": 842,
+      "legacy_rows": 624,
+      "new_generation_paid_usd": 0.7262707,
+      "historical_generation_paid_usd_not_billed_again": 0.8775259400000001,
+      "logical_generation_usd": 1.84092988
+    },
+    {
+      "run_id": "b51d518253bdf664696a",
+      "main_and_matched_control_rows": 200,
+      "legacy_rows": 0,
+      "new_generation_paid_usd": 0.48771613,
+      "historical_generation_paid_usd_not_billed_again": 0,
+      "logical_generation_usd": 0.48771613
+    }
+  ],
+  "source_and_current_generation_cost_columns_are_overlapping_views_not_additive": true,
+  "event_usage_scope": "Selected1042 source/new generation and grading events only; duplicate legacy views excluded; cumulative ledger includes preparation/audit/authoring and abandoned extra old150 repeats",
+  "excluded_extra_repeat_count": 97,
+  "excluded_extra_repeat_costs_already_in_ledger_not_added_again": true,
+  "excluded_extra_repeat_known_generation_paid_usd": 0.15139928,
+  "excluded_extra_repeat_known_grading_paid_usd": 0.4129915,
+  "excluded_extra_repeat_cost_interpretation": "Known saved-response cost is a lower bound; failed/incomplete response reservations and other paid overhead remain cumulative ledger; never added again"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "outputs/study_v1/questions.jsonl",
+  "rows": 150,
+  "source_sha256": "d6349457486423b2a4462ff4d7ef4bf2dc6f339b1a798f8a413acade411fc33b",
+  "parts": [
+    {
+      "file": "part-001.jsonl",
+      "bytes": 497590,
+      "sha256": "d6349457486423b2a4462ff4d7ef4bf2dc6f339b1a798f8a413acade411fc33b"
+    }
+  ],
+  "reconstruction": "Concatenate part files in listed order as raw bytes."
+}

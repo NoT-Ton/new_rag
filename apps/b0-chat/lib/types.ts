@@ -1,0 +1,13 @@
+export type Chunk = { chunk_id: string; filename: string; pdf_page: number; printed_page: string | null; text: string; similarity?: number };
+export type Citation = { chunkId: string; filename: string; pdfPage: number; printedPage: string | null; excerpt: string };
+export type History = { turn_id: string; role: "user" | "assistant"; content: string; resolution?:Resolution|null };
+export type Memory = { source_turn_id: string; role: "user" | "assistant"; quote: string };
+export type Resolution = { standalone_query: string; needs_clarification: boolean; history_only: boolean; reason: string; context_mode?: 'standalone'|'followup'|'recall'|'clarify'; selected_turn_ids?: string[] };
+export type Diagnostic = {stage:string;attempt:number;rule:string;finishReason:string|null;inputTokens:number;outputTokens:number;contextIds:string[];repeated?:boolean;validationIssues?:{path:string;code:string}[];upstreamStatus?:number};
+export type ChatAnswer = { answer: string; citations: string[]; history_citations: string[]; insufficient_evidence: boolean; missing_information: string[]; needs_clarification: boolean; diagram?: import('./diagram').Diagram };
+export type Usage = { kind: string; model: string; inputTokens: number; outputTokens: number; costUsd: number | null; provider: string | null };
+export type AnswerResult = { answer: ChatAnswer; sources: Citation[]; citationErrors: string[]; contextIds: string[]; contextTokens: number; historyTokens: number; resolution: Resolution; usage: Usage[]; mode: "fixture" | "live"; retrievalVersion?:string; sectionCoverage?:{sectionIds:string[];complete:boolean;missingChunkIds:string[]} };
+export type Message = { id: string; role: "user" | "assistant"; content: string; status: "pending" | "complete" | "failed"; request_id: string; turn_index: number; metadata: Partial<AnswerResult>; created_at: string };
+export type Conversation = { id: string; title: string; updated_at: string };
+export type Session = { studentCode: string | null; mode: "fixture" | "live" };
+export type BeginResult = { requestId: string; lease: string; turnIndex: number; replay: boolean; result?: AnswerResult; history: History[] };

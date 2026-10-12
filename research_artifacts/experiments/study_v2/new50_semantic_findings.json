@@ -1,0 +1,387 @@
+{
+  "version": "independent-source-only-new50-semantic-inspection-v1",
+  "test_lock_hash": "c8ca48aa3495cb94118fda909f98787e367e0d59788e0c429e4e1db4437a1548",
+  "plan_hash": "9d4c66e04466301b6deda00448af38577f075aeaa2eb72b9067c2bdc9c9f7636",
+  "findings": [
+    {
+      "job_id": "n004",
+      "status": "scope_and_category_risk",
+      "source_only_reason": "Question asks general current sources but reference names only numbered item1; definition quota asks a list rather than a defined concept. The reserved pack alone cannot prove the full list.",
+      "audited_checkpoint_path": "data/study_v2/new_question_jobs/n004.json",
+      "audited_checkpoint_hash": "c4564eecaf3b75bc9d54dc465c733d552a0a55635a5291d5d57fdc3fbac5f394",
+      "audited_case_hash": "3036c80980d2ae845f30d8cceb524e07a5b54e541b49de20660e29031149cd00",
+      "question": "อะไรคือแหล่งที่มาของปัญหาการวิจัยในปัจจุบันตามที่ระบุในเอกสาร?",
+      "reference_answer": "แหล่งที่มาของปัญหาการวิจัยในปัจจุบัน ได้แก่ เครือข่าย World Wide Web",
+      "reserved_source_groups": [
+        "7e0d93c9285666b5.p0004.1"
+      ],
+      "literal_source_proof": [
+        {
+          "unit_id": "7e0d93c9285666b5.p0004.2",
+          "quote": "แหล่งที่มาของปัญหาการวิจัยในปัจจุบัน",
+          "unit_hash": "156f61bf82ee053bca86e014140e7dbbfd84ae46f4afa0a9e890e0ad4621cacb",
+          "filename": "2 ปัญหาการวิจัยและสมมติฐานการวิจัย.pdf",
+          "pdf_page": 4,
+          "printed_page": "30",
+          "kind": "heading"
+        },
+        {
+          "unit_id": "7e0d93c9285666b5.p0004.4",
+          "quote": "1. เครือข่าย World Wide Web",
+          "unit_hash": "82b9daa11321e1f9e2611ed9ece706808213361d2e1f00fa76de09f9eafd081e",
+          "filename": "2 ปัญหาการวิจัยและสมมติฐานการวิจัย.pdf",
+          "pdf_page": 4,
+          "printed_page": "30",
+          "kind": "text"
+        }
+      ],
+      "human_reviewed": false
+    },
+    {
+      "job_id": "n006",
+      "status": "confirmed_scope_defect",
+      "source_only_reason": "Reference copies the common objective of every research type as the definition of experimental research; reserved text does not distinguish experimental research.",
+      "audited_checkpoint_path": "data/study_v2/new_question_jobs/n006.json",
+      "audited_checkpoint_hash": "02b5625c10abaf55599b6cfd7615340ba3ef2064fe802ed90f6b30164127008f",
+      "audited_case_hash": "8cb1936ea872f694037c91122bf50be7f35b9f6390fd74d352872be7ad1b17e3",
+      "question": "จงอธิบายความหมายของคำว่า 'การวิจัยเชิงทดลอง' ตามที่ระบุในหนังสือ",
+      "reference_answer": "การวิจัยเชิงทดลองคือการวิจัยที่มีวัตถุประสงค์เพื่อค้นหาความจริงหรือข้อค้นพบที่เป็นประโยชน์ต่อการตัดสินใจหรือการแก้ปัญหาอย่างเป็นระบบและเชื่อถือได้ โดยใช้กระบวนการทางวิทยาศาสตร์ที่รู้เป็นผลและสามารถตรวจสอบได้ เพื่อนำผลที่ได้ไปใช้งานให้เกิดประโยชน์โดยตรงต่อองค์กรหรือบุคลากร",
+      "reserved_source_groups": [
+        "599449b3672ff4c5.p0026.1"
+      ],
+      "literal_source_proof": [
+        {
+          "unit_id": "599449b3672ff4c5.p0026.1",
+          "quote": "ซึ่งการวิจัยทุกประเภทต่างก็มีวัตถุประสงค์หลักคล้ายกันคือ เป็นการค้นหาความจริงหรือข้อค้นพบ บางประการที่เป็นประโยชน์ต่อการตัดสินใจ หรือการแก้ปัญหาอย่างเป็นระบบและเชื่อถือได้ จาก กระบวนการทางวิทยาศาสตร์ที่รู้เป็นผลและสามารถตรวจสอบได้ เพื่อนำผลที่ได้ไปใช้งาน ให้เกิดประโยชน์โดยตรงต่อองค์กรหรือบุคลากรตัวต่าง ๆ",
+          "unit_hash": "91a81dfecaeea6f9290020cb3dfecb6a28ab1ee456e49480a57a60ff4ac138f5",
+          "filename": "1 ความรู้เบื้องต้น.pdf",
+          "pdf_page": 26,
+          "printed_page": "26",
+          "kind": "text"
+        }
+      ],
+      "human_reviewed": false
+    },
+    {
+      "job_id": "n008",
+      "status": "confirmed_unresolved_referent",
+      "source_only_reason": "Single question refers to this research without identifying the knowledge-database study required by its gold.",
+      "audited_checkpoint_path": "data/study_v2/new_question_jobs/n008.json",
+      "audited_checkpoint_hash": "15b6325436d4ec85b410aaf09c8b514fbaf2173ed5516fdd8af9f2455e505679",
+      "audited_case_hash": "27f183b57ab30117793f0c974450f00024f83df8a74acfd2daa773862ceee2f2",
+      "question": "อะไรคือตัวแปรต้นในงานวิจัยนี้?",
+      "reference_answer": "ตัวแปรต้นคือ ระบบฐานข้อมูลองค์ความรู้",
+      "reserved_source_groups": [
+        "73f313d0e7d86e06.p0023.1"
+      ],
+      "literal_source_proof": [
+        {
+          "unit_id": "73f313d0e7d86e06.p0023.4",
+          "quote": "ตัวแปรอิสระหรือตัวแปรต้น : ระบบฐานข้อมูลองค์ความรู้\nตัวแปรตาม : ประสิทธิภาพของระบบจากเทคนิค Whitebox\nVariables: ตัวแปรอิสระหรือตัวแปรต้น : ระบบฐานข้อมูลองค์ความรู้; ตัวแปรตาม : ประสิทธิภาพของระบบจากเทคนิค Whitebox",
+          "unit_hash": "a4a529f1c39c3d174c86e60c0b122b347ba6172944a6db28a03db4482be607b7",
+          "filename": "6 การวิจัยเชิงทดลอง.pdf",
+          "pdf_page": 23,
+          "printed_page": "161",
+          "kind": "text"
+        }
+      ],
+      "human_reviewed": false
+    },
+    {
+      "job_id": "n012",
+      "status": "confirmed_unresolved_pair_and_scope",
+      "source_only_reason": "Single comparison does not name either study, and only one clear satisfaction aspect is requested; gold names two specific studies.",
+      "audited_checkpoint_path": "data/study_v2/new_question_jobs/n012.json",
+      "audited_checkpoint_hash": "227890842ee7a7faa7bc364f470702b423d09d765b3a4f9ace9b9c13db1a7252",
+      "audited_case_hash": "618dc8919e2bcfd0300acbe5e89c2a4446ced5e751112a5996075f4442db7587",
+      "question": "เปรียบเทียบวัตถุประสงค์ทั้งสองการวิจัยในด้านการประเมินผลการใช้งานระบบที่พัฒนาขึ้น โดยเฉพาะการเปรียบเทียบความพึงพอใจของกลุ่มเป้าหมาย",
+      "reference_answer": "การวิจัยเรื่องบทเรียนคอมพิวเตอร์วิชาโครงสร้างข้อมูลเปรียบเทียบความพึงพอใจระหว่างนักศึกษาเพศชายกับเพศหญิง ขณะที่การวิจัยเรื่องระบบฐานข้อมูลภาพเปรียบเทียบความพึงพอใจระหว่างระบบใหม่กับระบบเดิม",
+      "reserved_source_groups": [
+        "6c83478dab12b317.p0025.1",
+        "6c83478dab12b317.p0004.1"
+      ],
+      "literal_source_proof": [
+        {
+          "unit_id": "6c83478dab12b317.p0025.1",
+          "quote": "การพัฒนาและหาความพึงพอใจของผู้เรียนในการศึกษาบทเรียนคอมพิวเตอร์ วิชาโครงสร้างข้อมูลระดับ ปวส. หลักสูตรกระทรวงศึกษาธิการ (A Development and Finding of Student Satisfactory for Studying in Computer Instruction on Data Structure in High-Level Certificate Program, Ministry of Educati",
+          "unit_hash": "055214c34596a82c237599dd365768d26ca25205fe59f1af7c31d7a1e9953f09",
+          "filename": "8 การวิจัยทางด้านเทคโนโลยีสารสนเทศ-book.pdf",
+          "pdf_page": 25,
+          "printed_page": "205",
+          "kind": "text"
+        },
+        {
+          "unit_id": "6c83478dab12b317.p0025.2",
+          "quote": "การพัฒนาระบบฐานข้อมูลภาพสำหรับองค์กร (A Development of Image Database System for Organization) ",
+          "unit_hash": "96e5264915dd31469b4d6e59cf8ddf16de8389a4864ed107829daea206134e2e",
+          "filename": "8 การวิจัยทางด้านเทคโนโลยีสารสนเทศ-book.pdf",
+          "pdf_page": 25,
+          "printed_page": "205",
+          "kind": "text"
+        }
+      ],
+      "human_reviewed": false
+    },
+    {
+      "job_id": "n013",
+      "status": "confirmed_wrong_source_scope",
+      "source_only_reason": "The past-event data difficulty belongs under historical-research deficiencies, but gold assigns it to descriptive research; both reserved packs concern historical research.",
+      "audited_checkpoint_path": "data/study_v2/new_question_jobs/n013.json",
+      "audited_checkpoint_hash": "98c9a660c627fd544d903a7b3507ff6b03c17a3364f041dd05867e1666120fde",
+      "audited_case_hash": "70d81b77e211b333d5de6da3a0166b3bcf672133a56e8efe9f33682ac30fb8fa",
+      "question": "เปรียบเทียบข้อบกพร่องของการวิจัยเชิงประวัติศาสตร์กับการวิจัยเชิงบรรยายในด้านการเก็บรวบรวมข้อมูลและข้อจำกัดด้านเวลา",
+      "reference_answer": "ข้อบกพร่องของการวิจัยเชิงประวัติศาสตร์มีการเก็บรวบรวมข้อมูลจากข้อมูลชั้นทุติยภูมิมากกว่าข้อมูลชั้นปฐมภูมิ ซึ่งอาจทำให้ผลการวิจัยเกิดความคลาดเคลื่อนได้ ขณะที่การวิจัยเชิงบรรยายมีข้อจำกัดด้านเวลาเนื่องจากต้องศึกษาเหตุการณ์ที่เกิดขึ้นในอดีตที่ผ่านมา ทำให้หาข้อมูลได้ยากกว่าการวิจัยประเภทอื่น ๆ",
+      "reserved_source_groups": [
+        "67c26679709c8b65.p0025.5",
+        "67c26679709c8b65.p0022.1"
+      ],
+      "literal_source_proof": [
+        {
+          "unit_id": "67c26679709c8b65.p0025.5.1",
+          "quote": "ข้อบกพร่องของการวิจัยเชิงประวัติศาสตร์",
+          "unit_hash": "577914f520407733b3ff7f7a1e8c072f121fee5eb0cd4f97a1551321cca53746",
+          "filename": "4. งานวิจัยเชิงบรรยาย.pdf",
+          "pdf_page": 25,
+          "printed_page": "101",
+          "kind": "heading"
+        },
+        {
+          "unit_id": "67c26679709c8b65.p0025.5.1.4",
+          "quote": "3. หาข้อมูลได้ยากกว่าการวิจัยประเภทอื่น ๆ เนื่องจากเป็นการศึกษาเหตุการณ์ที่เกิดขึ้น ในอดีตที่ผ่านมา",
+          "unit_hash": "09e03c489c4edc73c3115f2932b1dd2babedf75f2d7214602833e0e5f0dfba3a",
+          "filename": "4. งานวิจัยเชิงบรรยาย.pdf",
+          "pdf_page": 25,
+          "printed_page": "101",
+          "kind": "text"
+        },
+        {
+          "unit_id": "67c26679709c8b65.p0022.6",
+          "quote": "การวิจัยเชิงประวัติศาสตร์ (Historical Research)",
+          "unit_hash": "630f9e670042daf8db2e1a2e6443c61f9e695007c298ed51ccea1e233683e03e",
+          "filename": "4. งานวิจัยเชิงบรรยาย.pdf",
+          "pdf_page": 22,
+          "printed_page": "98",
+          "kind": "heading"
+        }
+      ],
+      "human_reviewed": false
+    },
+    {
+      "job_id": "n018",
+      "status": "confirmed_generic_vs_example_mismatch",
+      "source_only_reason": "Question asks a generic Yamane formula but gold supplies only the worked example235 and0.05. Ask the printed example explicitly or supply a generic formula literally available in the reserved pack.",
+      "audited_checkpoint_path": "data/study_v2/new_question_jobs/n018.json",
+      "audited_checkpoint_hash": "dacc336af9a878c424f21d0687dc98e98c001829c3c3d729488c173285def3d1",
+      "audited_case_hash": "eb5c7685988b4453226d3d4b02392ed6bc41407a905c563dfa1ab27310301063",
+      "question": "สูตรของ Taro Yamane ที่ใช้คำนวณขนาดของกลุ่มตัวอย่างคืออะไร",
+      "reference_answer": "n=235/(1+235×0.05²)",
+      "reserved_source_groups": [
+        "c44385afad3ccc02.p0012.b01"
+      ],
+      "literal_source_proof": [
+        {
+          "unit_id": "c44385afad3ccc02.p0012.b01",
+          "quote": "ตัวอย่างเช่น ประชากรมีจํานวนทั้งหมด 235 คน ต้องการหาขนาดของกลุ่มตัวอย่าง โดยใช้สูตรของ Taro Yamane",
+          "unit_hash": "57c5861ad31d6d6cc5d362f3d6188cbb8311bcd13523115f67c335730151cfce",
+          "filename": "3 ประชากรและกลุ่มตัวอย่าง.pdf",
+          "pdf_page": 12,
+          "printed_page": "62",
+          "kind": "text"
+        },
+        {
+          "unit_id": "c44385afad3ccc02.p0012.yamane_example_formula",
+          "quote": "ตัวอย่างการใช้สูตรของ Taro Yamane\nLaTeX: n=\\frac{235}{1+235\\times .05^2}=\\frac{235}{1.5875}=148.03",
+          "unit_hash": "6cb89d8389223aa78692b02fb1faff867561256e4b80526b699cf45a6f8fd7a9",
+          "filename": "3 ประชากรและกลุ่มตัวอย่าง.pdf",
+          "pdf_page": 12,
+          "printed_page": "62",
+          "kind": "formula"
+        }
+      ],
+      "human_reviewed": false
+    },
+    {
+      "job_id": "n020",
+      "status": "referent_clarification_required",
+      "source_only_reason": "Numeric gold matches this table, but question should identify the printed book/page/table containing sets ก and ข; source cells are otherwise literal.",
+      "audited_checkpoint_path": "data/study_v2/new_question_jobs/n020.json",
+      "audited_checkpoint_hash": "aa6b39fe52017d505944bd1681131f26834e41b53d5765d3531b195dbf33a6e9",
+      "audited_case_hash": "65e540775c67c1c4d8df0f8d53e08405d6ece3296b5d42727e4adddf80bd3f40",
+      "question": "ค่ามัธยฐานของข้อมูลชุด ก และชุด ข คือเท่าใด",
+      "reference_answer": "มัธยฐานของชุด ก คือ 10 และมัธยฐานของชุด ข คือ 10",
+      "reserved_source_groups": [
+        "1664d88f6c3001ca.p0016.1"
+      ],
+      "literal_source_proof": [
+        {
+          "unit_id": "1664d88f6c3001ca.p0016.5",
+          "quote": "ชุด ก 2 3 9 10 14 16 25\nชุด ข 3 4 8 9 10 16 22 25 100\nชุด ก | ชุด ข\n--- | ---",
+          "unit_hash": "3a168747807a46a4e8dab6a8a67e2f0e26baf72032ce93becff7e731ac651444",
+          "filename": "10 สถิติสำหรับหารวิเคราะห์ข้อมูล.pdf",
+          "pdf_page": 16,
+          "printed_page": "262",
+          "kind": "table"
+        }
+      ],
+      "human_reviewed": false
+    },
+    {
+      "job_id": "n021",
+      "status": "confirmed_modality_mismatch",
+      "source_only_reason": "Table-category question asks an independent-t formula in English and cites formula units, though its reserved pack contains an actual numerical table.",
+      "audited_checkpoint_path": "data/study_v2/new_question_repairs/n021/c48e04ca047ab20dbbe0b9a6acc1f83503c5bfa2eeba81dd06c65918547a613e/approved_checkpoint.json",
+      "audited_checkpoint_hash": "c48e04ca047ab20dbbe0b9a6acc1f83503c5bfa2eeba81dd06c65918547a613e",
+      "audited_case_hash": "ec44c0e70ee3ae9a917c7b84d26324becc9fbf48ba6377449a881c6c3e2e29fe",
+      "question": "What is the formula for the independent samples t-test as presented in the source?",
+      "reference_answer": "t = (X̄₁ - X̄₂ - d₀) / √[Sₚ²(1/n₁ + 1/n₂)]",
+      "reserved_source_groups": [
+        "140739e95d1afa6e.p0027.1"
+      ],
+      "literal_source_proof": [
+        {
+          "unit_id": "140739e95d1afa6e.p0027.4",
+          "quote": "t = \\frac{(\\bar{X}_1 - \\bar{X}_2) - d_0}{\\sqrt{S_p^2[\\frac{1}{n_1} + \\frac{1}{n_2}]}}\nLaTeX: t = \\frac{(\\bar{X}_1 - \\bar{X}_2) - d_0}{\\sqrt{S_p^2[\\frac{1}{n_1} + \\frac{1}{n_2}]}}\nVariables: X̄₁; X̄₂; d₀; Sₚ²; n₁; n₂",
+          "unit_hash": "083daf181552357ca8ef4a1403b7c9a8e23dcd5076644830f389c79c730a7123",
+          "filename": "11 การแจกแจงทางสถิติ.pdf",
+          "pdf_page": 27,
+          "printed_page": "305",
+          "kind": "formula"
+        },
+        {
+          "unit_id": "140739e95d1afa6e.p0027.9",
+          "quote": "X₁ - X̄₁ | (X₁ - X̄₁)² | X₂ - X̄₂ | (X₂ - X̄₂)²\n--- | --- | --- | ---\n-3.6 | 12.96 | -.6 | .36\n-2.6 | 6.76 | .4 | .16",
+          "unit_hash": "fcf32fe29ae7e943dceeadd89251c40543c1d214a68c3e4733395edafd78d3de",
+          "filename": "11 การแจกแจงทางสถิติ.pdf",
+          "pdf_page": 27,
+          "printed_page": "305",
+          "kind": "table"
+        }
+      ],
+      "human_reviewed": false
+    },
+    {
+      "job_id": "n022",
+      "status": "referent_clarification_required",
+      "source_only_reason": "Gold8 matches person1/item1 cell but single question lacks book/page/table identity.",
+      "audited_checkpoint_path": "data/study_v2/new_question_jobs/n022.json",
+      "audited_checkpoint_hash": "7972fb69dceb456dd57112aeb49fe412d5e77e60a63f6644f93e89c871df86bd",
+      "audited_case_hash": "24faef0c8cc04e853fd77f2b9955ed9ba00e6e68e7c194ad5e7399496b60cbce",
+      "question": "ข้อ 1 ของคนที่ 1 มีค่าเท่ากับเท่าใด",
+      "reference_answer": "8",
+      "reserved_source_groups": [
+        "cd4fb43fed1f8e34.p0034.1"
+      ],
+      "literal_source_proof": [
+        {
+          "unit_id": "cd4fb43fed1f8e34.p0034.18",
+          "quote": "คนที่ | ข้อ 1 | ข้อ 2 | ข้อ 3 | ข้อ 4 | ข้อ 5 | ข้อ 6 | ข้อ 7 | ข้อ 8 | ข้อ 9 | ข้อ 10 | ข้อ 11 | ข้อ 12 | ข้อ 13 | ข้อ 14\n--- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---\n1 | 8 | 4 | 5 | 6 | 3 | 3 | 4 | 7 | 4 | 8 | 7 | 8 | 5 | 4\n2 | 7 | 5 | 7 | 4 | 6 | 4 | 7 | 3 | 5 | 3 | 6 | 8 | 6 | 4",
+          "unit_hash": "717f4ec00c0ce06a8d55eb0bdad20b83988ac3bc6c90b7bb39682cd1fa681c9c",
+          "filename": "5 เครื่องมือที่ใช้ในการวิจัยและการหาคุณภาพ.pdf",
+          "pdf_page": 34,
+          "printed_page": "138",
+          "kind": "table"
+        }
+      ],
+      "human_reviewed": false
+    },
+    {
+      "job_id": "n023",
+      "status": "confirmed_missing_requested_part",
+      "source_only_reason": "Question requests per-subject AND overall SD, but gold lists only7per-subject values; the source table has no overall row.",
+      "audited_checkpoint_path": "data/study_v2/new_question_repairs/n023/70dafba1a42899721f3e1f6af0d3eb412cfde3b7bdd949ab15b81220b6c5e7a2/approved_checkpoint.json",
+      "audited_checkpoint_hash": "70dafba1a42899721f3e1f6af0d3eb412cfde3b7bdd949ab15b81220b6c5e7a2",
+      "audited_case_hash": "0e860613c685f5b6308054e260f7e30dbbe846d9dfb2ff473228a5ca9bd7abe7",
+      "question": "14.1 ส่วนเบี่ยงเบนมาตรฐานรายวิชาและรวมทั้งหมด",
+      "reference_answer": "ส่วนเบี่ยงเบนมาตรฐานรายวิชาคือค่า SD ในตาราง ซึ่งมีค่าดังนี้: 1.961, 1.118, 1.238, 2.025, 1.986, 2.128, 1.899",
+      "reserved_source_groups": [
+        "1664d88f6c3001ca.p0032.1"
+      ],
+      "literal_source_proof": [
+        {
+          "unit_id": "1664d88f6c3001ca.p0032.2",
+          "quote": "วิชาชีพทางคอมพิวเตอร์ | Student / Female | Student / Male | Mean | SD\n--- | --- | --- | --- | ---\n1. Operating System | 110 | 113 | 3.78 | 1.961\n2. Data Structure and Algorithm | 104 | 102 | 4.55 | 1.118",
+          "unit_hash": "078e2d75c417fce8eb3528427b02e3ddeadffa82befdef12bc1e3f96ea383479",
+          "filename": "10 สถิติสำหรับหารวิเคราะห์ข้อมูล.pdf",
+          "pdf_page": 32,
+          "printed_page": "278",
+          "kind": "table"
+        }
+      ],
+      "human_reviewed": false
+    },
+    {
+      "job_id": "n026",
+      "status": "optional_referent_clarification_not_confirmed_defect",
+      "source_only_reason": "Printedpage67 identifies only chapter3 in this corpus; variable relation is supported by adjacent definition. Adding book/diagram identity improves precision, but missing filename alone does not establish wrong gold.",
+      "audited_checkpoint_path": "data/study_v2/new_question_jobs/n026.json",
+      "audited_checkpoint_hash": "7a2d3e53ee93f6b89bac26e2c344935b08ab4de1460611bfbc9f1f3f333e6e0d",
+      "audited_case_hash": "9b36abe3c8fb3ffb2320266ec2cf19a3a157241e383628e4bb438380c3b0cd1e",
+      "question": "อธิบายความสัมพันธ์ระหว่างตัวแปรต้นและตัวแปรตามตามแผนภาพในหน้า 67",
+      "reference_answer": "ตัวแปรต้นมีอิทธิพลต่อตัวแปรตาม แต่ตัวแปรตามไม่มีอิทธิพลต่อตัวแปรต้น",
+      "reserved_source_groups": [
+        "c44385afad3ccc02.p0017.1"
+      ],
+      "literal_source_proof": [
+        {
+          "unit_id": "c44385afad3ccc02.p0017.2",
+          "quote": "แผนภาพแสดงความสัมพันธ์ระหว่างตัวแปรต้นและตัวแปรตาม",
+          "unit_hash": "fee72b8bca892a0cf3d61bb58663c267dd96b6fb00d7cfaf8383e049b5a1827f",
+          "filename": "3 ประชากรและกลุ่มตัวอย่าง.pdf",
+          "pdf_page": 17,
+          "printed_page": "67",
+          "kind": "figure"
+        },
+        {
+          "unit_id": "c44385afad3ccc02.p0017.8",
+          "quote": "แต่ตัวแปรตามจะไม่มี อิทธิพลหรือเป็นผลทำให้ตัวแปรอิสระหรือตัวแปรต้นเกิดการเปลี่ยนแปลง",
+          "unit_hash": "fd2c3c457381b42a2964cb653bae3d04a1c70290c4291eaacbeb80d890ab718c",
+          "filename": "3 ประชากรและกลุ่มตัวอย่าง.pdf",
+          "pdf_page": 17,
+          "printed_page": "67",
+          "kind": "text"
+        }
+      ],
+      "human_reviewed": false
+    },
+    {
+      "job_id": "n028",
+      "status": "confirmed_modality_mismatch",
+      "source_only_reason": "Figure-category question asks the adjacent prose definition, not a visible diagram label/relationship. Frozen figure unit supplies only figure3-6 caption; do not invent unextracted axes/labels.",
+      "audited_checkpoint_path": "data/study_v2/new_question_jobs/n028.json",
+      "audited_checkpoint_hash": "3995485f6a3d5335eee392182cc067791aa9e14e7ae5472b4266b07a34766888",
+      "audited_case_hash": "1137f91d0fd942264d21b6147600cf2e572ff960074013991c7cd24208ef444f",
+      "question": "อธิบายความหมายของความสัมพันธ์ของตัวแปรเป็นศูนย์ตามที่ระบุในข้อความ",
+      "reference_answer": "ความสัมพันธ์ของตัวแปรเป็นศูนย์ หมายถึง การที่ตัวแปรอิสระหรือตัวแปรต้นไม่มีผลหรืออิทธิพลต่อตัวแปรตาม หรือไม่พบความสัมพันธ์ระหว่างตัวแปรอิสระหรือตัวแปรต้นกับตัวแปรตาม นั่นเอง ซึ่งตัวแปรตามจะมีค่าเท่ากับค่าคงที่หรือมีค่าเป็นศูนย์ก็ได้",
+      "reserved_source_groups": [
+        "c44385afad3ccc02.p0020.1"
+      ],
+      "literal_source_proof": [
+        {
+          "unit_id": "c44385afad3ccc02.p0020.1",
+          "quote": "3. ความสัมพันธ์ของตัวแปรเป็นศูนย์\nความสัมพันธ์ของตัวแปรเป็นศูนย์ หมายถึง การที่ตัวแปรอิสระหรือตัวแปรต้นไม่มีผลหรืออิทธิพลต่อตัวแปรตาม หรือไม่พบความสัมพันธ์ระหว่างตัวแปรอิสระหรือตัวแปรต้นกับตัวแปรตาม นั่นเอง ซึ่งตัวแปรตามจะมีค่าเท่ากับค่าคงที่หรือมีค่าเป็นศูนย์ก็ได้ (ปริชาต. 2546 ",
+          "unit_hash": "5b6a800a604b6801345afdaa3a1e5d6d13cc2f6514ed42d8096a9a0d7706863a",
+          "filename": "3 ประชากรและกลุ่มตัวอย่าง.pdf",
+          "pdf_page": 20,
+          "printed_page": "70",
+          "kind": "text"
+        },
+        {
+          "unit_id": "c44385afad3ccc02.p0020.2",
+          "quote": "ภาพที่ 3-6 ความสัมพันธ์ของตัวแปรเป็นศูนย์\nCaption: ภาพที่ 3-6 ความสัมพันธ์ของตัวแปรเป็นศูนย์",
+          "unit_hash": "b7465ef902766af9612c64e265a3ac820758d0f9829638b620dacd8db6876f24",
+          "filename": "3 ประชากรและกลุ่มตัวอย่าง.pdf",
+          "pdf_page": 20,
+          "printed_page": "70",
+          "kind": "figure"
+        }
+      ],
+      "human_reviewed": false
+    }
+  ],
+  "no_method_answers_or_scores_read": true,
+  "no_external_facts_used": true,
+  "no_API_calls": true,
+  "human_reviewed": false,
+  "reviewer": "independent AI source inspection",
+  "created_at": "2026-10-04T04:42:14.928734+00:00"
+}

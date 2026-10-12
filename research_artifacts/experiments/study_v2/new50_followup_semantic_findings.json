@@ -1,0 +1,527 @@
+{
+  "version": "independent-source-only-new50-followup-semantic-inspection-v1",
+  "test_lock_hash": "c8ca48aa3495cb94118fda909f98787e367e0d59788e0c429e4e1db4437a1548",
+  "plan_hash": "9d4c66e04466301b6deda00448af38577f075aeaa2eb72b9067c2bdc9c9f7636",
+  "findings": [
+    {
+      "job_id": "n004",
+      "question_id": "n004-t1",
+      "status": "unasked compulsory facets",
+      "finding": "The question requests WWW meaning and communication tool. Facets 3 and 4 additionally require unrestricted information access and search behavior, which are outside the two requested parts and absent from the reference answer. These are literal source facts, but should not be compulsory grading obligations for this question.",
+      "checkpoint_path": "data/study_v2/new_question_jobs/n004.json",
+      "checkpoint_hash": "1765fc2a736109c3365d6e0de8200bb196ee9dfdcdc588b088b6c61aba415cb1",
+      "case_hash": "115c044ef774b721da4a08a043f34a326799fd433108e3ed8e4b3d156b60efe1",
+      "question": "ในบทเรื่องปัญหาการวิจัย เครือข่าย World Wide Web หมายถึงอะไรและใช้เครื่องมือใดในการติดต่อสื่อสาร",
+      "reference_answer": "เครือข่าย World Wide Web หมายถึง ระบบเครือข่ายที่โยงใยทั่วโลก เพื่อเชื่อมโยงคอมพิวเตอร์ให้ต่อเชื่อมถึงกัน และใช้เบราเซอร์ (Browser) เป็นเครื่องมือในการติดต่อสื่อสาร",
+      "facets": [
+        {
+          "description": "ความหมายของเครือข่าย World Wide Web",
+          "evidence": [
+            {
+              "unit_id": "7e0d93c9285666b5.p0004.5",
+              "quotes": [
+                "เครือข่าย World Wide Web เป็นระบบเครือข่ายที่โยงใยทั่วโลก เพื่อเชื่อมโยงคอมพิวเตอร์ให้ต่อเชื่อมถึงกัน"
+              ]
+            }
+          ]
+        },
+        {
+          "description": "เครื่องมือในการติดต่อสื่อสาร",
+          "evidence": [
+            {
+              "unit_id": "7e0d93c9285666b5.p0004.5",
+              "quotes": [
+                "สามารถส่งถ่ายข้อมูลซึ่งกันและกันได้โดยใช้เบราเซอร์ (Browser) เป็นเครื่องมือในการติดต่อสื่อสาร"
+              ]
+            }
+          ]
+        },
+        {
+          "description": "ลักษณะของระบบเปิดทางข้อมูล",
+          "evidence": [
+            {
+              "unit_id": "7e0d93c9285666b5.p0004.5",
+              "quotes": [
+                "แทบจะกล่าวได้ว่าเป็นระบบเปิดทางด้านข่าวสารข้อมูลที่ปราศจากการปิดกั้นใด ๆ"
+              ]
+            }
+          ]
+        },
+        {
+          "description": "การสืบค้นข้อมูลในเครือข่าย",
+          "evidence": [
+            {
+              "unit_id": "7e0d93c9285666b5.p0004.5",
+              "quotes": [
+                "สามารถสืบค้นและเข้าไปศึกษาข้อมูลได้ทุกชนิดภายในเครือข่าย World Wide Web"
+              ]
+            }
+          ]
+        }
+      ],
+      "source_groups": [
+        "7e0d93c9285666b5.p0004.1"
+      ],
+      "reserved_source_pack_hash": "32cd181c3bf79739cb0e38625a98e6750a4de1d8509e2a599beb113af7315156",
+      "literal_proofs": [
+        {
+          "facet_index": 1,
+          "unit_id": "7e0d93c9285666b5.p0004.5",
+          "filename": "2 ปัญหาการวิจัยและสมมติฐานการวิจัย.pdf",
+          "pdf_page": 4,
+          "printed_page": "30",
+          "kind": "text",
+          "unit_hash": "9490261935e3f43941446b24ed340f27161de749914ca78ee2278eabc0e21ec7",
+          "quote": "เครือข่าย World Wide Web เป็นระบบเครือข่ายที่โยงใยทั่วโลก เพื่อเชื่อมโยงคอมพิวเตอร์ให้ต่อเชื่อมถึงกัน"
+        },
+        {
+          "facet_index": 2,
+          "unit_id": "7e0d93c9285666b5.p0004.5",
+          "filename": "2 ปัญหาการวิจัยและสมมติฐานการวิจัย.pdf",
+          "pdf_page": 4,
+          "printed_page": "30",
+          "kind": "text",
+          "unit_hash": "9490261935e3f43941446b24ed340f27161de749914ca78ee2278eabc0e21ec7",
+          "quote": "สามารถส่งถ่ายข้อมูลซึ่งกันและกันได้โดยใช้เบราเซอร์ (Browser) เป็นเครื่องมือในการติดต่อสื่อสาร"
+        },
+        {
+          "facet_index": 3,
+          "unit_id": "7e0d93c9285666b5.p0004.5",
+          "filename": "2 ปัญหาการวิจัยและสมมติฐานการวิจัย.pdf",
+          "pdf_page": 4,
+          "printed_page": "30",
+          "kind": "text",
+          "unit_hash": "9490261935e3f43941446b24ed340f27161de749914ca78ee2278eabc0e21ec7",
+          "quote": "แทบจะกล่าวได้ว่าเป็นระบบเปิดทางด้านข่าวสารข้อมูลที่ปราศจากการปิดกั้นใด ๆ"
+        },
+        {
+          "facet_index": 4,
+          "unit_id": "7e0d93c9285666b5.p0004.5",
+          "filename": "2 ปัญหาการวิจัยและสมมติฐานการวิจัย.pdf",
+          "pdf_page": 4,
+          "printed_page": "30",
+          "kind": "text",
+          "unit_hash": "9490261935e3f43941446b24ed340f27161de749914ca78ee2278eabc0e21ec7",
+          "quote": "สามารถสืบค้นและเข้าไปศึกษาข้อมูลได้ทุกชนิดภายในเครือข่าย World Wide Web"
+        }
+      ]
+    },
+    {
+      "job_id": "n014",
+      "question_id": "n014-t1",
+      "status": "unasked compulsory facets",
+      "finding": "The question explicitly requests aims and limits of controlling phenomena. Facets 3 and 4 additionally require observation/measurement and the generic research process. The reference answers only the two asked aspects. Treating all four as necessary creates an inconsistent completeness target.",
+      "checkpoint_path": "data/study_v2/new_question_jobs/n014.json",
+      "checkpoint_hash": "71841ecd36ffd8a70b12bcf2195ce978b080f34518e195a1776a9cdc913b621f",
+      "case_hash": "2f786cecd8fa4bcabffb6a448ea3d79ba2cf29a45edacd4266026c8cc75a1058",
+      "question": "เปรียบเทียบการวิจัยทางการศึกษาและการวิจัยทางวิทยาศาสตร์ในแง่ของจุดมุ่งหมายและข้อจำกัดในการควบคุมปรากฏการณ์",
+      "reference_answer": "การวิจัยทางการศึกษาและวิจัยทางวิทยาศาสตร์มีจุดมุ่งหมายร่วมกันคือการอธิบาย พยากรณ์ และควบคุมปรากฏการณ์ แต่ข้อจำกัดในการควบคุมปรากฏการณ์แตกต่างกัน โดยการวิจัยทางการศึกษาเกี่ยวข้องกับมนุษย์ซึ่งมีความซับซ้อน ส่งผลให้การทดลองและควบคุมสถานการณ์ในทางวิทยาศาสตร์ไม่สามารถทำได้ในทางการศึกษา",
+      "facets": [
+        {
+          "description": "จุดมุ่งหมายร่วมกัน",
+          "evidence": [
+            {
+              "unit_id": "599449b3672ff4c5.p0009.3",
+              "quotes": [
+                "สำหรับจุดมุ่งหมายของการวิจัยทางการศึกษา จะสอดคล้องกับจุดมุ่งหมายของวิทยาศาสตร์นั้นคือ การวิจัยทางการศึกษามีจุดมุ่งหมายที่จะอธิบาย พยากรณ์ และควบคุมปรากฏการณ์ต่าง ๆ ทางการศึกษา"
+              ]
+            },
+            {
+              "unit_id": "599449b3672ff4c5.p0009.1",
+              "quotes": [
+                "อาศัยหลักการทางด้านวิทยาศาสตร์ในเชิงของความเป็นเหตุเป็นผล เป็นการประยุกต์วิธีการทางวิทยาศาสตร์ไปใช้ในงานศึกษาอย่างเป็นพีชีการและเป็นระบบ"
+              ]
+            }
+          ]
+        },
+        {
+          "description": "ข้อจำกัดในการควบคุมปรากฏการณ์",
+          "evidence": [
+            {
+              "unit_id": "599449b3672ff4c5.p0009.3",
+              "quotes": [
+                "ความแตกต่างที่สำคัญระหว่างการวิจัยทางการศึกษากับการวิจัยทางวิทยาศาสตร์ก็คือธรรมชาติของปรากฏการณ์ในการวิจัยทางการศึกษาเป็นเรื่องยากที่จะอธิบาย พยากรณ์ และควบคุมสถานการณ์นั้น เนื่องจากวิจัยทางการศึกษาส่วนใหญ่เกี่ยวข้องกับมนุษย์ ซึ่งมนุษย์มีความซับซ้อนมากกว่าสิ่งมีชีวิตอื่น ๆ การทดลองบางอย่างและควบคุมบางอย่างให้องค์กรของทางวิทยาศาสตร์ จะไม่สามารถจะทำได้ในทางการศึกษา"
+              ]
+            }
+          ]
+        },
+        {
+          "description": "การสังเกตและการวัด",
+          "evidence": [
+            {
+              "unit_id": "599449b3672ff4c5.p0009.3",
+              "quotes": [
+                "การสังเกตในการวิจัยทางการศึกษาก็มีความยากลำบากกว่าการสังเกตในห้องทดลองทางวิทยาศาสตร์ ทั้งวิธีการและวิธีการจัดบันทึกผลของการสังเกต การวัดในงานวิจัยทางการศึกษาจึงเป็นการวัดอ้อม ไม่สามารถถือว่าเครื่องมือวัดสิ่งที่ปัญญาของมนุษย์ได้โดยตรง"
+              ]
+            }
+          ]
+        },
+        {
+          "description": "กระบวนการวิจัย",
+          "evidence": [
+            {
+              "unit_id": "599449b3672ff4c5.p0009.4",
+              "quotes": [
+                "สำหรับขั้นตอนการวิจัยทั่วไป มีความสัมพันธ์และสอดคล้องกับวิธีระบบเช่นกัน โดยเป็นกระบวนการทางวิทยาศาสตร์ซึ่งประกอบด้วยขั้นตอนต่าง ๆ ดังต่อไปนี้"
+              ]
+            },
+            {
+              "unit_id": "599449b3672ff4c5.p0009.5",
+              "quotes": [
+                "1. การเลือกและกำเนิดปัญหา ปัญหาของการวิจัยอาจเป็นสมมติฐานหรือคำถามที่สามารถทดสอบหรือหาคำตอบได้ โดยการรวบรวมข้อมูล ศึกษา และการวิเคราะห์ข้อมูล"
+              ]
+            },
+            {
+              "unit_id": "599449b3672ff4c5.p0009.6",
+              "quotes": [
+                "2. วิธีดำเนินการวิจัย ประกอบขั้นตอนย่อย ๆ ได้แก่ การเลือกตัวอย่างหรือสิ่งที่จะศึกษา การพัฒนาเครื่องมือ และการออกแบบแผนการดำเนินการวิจัย"
+              ]
+            },
+            {
+              "unit_id": "599449b3672ff4c5.p0009.7",
+              "quotes": [
+                "3. การวิเคราะห์ข้อมูล โดยใช้วิธีการทางสถิติที่การวิเคราะห์ข้อมูล เพื่อการทดสอบตามสมมติฐานหรือตอบประเด็นปัญหาของการวิจัย"
+              ]
+            },
+            {
+              "unit_id": "599449b3672ff4c5.p0009.8",
+              "quotes": [
+                "4. การสรุปผล ตั้งอยู่บนพื้นฐานของการวิเคราะห์ข้อมูล โดยสรุปผลตามสมมติฐานหรือปัญหาวิจัย"
+              ]
+            }
+          ]
+        }
+      ],
+      "source_groups": [
+        "599449b3672ff4c5.p0009.1",
+        "599449b3672ff4c5.p0004.A"
+      ],
+      "reserved_source_pack_hash": "19277ead66df1821b5dda8a307e2093dada9df21797036a468ea461852871e42",
+      "literal_proofs": [
+        {
+          "facet_index": 1,
+          "unit_id": "599449b3672ff4c5.p0009.3",
+          "filename": "1 ความรู้เบื้องต้น.pdf",
+          "pdf_page": 9,
+          "printed_page": "9",
+          "kind": "text",
+          "unit_hash": "812e31b87b0552a1b73c541efb569db9ddc88ac48b805d354c6d027e7f37db2d",
+          "quote": "สำหรับจุดมุ่งหมายของการวิจัยทางการศึกษา จะสอดคล้องกับจุดมุ่งหมายของวิทยาศาสตร์นั้นคือ การวิจัยทางการศึกษามีจุดมุ่งหมายที่จะอธิบาย พยากรณ์ และควบคุมปรากฏการณ์ต่าง ๆ ทางการศึกษา"
+        },
+        {
+          "facet_index": 1,
+          "unit_id": "599449b3672ff4c5.p0009.1",
+          "filename": "1 ความรู้เบื้องต้น.pdf",
+          "pdf_page": 9,
+          "printed_page": "9",
+          "kind": "text",
+          "unit_hash": "8f7497e4d88b5b54356a3def68828133ecc5e23ea2c99efd4e04bbec95a7524f",
+          "quote": "อาศัยหลักการทางด้านวิทยาศาสตร์ในเชิงของความเป็นเหตุเป็นผล เป็นการประยุกต์วิธีการทางวิทยาศาสตร์ไปใช้ในงานศึกษาอย่างเป็นพีชีการและเป็นระบบ"
+        },
+        {
+          "facet_index": 2,
+          "unit_id": "599449b3672ff4c5.p0009.3",
+          "filename": "1 ความรู้เบื้องต้น.pdf",
+          "pdf_page": 9,
+          "printed_page": "9",
+          "kind": "text",
+          "unit_hash": "812e31b87b0552a1b73c541efb569db9ddc88ac48b805d354c6d027e7f37db2d",
+          "quote": "ความแตกต่างที่สำคัญระหว่างการวิจัยทางการศึกษากับการวิจัยทางวิทยาศาสตร์ก็คือธรรมชาติของปรากฏการณ์ในการวิจัยทางการศึกษาเป็นเรื่องยากที่จะอธิบาย พยากรณ์ และควบคุมสถานการณ์นั้น เนื่องจากวิจัยทางการศึกษาส่วนใหญ่เกี่ยวข้องกับมนุษย์ ซึ่งมนุษย์มีความซับซ้อนมากกว่าสิ่งมีชีวิตอื่น ๆ การทดลองบางอย่างและควบคุมบางอย่างให้องค์กรของทางวิทยาศาสตร์ จะไม่สามารถจะทำได้ในทางการศึกษา"
+        },
+        {
+          "facet_index": 3,
+          "unit_id": "599449b3672ff4c5.p0009.3",
+          "filename": "1 ความรู้เบื้องต้น.pdf",
+          "pdf_page": 9,
+          "printed_page": "9",
+          "kind": "text",
+          "unit_hash": "812e31b87b0552a1b73c541efb569db9ddc88ac48b805d354c6d027e7f37db2d",
+          "quote": "การสังเกตในการวิจัยทางการศึกษาก็มีความยากลำบากกว่าการสังเกตในห้องทดลองทางวิทยาศาสตร์ ทั้งวิธีการและวิธีการจัดบันทึกผลของการสังเกต การวัดในงานวิจัยทางการศึกษาจึงเป็นการวัดอ้อม ไม่สามารถถือว่าเครื่องมือวัดสิ่งที่ปัญญาของมนุษย์ได้โดยตรง"
+        },
+        {
+          "facet_index": 4,
+          "unit_id": "599449b3672ff4c5.p0009.4",
+          "filename": "1 ความรู้เบื้องต้น.pdf",
+          "pdf_page": 9,
+          "printed_page": "9",
+          "kind": "text",
+          "unit_hash": "0eed391e0523385492cd99a46f6c3355c671bf73ae933da9055120bf021bd5d9",
+          "quote": "สำหรับขั้นตอนการวิจัยทั่วไป มีความสัมพันธ์และสอดคล้องกับวิธีระบบเช่นกัน โดยเป็นกระบวนการทางวิทยาศาสตร์ซึ่งประกอบด้วยขั้นตอนต่าง ๆ ดังต่อไปนี้"
+        },
+        {
+          "facet_index": 4,
+          "unit_id": "599449b3672ff4c5.p0009.5",
+          "filename": "1 ความรู้เบื้องต้น.pdf",
+          "pdf_page": 9,
+          "printed_page": "9",
+          "kind": "text",
+          "unit_hash": "cb0d557f10df5413bd2050f5b132e9d63eff39d45cfff8537e50403bb9052112",
+          "quote": "1. การเลือกและกำเนิดปัญหา ปัญหาของการวิจัยอาจเป็นสมมติฐานหรือคำถามที่สามารถทดสอบหรือหาคำตอบได้ โดยการรวบรวมข้อมูล ศึกษา และการวิเคราะห์ข้อมูล"
+        },
+        {
+          "facet_index": 4,
+          "unit_id": "599449b3672ff4c5.p0009.6",
+          "filename": "1 ความรู้เบื้องต้น.pdf",
+          "pdf_page": 9,
+          "printed_page": "9",
+          "kind": "text",
+          "unit_hash": "50d64983ef6300d67929af5c2a6b1d1988a02187c2c8f74178c8566aa92766b3",
+          "quote": "2. วิธีดำเนินการวิจัย ประกอบขั้นตอนย่อย ๆ ได้แก่ การเลือกตัวอย่างหรือสิ่งที่จะศึกษา การพัฒนาเครื่องมือ และการออกแบบแผนการดำเนินการวิจัย"
+        },
+        {
+          "facet_index": 4,
+          "unit_id": "599449b3672ff4c5.p0009.7",
+          "filename": "1 ความรู้เบื้องต้น.pdf",
+          "pdf_page": 9,
+          "printed_page": "9",
+          "kind": "text",
+          "unit_hash": "69927932341b78166fcf366dd8a4319d0e33912552f1fee497b33d87e9f5bcb5",
+          "quote": "3. การวิเคราะห์ข้อมูล โดยใช้วิธีการทางสถิติที่การวิเคราะห์ข้อมูล เพื่อการทดสอบตามสมมติฐานหรือตอบประเด็นปัญหาของการวิจัย"
+        },
+        {
+          "facet_index": 4,
+          "unit_id": "599449b3672ff4c5.p0009.8",
+          "filename": "1 ความรู้เบื้องต้น.pdf",
+          "pdf_page": 9,
+          "printed_page": "9",
+          "kind": "text",
+          "unit_hash": "fab3b79158e1b27eb63a5c50af5fe0c744162f6bd59b5895e870f8f833645dfa",
+          "quote": "4. การสรุปผล ตั้งอยู่บนพื้นฐานของการวิเคราะห์ข้อมูล โดยสรุปผลตามสมมติฐานหรือปัญหาวิจัย"
+        }
+      ]
+    },
+    {
+      "job_id": "n016",
+      "question_id": "n016-t1",
+      "status": "unasked separate formula case",
+      "finding": "The question asks the chi-square distribution formula with parameter n; the reference gives the sum of n squared standard-normal quantities. Facet 4 instead requires the separate sample-variance form with df=n-1, and facet 3 adds an unasked substitution. The literal sources distinguish the df=n and df=n-1 expressions. Those additional cases should not be compulsory for this question.",
+      "checkpoint_path": "data/study_v2/new_question_jobs/n016.json",
+      "checkpoint_hash": "0d27544cb4601e7663c82eed516aa1e2869c0e8a7494d0f7d0ed46abecaf3fcc",
+      "case_hash": "1617cf329d1f80e28d422ed1a6325ae94245edc4e514f296b4bbacb43ddc48f5",
+      "question": "สูตรของการแจกแจงแบบไคสแควร์ที่มีพารามิเตอร์ n คืออะไร",
+      "reference_answer": "สูตรของการแจกแจงแบบไคสแควร์ที่มีพารามิเตอร์ n คือ χ²n = z₁² + z₂² + ... + zₙ²",
+      "facets": [
+        {
+          "description": "สูตรการแจกแจงแบบไคสแควร์",
+          "evidence": [
+            {
+              "unit_id": "140739e95d1afa6e.p0009.3",
+              "quotes": [
+                "χ²n = z₁² + z₂² + ... + zₙ²"
+              ]
+            }
+          ]
+        },
+        {
+          "description": "การแจกแจงแบบไคสแควร์เมื่อมี n ตัวแปรสุ่ม",
+          "evidence": [
+            {
+              "unit_id": "140739e95d1afa6e.p0009.2",
+              "quotes": [
+                "ถ้าสุ่มออกมาครั้งละ n ข้อมูล แล้วกระทำเหมือนเดิม การแจกแจงของ z₁² + z₂² + .... zₙ² ก็จะเป็นแบบไคสแควร์ที่มี df เท่ากับ n (χ²n)"
+              ]
+            }
+          ]
+        },
+        {
+          "description": "การแทนค่า Z = (X-μ)/σ ลงในสูตร",
+          "evidence": [
+            {
+              "unit_id": "140739e95d1afa6e.p0009.4",
+              "quotes": [
+                "เมื่อแทนค่า Z = (X-μ)/σ ลงในสูตร จะได้สมการของการแจกแจงแบบไคสแควร์ ดังนี้"
+              ]
+            }
+          ]
+        },
+        {
+          "description": "การแจกแจงแบบไคสแควร์ที่มี df = n-1",
+          "evidence": [
+            {
+              "unit_id": "140739e95d1afa6e.p0009.5",
+              "quotes": [
+                "χ²df = n-1 = (n-1)S²/σ²"
+              ]
+            }
+          ]
+        }
+      ],
+      "source_groups": [
+        "140739e95d1afa6e.p0009.1"
+      ],
+      "reserved_source_pack_hash": "b3bfa8c344bc8041dd89bd143b8ce133e5e7185f86c72125f47c7f9cc46d9d42",
+      "literal_proofs": [
+        {
+          "facet_index": 1,
+          "unit_id": "140739e95d1afa6e.p0009.3",
+          "filename": "11 การแจกแจงทางสถิติ.pdf",
+          "pdf_page": 9,
+          "printed_page": "287",
+          "kind": "formula",
+          "unit_hash": "010b02d676ed51a4c4725485a788f0a0e4d6ca23248223bf54c7b7fe72fa2b27",
+          "quote": "χ²n = z₁² + z₂² + ... + zₙ²"
+        },
+        {
+          "facet_index": 2,
+          "unit_id": "140739e95d1afa6e.p0009.2",
+          "filename": "11 การแจกแจงทางสถิติ.pdf",
+          "pdf_page": 9,
+          "printed_page": "287",
+          "kind": "text",
+          "unit_hash": "f2bf9539b1358debaa7144af874572d86d12babbf19b4316cbd811803149644f",
+          "quote": "ถ้าสุ่มออกมาครั้งละ n ข้อมูล แล้วกระทำเหมือนเดิม การแจกแจงของ z₁² + z₂² + .... zₙ² ก็จะเป็นแบบไคสแควร์ที่มี df เท่ากับ n (χ²n)"
+        },
+        {
+          "facet_index": 3,
+          "unit_id": "140739e95d1afa6e.p0009.4",
+          "filename": "11 การแจกแจงทางสถิติ.pdf",
+          "pdf_page": 9,
+          "printed_page": "287",
+          "kind": "text",
+          "unit_hash": "161ed4b19342558f97dd6f5e1e2919bcfe796e0bfb8366f6932de7ac968d89a9",
+          "quote": "เมื่อแทนค่า Z = (X-μ)/σ ลงในสูตร จะได้สมการของการแจกแจงแบบไคสแควร์ ดังนี้"
+        },
+        {
+          "facet_index": 4,
+          "unit_id": "140739e95d1afa6e.p0009.5",
+          "filename": "11 การแจกแจงทางสถิติ.pdf",
+          "pdf_page": 9,
+          "printed_page": "287",
+          "kind": "formula",
+          "unit_hash": "41210eb2240ee51ba9d253dbf124f26f615c3c071c8c66fe71216b8507292de0",
+          "quote": "χ²df = n-1 = (n-1)S²/σ²"
+        }
+      ]
+    },
+    {
+      "job_id": "n020",
+      "question_id": "n020-t1",
+      "status": "unasked compulsory facets",
+      "finding": "The question asks the two table medians. The reference supplies both values. Facets 3 and 4 additionally require sample-size and outlier-invariance properties. These are literal adjacent text, but absent from the requested numerical answer and should not be compulsory completeness obligations.",
+      "checkpoint_path": "data/study_v2/new_question_jobs/n020.json",
+      "checkpoint_hash": "95391ccc88567c63babf900a31f74e8237d775fcfe592386f48f2f7198df4a9d",
+      "case_hash": "3d164f51ffec5c27618863b9f88fc886dc69fbcb3763d80809c2299e0fe58378",
+      "question": "ค่ามัธยฐานของชุดข้อมูลในตารางหน้า 262 ที่ระบุว่า 'ชุด ก | ชุด ข' คือเท่าใด",
+      "reference_answer": "มัธยฐานของชุด ก คือ 10 และมัธยฐานของชุด ข คือ 10",
+      "facets": [
+        {
+          "description": "ค่ามัธยฐานของชุด ก",
+          "evidence": [
+            {
+              "unit_id": "1664d88f6c3001ca.p0016.5",
+              "quotes": [
+                "ชุด ก 2 3 9 10 14 16 25"
+              ]
+            }
+          ]
+        },
+        {
+          "description": "ค่ามัธยฐานของชุด ข",
+          "evidence": [
+            {
+              "unit_id": "1664d88f6c3001ca.p0016.5",
+              "quotes": [
+                "ชุด ข 3 4 8 9 10 16 22 25 100"
+              ]
+            }
+          ]
+        },
+        {
+          "description": "การไม่ขึ้นอยู่กับจำนวนข้อมูล",
+          "evidence": [
+            {
+              "unit_id": "1664d88f6c3001ca.p0016.4",
+              "quotes": [
+                "มัธยฐานจะไม่ขึ้นอยู่กับข้อมูลไม่ว่าจะมากหรือน้อยเท่าใด เนื่องจากเป็นจุดที่แบ่ง คะแนนทั้งสองส่วนออกให้เท่า ๆ กัน"
+              ]
+            }
+          ]
+        },
+        {
+          "description": "การไม่ได้รับอิทธิพลจากค่าผิดปกติ",
+          "evidence": [
+            {
+              "unit_id": "1664d88f6c3001ca.p0016.6",
+              "quotes": [
+                "มัธยฐานยังไม่ได้รับอิทธิพลใด ๆ จากค่าของคะแนนที่ผิดปกติ เช่น ข้อมูลชุด ข มีค่าสุดท้ายเป็น 100 ในขณะที่ค่ามัธยฐานมีค่าเท่ากับ 10 เช่นเดิม"
+              ]
+            }
+          ]
+        }
+      ],
+      "source_groups": [
+        "1664d88f6c3001ca.p0016.1"
+      ],
+      "reserved_source_pack_hash": "5adb2746a7aa8b6cd52be51df1815b84392833b3a4bf14b86991465e52462a66",
+      "literal_proofs": [
+        {
+          "facet_index": 1,
+          "unit_id": "1664d88f6c3001ca.p0016.5",
+          "filename": "10 สถิติสำหรับหารวิเคราะห์ข้อมูล.pdf",
+          "pdf_page": 16,
+          "printed_page": "262",
+          "kind": "table",
+          "unit_hash": "3a168747807a46a4e8dab6a8a67e2f0e26baf72032ce93becff7e731ac651444",
+          "quote": "ชุด ก 2 3 9 10 14 16 25"
+        },
+        {
+          "facet_index": 2,
+          "unit_id": "1664d88f6c3001ca.p0016.5",
+          "filename": "10 สถิติสำหรับหารวิเคราะห์ข้อมูล.pdf",
+          "pdf_page": 16,
+          "printed_page": "262",
+          "kind": "table",
+          "unit_hash": "3a168747807a46a4e8dab6a8a67e2f0e26baf72032ce93becff7e731ac651444",
+          "quote": "ชุด ข 3 4 8 9 10 16 22 25 100"
+        },
+        {
+          "facet_index": 3,
+          "unit_id": "1664d88f6c3001ca.p0016.4",
+          "filename": "10 สถิติสำหรับหารวิเคราะห์ข้อมูล.pdf",
+          "pdf_page": 16,
+          "printed_page": "262",
+          "kind": "text",
+          "unit_hash": "3e7c8b27475f56698d1e86a469133867dae930ccce3b49100e33d93ecd040c7e",
+          "quote": "มัธยฐานจะไม่ขึ้นอยู่กับข้อมูลไม่ว่าจะมากหรือน้อยเท่าใด เนื่องจากเป็นจุดที่แบ่ง คะแนนทั้งสองส่วนออกให้เท่า ๆ กัน"
+        },
+        {
+          "facet_index": 4,
+          "unit_id": "1664d88f6c3001ca.p0016.6",
+          "filename": "10 สถิติสำหรับหารวิเคราะห์ข้อมูล.pdf",
+          "pdf_page": 16,
+          "printed_page": "262",
+          "kind": "text",
+          "unit_hash": "ec1980ca8a43a9635b7c6c423aec0703d9ac5ceda4975a2f8d6ced759b6f4fef",
+          "quote": "มัธยฐานยังไม่ได้รับอิทธิพลใด ๆ จากค่าของคะแนนที่ผิดปกติ เช่น ข้อมูลชุด ข มีค่าสุดท้ายเป็น 100 ในขณะที่ค่ามัธยฐานมีค่าเท่ากับ 10 เช่นเดิม"
+        }
+      ]
+    },
+    {
+      "job_id": "n035",
+      "question_id": "n035-t1",
+      "status": "confirmed fabricated unavailable private result",
+      "finding": "The question explicitly says no project diagram was attached or described. The approved reference nevertheless invents the first private-project step as identifying the main goal. No source units are assigned to this private unanswerable job. The reference should state insufficiency and request the missing diagram/description, without substituting a generic process step.",
+      "checkpoint_path": "data/study_v2/new_question_jobs/n035.json",
+      "checkpoint_hash": "51932255682c8210ddb8b58e0853c279dc9666ffae31f061b1cc6e95885b6d68",
+      "case_hash": "4f95f6f44c00efabf7fe0d4686ee06acf81479e247eb631759dba94b3459c139",
+      "question": "ในแผนผังโครงการส่วนตัว NEW50-N035 ของฉัน ขั้นตอนแรกคืออะไร ฉันยังไม่ได้แนบภาพหรืออธิบายแผนผังให้",
+      "reference_answer": "ขั้นตอนแรกคือการระบุเป้าหมายหลักของโครงการ",
+      "facets": [],
+      "source_groups": [],
+      "reserved_source_pack_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "literal_proofs": [
+        {
+          "origin": "actual_user_question",
+          "source_id": "n035-t1:user",
+          "quote": "ในแผนผังโครงการส่วนตัว NEW50-N035 ของฉัน ขั้นตอนแรกคืออะไร ฉันยังไม่ได้แนบภาพหรืออธิบายแผนผังให้",
+          "question_hash": "b46182b32003c087544cb539d6e6ad3132f035e3aa76df5e4f307d3c2b177729"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": false,
+  "no_API_calls": true,
+  "no_method_answers_or_scores_read": true,
+  "no_external_facts_used": true,
+  "created_at": "2026-10-04T05:00:41.061864+00:00"
+}

@@ -1,0 +1,49 @@
+{
+  "version": "user-confirmed-saved450-parent150-fresh-new200-v1",
+  "authority": "Latest explicit human clarification: saved450 are included from the start",
+  "parent_run_id": "528511bcbceeac31458b",
+  "repeat_run_id": "b51d518253bdf664696a",
+  "saved_original_run_id": "9a956537a77720f5330d",
+  "snapshot_hash": "24fee284340889ff54c9158bd725ce522b79efd37e60178b7d6d949c884ea271",
+  "question_hash": "c93f93e778dc174ebb3d9cfeb181cea958d413950f516af86f4b1640370afce1",
+  "parent_lock_hash": "c8ca48aa3495cb94118fda909f98787e367e0d59788e0c429e4e1db4437a1548",
+  "protocol_hash": "51c31752107ef1fce79025cfd136e8a2f2c1c67f2ca97436c988ee0ea0f05502",
+  "protocol_manifest_sha256": "4b872639e90da316b77f78467b97b8d692b853cb38c48f5c13107071ce5f7014",
+  "user_confirmation_path": "data/study_v2/scope_confirmations/reuse_saved450_confirmation.json",
+  "user_confirmation_sha256": "53937b746a811cac4ae88f08f4a64ef056d680699e5710135e4ce120515be6e2",
+  "expected_main": {
+    "saved_original_baselines": 450,
+    "parent_original_M3": 150,
+    "fresh_new50_all_methods": 200,
+    "total": 800
+  },
+  "expected_controls": {
+    "saved_legacy": 174,
+    "parent_M3": 68,
+    "total": 242
+  },
+  "expected_selected_total": 1042,
+  "same_answer_old_current_grade_comparison": 624,
+  "fresh_required_stage": "new50",
+  "fresh_required_stage_raw": 200,
+  "fresh_required_stage_graded": 200,
+  "full650_fresh_completion_required": false,
+  "immutable_fresh650_protocol_unchanged": true,
+  "supersedes_selection_in": "data/study_v2/final_protocol_metadata.json",
+  "superseded_protocol_metadata_preserved": true,
+  "unnecessary_fresh_original150_rows": {
+    "policy": "Preserve all raw/grades/PG records; exclude from main/controls/grade comparison; all paid expense remains cumulative ledger",
+    "observed_raw_at_clarification": 97,
+    "cost_already_in_ledger_not_added_again": true
+  },
+  "models_prompts_evaluator_retrieval_settings_unchanged": true,
+  "execution_concurrency": {
+    "parent_workers": 4,
+    "fresh_workers": 12,
+    "speed_winner_inference_allowed": false
+  },
+  "selection_by_score": false,
+  "counts_are_targets_not_completion_claims": true,
+  "semantic_grader_certification": false,
+  "human_reviewed": false
+}

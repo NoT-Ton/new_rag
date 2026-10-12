@@ -1,0 +1,33 @@
+{
+  "source": "outputs/study_v2/final_projection/results.jsonl",
+  "rows": 1042,
+  "source_sha256": "ece7f422d0aa77498ad437ab1189bf1d615d150411bab7526beee54e3bdba38e",
+  "parts": [
+    {
+      "file": "part-001.jsonl",
+      "bytes": 25134948,
+      "sha256": "76cac3538ff4989a8146f2a1082ae0321bfa880611a0d5ed133ac96809c395f7"
+    },
+    {
+      "file": "part-002.jsonl",
+      "bytes": 25072955,
+      "sha256": "ba32d1474ade29837f52e311d31e430ce36607ca04bf9c303166b30f2539d521"
+    },
+    {
+      "file": "part-003.jsonl",
+      "bytes": 25162631,
+      "sha256": "e5e9953aebc6b80928746bbda360a60dd36b31b7a687ab4bb10da2f89624f2b3"
+    },
+    {
+      "file": "part-004.jsonl",
+      "bytes": 25112336,
+      "sha256": "b1f06be9cf5b85bfca9a5b2b8f8bebe7845df947f6ce0b6e9b342b1300d64a8d"
+    },
+    {
+      "file": "part-005.jsonl",
+      "bytes": 10072243,
+      "sha256": "2191160d64bfa46af517c02972ff981dd6a2d126fabd1de8285ad6e00e092b87"
+    }
+  ],
+  "reconstruction": "Concatenate part files in listed order as raw bytes."
+}

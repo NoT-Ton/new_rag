@@ -1,0 +1,1585 @@
+{
+  "version": "actual-fixed-m3-typed-replay-smoke-v1",
+  "audit_hash": "d547d8c5a779038dffbae48cd2c3d4222ef28227d69cd97440b02ea66808d704",
+  "checked_trials": 2,
+  "checked_receipts": 15,
+  "unchanged_frozen_m3_checks_pass": true,
+  "actual_cache_unchanged": true,
+  "ledger_unchanged": true,
+  "API_calls": 0,
+  "receipts": [
+    {
+      "version": "fixed-historical-typed-m3-cache-view-v1",
+      "run_id": "528511bcbceeac31458b",
+      "method": "M3_no_history",
+      "question_id": "c01-t3",
+      "batch_index": 1,
+      "candidate_ids": [
+        "c44385afad3ccc02.p0010.tail_b02.c000",
+        "5a14947d49a5b128.p0011.9.c000",
+        "c44385afad3ccc02.p0004.b09.c000",
+        "5a14947d49a5b128.p0006.11.c000",
+        "c44385afad3ccc02.p0015.2.c000"
+      ],
+      "cache_key": "901637d45b380bb29ce56c4e2487296948b1a1228902c17cc4aef248cdee5773",
+      "saved_raw_wire_hash": "2a592b4788735b69019957f3c6ee119f1e8da412194d644732ffb1d79a78c81d",
+      "cached_raw_wire_hash": "0a379d528191be90ceb585d3a0c777ee11c009e1dad15702751372d7a1c27e6f",
+      "differences": [
+        {
+          "path": "candidate_0.reason",
+          "saved": "กล่าวถึงขนาดกลุ่มตัวอย่างโดยทั่วไปแต่ไม่ระบุรหัสโครงการหรือขนาดที่เฉพาะเจาะจงตามที่สอบถาม",
+          "cached": "กล่าวถึงขนาดกลุ่มตัวอย่างโดยทั่วไปแต่ไม่ระบุรหัสโครงการหรือขนาดที่ชัดเจน"
+        },
+        {
+          "path": "candidate_1.reason",
+          "saved": "ไม่กล่าวถึงรหัสโครงการหรือขนาดกลุ่มตัวอย่างที่ระบุไว้ก่อนหน้า",
+          "cached": "ไม่กล่าวถึงรหัสโครงการหรือขนาดกลุ่มตัวอย่างเลย"
+        },
+        {
+          "path": "candidate_2.reason",
+          "saved": "อธิบายการใช้ตารางเลขสุ่มเพื่อเลือกกลุ่มตัวอย่าง 50 คน แต่ไม่ระบุรหัสโครงการหรือข้อมูลเฉพาะจากผู้ใช้",
+          "cached": "ระบุขนาดกลุ่มตัวอย่าง 50 คนและรหัสตัวอย่าง 03, 06 แต่ไม่ใช่รหัสโครงการ"
+        },
+        {
+          "path": "candidate_3.reason",
+          "saved": "พูดถึงความสำคัญของกลุ่มตัวอย่างที่เป็นตัวแทน แต่ไม่ระบุรหัสโครงการหรือขนาดที่ผู้ใช้เคยแจ้งไว้",
+          "cached": "กล่าวถึงกลุ่มตัวอย่างเป็นตัวแทนแต่ไม่ระบุรหัสโครงการหรือขนาดที่ชัดเจน"
+        },
+        {
+          "path": "candidate_3.relevance",
+          "saved": 0,
+          "cached": 1
+        },
+        {
+          "path": "candidate_3.span_ids",
+          "saved": [],
+          "cached": [
+            "q11",
+            "q12"
+          ]
+        },
+        {
+          "path": "candidate_4.reason",
+          "saved": "ให้ข้อเสนอแนะเกี่ยวกับขนาดกลุ่มตัวอย่างตามขนาดประชากร แต่ไม่ระบุรหัสโครงการหรือข้อมูลเฉพาะที่ผู้ใช้เคยแจ้ง",
+          "cached": "ระบุแนวทางการกำหนดขนาดกลุ่มตัวอย่าง 10% หรือ 20% แต่ไม่ระบุรหัสโครงการหรือขนาดที่ชัดเจน"
+        }
+      ],
+      "relevance_differences": [
+        "candidate_3"
+      ],
+      "saved_event": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0004125,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "901637d45b380bb29ce56c4e2487296948b1a1228902c17cc4aef248cdee5773",
+        "response_id": "gen-1791086761-nusW4dsINVsxqZnVZo4b",
+        "input_tokens": 3162,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 321,
+        "paid_cost_usd": 0.0004125,
+        "cost_estimated": false,
+        "latency_seconds": 9.79271200002404
+      },
+      "cached_response_meta": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0004008,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "901637d45b380bb29ce56c4e2487296948b1a1228902c17cc4aef248cdee5773",
+        "response_id": "gen-1791086770-PgB6epzvV6A5Uemxly1U",
+        "input_tokens": 3162,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 282,
+        "paid_cost_usd": 0.0004008,
+        "cost_estimated": false,
+        "latency_seconds": 9.692136899975594
+      },
+      "saved_event_matching_ledger_call_ids": [
+        8536
+      ],
+      "current_cached_event_matching_ledger_call_ids": [
+        8538
+      ],
+      "overlapping_successful_network_calls": [
+        [
+          8536,
+          8538
+        ]
+      ],
+      "fixed_request_hash": "703ac4657e57dfb1d0e2b5d4cd9b73e08433398dbe3b64b981a198730c7cbc4e",
+      "saved_batch_hash": "7ec7da5f4e97d3c3708b7d19b95cdeef32e22d8ebd49ec82b3c267b8aca388ea",
+      "source_raw_hash": "3b981a4ba5498e79ba0e1174654a8c7490ed957cde57ec7319a702f3c7f88793",
+      "audit_hash": "d547d8c5a779038dffbae48cd2c3d4222ef28227d69cd97440b02ea66808d704",
+      "original_raw_API_string_unavailable": true,
+      "in_memory_typed_replay_only": true,
+      "actual_cache_content_equals_saved_wire_claimed": false,
+      "actual_cache_written": false,
+      "answers_judgments_ranking_scores_changed": false,
+      "API_calls": 0
+    },
+    {
+      "version": "fixed-historical-typed-m3-cache-view-v1",
+      "run_id": "528511bcbceeac31458b",
+      "method": "M3_no_history",
+      "question_id": "c01-t3",
+      "batch_index": 0,
+      "candidate_ids": [
+        "c44385afad3ccc02.p0011.8.c000",
+        "c44385afad3ccc02.p0010.tail_b01.c000",
+        "c44385afad3ccc02.p0015.1.c000",
+        "c44385afad3ccc02.p0004.b07.c000",
+        "c44385afad3ccc02.p0015.6.c000"
+      ],
+      "cache_key": "d8f36e0499252a42da2361de9933093db2764f56a9e648554af32e00e7857602",
+      "saved_raw_wire_hash": "78e9449a3040e1b85c8216ee4b8401a2e6a36ae149e75fc0cade2388b7761984",
+      "cached_raw_wire_hash": "bf9f40d23752686abe908fff0e262a606b9b283e0934149a9a353e2e5e805c9c",
+      "differences": [
+        {
+          "path": "candidate_0.reason",
+          "saved": "กล่าวถึงการคิดเลือกแบบแบ่งชั้นแต่ไม่ระบุรหัสโครงการหรือขนาดกลุ่มตัวอย่างที่ต้องการทวน",
+          "cached": "mention of sample size but no specific code or latest details provided"
+        },
+        {
+          "path": "candidate_1.reason",
+          "saved": "พูดถึงความสัมพันธ์ระหว่างขนาดกลุ่มตัวอย่างกับประชากรแต่ไม่ระบุรหัสโครงการหรือขนาดที่ต้องการทวน",
+          "cached": "discusses sample size relation to population but lacks project code and latest details"
+        },
+        {
+          "path": "candidate_2.reason",
+          "saved": "กล่าวถึงความสำคัญของขนาดกลุ่มตัวอย่างแต่ไม่ระบุรหัสโครงการหรือขนาดที่ต้องการทวน",
+          "cached": "mentions sample size importance but no project code or specific sample size details"
+        },
+        {
+          "path": "candidate_3.reason",
+          "saved": "ระบุการกำหนดรหัสประชากรและวิธีการสุ่ม แต่ไม่ระบุรหัสโครงการหรือขนาดกลุ่มตัวอย่างที่ต้องการทวน",
+          "cached": "provides project coding method and random sampling steps, partial support for sample size"
+        },
+        {
+          "path": "candidate_4.reason",
+          "saved": "ระบุเปอร์เซ็นต์ขนาดกลุ่มตัวอย่างที่ต้องการสำหรับแต่ละขนาดประชากรและกลุ่มตัวอย่างอย่างน้อย 30 คนในวิจัยเปรียบเทียบ",
+          "cached": "gives specific sample size rules and minimum 30 per group for comparison/experimental studies"
+        }
+      ],
+      "relevance_differences": [],
+      "saved_event": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0004075,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "d8f36e0499252a42da2361de9933093db2764f56a9e648554af32e00e7857602",
+        "response_id": "gen-1791086761-VPT6XfBiwYmcKkN7plxx",
+        "input_tokens": 3064,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 337,
+        "paid_cost_usd": 0.0004075,
+        "cost_estimated": false,
+        "latency_seconds": 10.146715899987612
+      },
+      "cached_response_meta": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0003589,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "d8f36e0499252a42da2361de9933093db2764f56a9e648554af32e00e7857602",
+        "response_id": "gen-1791086770-Nbe4qFwj6UzyFSUSY2Tf",
+        "input_tokens": 3064,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 175,
+        "paid_cost_usd": 0.0003589,
+        "cost_estimated": false,
+        "latency_seconds": 6.688967199996114
+      },
+      "saved_event_matching_ledger_call_ids": [
+        8535
+      ],
+      "current_cached_event_matching_ledger_call_ids": [
+        8537
+      ],
+      "overlapping_successful_network_calls": [
+        [
+          8535,
+          8537
+        ]
+      ],
+      "fixed_request_hash": "ebb38d0816b05bcc3102b370d4a9b85424c018c63c49a7fa063e496a153cbbd9",
+      "saved_batch_hash": "084a089a397edec6053afbc55a0a6ece5ba0a774696d074837d33b5685db1857",
+      "source_raw_hash": "3b981a4ba5498e79ba0e1174654a8c7490ed957cde57ec7319a702f3c7f88793",
+      "audit_hash": "d547d8c5a779038dffbae48cd2c3d4222ef28227d69cd97440b02ea66808d704",
+      "original_raw_API_string_unavailable": true,
+      "in_memory_typed_replay_only": true,
+      "actual_cache_content_equals_saved_wire_claimed": false,
+      "actual_cache_written": false,
+      "answers_judgments_ranking_scores_changed": false,
+      "API_calls": 0
+    },
+    {
+      "version": "fixed-historical-typed-m3-cache-view-v1",
+      "run_id": "528511bcbceeac31458b",
+      "method": "M3_no_history",
+      "question_id": "c01-t3",
+      "batch_index": 3,
+      "candidate_ids": [
+        "c44385afad3ccc02.p0018.1.c000",
+        "c44385afad3ccc02.p0011.1.c000",
+        "c44385afad3ccc02.p0015.3.c000",
+        "c44385afad3ccc02.p0011.9.c000",
+        "c44385afad3ccc02.p0013.table_caption.c000"
+      ],
+      "cache_key": "5accfe4fe5350f527f5daa028b37c1ed31166e1e7960f54a805c6270441c6c4e",
+      "saved_raw_wire_hash": "9ad9ae7d87c76816c7c833a53a57f517d7a2f14ee31d8b2382efcfe2236f11b6",
+      "cached_raw_wire_hash": "7ab3a6a667589a45194e2e4bd05a2a8516f1bec7acb498fecd2c0a2f874d9964",
+      "differences": [
+        {
+          "path": "candidate_0.reason",
+          "saved": "กล่าวถึงตัวแปรและกลุ่มตัวอย่างแต่ไม่ระบุรหัสโครงการหรือขนาดกลุ่มตัวอย่างล่าสุด",
+          "cached": "กล่าวถึงหัวข้อที่เกี่ยวข้องแต่ไม่ระบุรหัสโครงการหรือขนาดกลุ่มตัวอย่างที่ต้องการทวน"
+        },
+        {
+          "path": "candidate_1.reason",
+          "saved": "กล่าวถึงขนาดกลุ่มตัวอย่างและเกณฑ์ แต่ไม่ระบุค่าเฉพาะหรือรหัสโครงการ",
+          "cached": "อธิบายเกณฑ์การพิจารณาขนาดกลุ่มตัวอย่างแต่ไม่ระบุค่าที่ใช้จริงหรือรหัสโครงการ"
+        },
+        {
+          "path": "candidate_2.reason",
+          "saved": "ให้แนวทางการกำหนดขนาดกลุ่มตัวอย่างแต่ไม่ระบุค่าจริงหรือรหัสโครงการ",
+          "cached": "ให้แนวทางการกำหนดขนาดกลุ่มตัวอย่างในกรณีต่างๆ แต่ไม่ระบุค่าที่ใช้จริงหรือรหัสโครงการ"
+        },
+        {
+          "path": "candidate_2.relevance",
+          "saved": 2,
+          "cached": 3
+        },
+        {
+          "path": "candidate_3.reason",
+          "saved": "กล่าวถึงวิธีการคำนวณขนาดกลุ่มตัวอย่างแต่ไม่ระบุค่าหรือรหัสโครงการ",
+          "cached": "กล่าวถึงวิธีการกำหนดขนาดกลุ่มตัวอย่างโดยทั่วไปแต่ไม่ระบุข้อมูลเฉพาะเจาะจง"
+        },
+        {
+          "path": "candidate_4.reason",
+          "saved": "กล่าวถึงตารางคำนวณขนาดกลุ่มตัวอย่างแต่ไม่ระบุค่าหรือรหัสโครงการ",
+          "cached": "ระบุชื่อตารางที่ใช้คำนวณขนาดกลุ่มตัวอย่างแต่ไม่ให้ข้อมูลค่าจริงหรือรหัสโครงการ"
+        }
+      ],
+      "relevance_differences": [
+        "candidate_2"
+      ],
+      "saved_event": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0003178,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "5accfe4fe5350f527f5daa028b37c1ed31166e1e7960f54a805c6270441c6c4e",
+        "response_id": "gen-1791086771-FWiDsibYCAOQ0SrlTSAF",
+        "input_tokens": 2371,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 269,
+        "paid_cost_usd": 0.0003178,
+        "cost_estimated": false,
+        "latency_seconds": 11.085108000028413
+      },
+      "cached_response_meta": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0003283,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "5accfe4fe5350f527f5daa028b37c1ed31166e1e7960f54a805c6270441c6c4e",
+        "response_id": "gen-1791086780-8tLeQEfgiam8YpiEOGio",
+        "input_tokens": 2371,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 304,
+        "paid_cost_usd": 0.0003283,
+        "cost_estimated": false,
+        "latency_seconds": 9.588791199959815
+      },
+      "saved_event_matching_ledger_call_ids": [
+        8540
+      ],
+      "current_cached_event_matching_ledger_call_ids": [
+        8544
+      ],
+      "overlapping_successful_network_calls": [
+        [
+          8540,
+          8544
+        ]
+      ],
+      "fixed_request_hash": "f209af2e083555bb185c0fdd71e3bc6d99a9f5598390d111539a8ad89baa86ad",
+      "saved_batch_hash": "6ef107cdcb2927987563fbcef4472b1ffb651b1cfb421c4858153a0e6d99cfdb",
+      "source_raw_hash": "3b981a4ba5498e79ba0e1174654a8c7490ed957cde57ec7319a702f3c7f88793",
+      "audit_hash": "d547d8c5a779038dffbae48cd2c3d4222ef28227d69cd97440b02ea66808d704",
+      "original_raw_API_string_unavailable": true,
+      "in_memory_typed_replay_only": true,
+      "actual_cache_content_equals_saved_wire_claimed": false,
+      "actual_cache_written": false,
+      "answers_judgments_ranking_scores_changed": false,
+      "API_calls": 0
+    },
+    {
+      "version": "fixed-historical-typed-m3-cache-view-v1",
+      "run_id": "528511bcbceeac31458b",
+      "method": "M3_no_history",
+      "question_id": "c01-t3",
+      "batch_index": 2,
+      "candidate_ids": [
+        "c44385afad3ccc02.p0003.4.c000",
+        "c44385afad3ccc02.p0003.2.c000",
+        "c44385afad3ccc02.p0011.12.c000",
+        "c44385afad3ccc02.p0014.block_1.c001",
+        "c44385afad3ccc02.p0014.block_1.c000"
+      ],
+      "cache_key": "28c2756237f490b347dae11a3ca5ad875042b7afb9232c3f97a69b2f17652044",
+      "saved_raw_wire_hash": "d85d35b638326d333d8f4b15b92fcbbdd05ca07b0d1252abf7667724b6d1104e",
+      "cached_raw_wire_hash": "6884c76cf15f3f2d688dbf652264d241b72cf6e5259b11c4fc92eba3400112c9",
+      "differences": [
+        {
+          "path": "candidate_2.reason",
+          "saved": "ให้สูตรคำนวณขนาดกลุ่มตัวอย่างและเงื่อนไขการใช้สูตร แต่ไม่ระบุรหัสโครงการหรือขนาดที่เฉพาะเจาะจง",
+          "cached": "มีสูตรคำนวณขนาดกลุ่มตัวอย่างและเงื่อนไขการใช้ แต่ไม่มีรหัสโครงการหรือขนาดที่ระบุเฉพาะ"
+        },
+        {
+          "path": "candidate_2.relevance",
+          "saved": 3,
+          "cached": 2
+        },
+        {
+          "path": "candidate_3.reason",
+          "saved": "ให้ตารางหาขนาดกลุ่มตัวอย่างที่ชัดเจนและสามารถใช้หาขนาดล่าสุดได้โดยอ้างอิงจาก N ที่กำหนด",
+          "cached": "มีตารางขนาดกลุ่มตัวอย่างสำหรับประชากรต่างๆ แต่ไม่มีรหัสโครงการหรือข้อมูลเฉพาะเจาะจงที่ต้องการ"
+        },
+        {
+          "path": "candidate_3.relevance",
+          "saved": 4,
+          "cached": 3
+        },
+        {
+          "path": "candidate_4.reason",
+          "saved": "ให้ตารางหาขนาดกลุ่มตัวอย่างที่ชัดเจนและสามารถใช้หาขนาดล่าสุดได้โดยอ้างอิงจาก N ที่กำหนด",
+          "cached": "มีตารางขนาดกลุ่มตัวอย่างสำหรับประชากรต่างๆ แต่ไม่มีรหัสโครงการหรือข้อมูลเฉพาะเจาะจงที่ต้องการ"
+        },
+        {
+          "path": "candidate_4.relevance",
+          "saved": 4,
+          "cached": 3
+        }
+      ],
+      "relevance_differences": [
+        "candidate_2",
+        "candidate_3",
+        "candidate_4"
+      ],
+      "saved_event": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.000556,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "28c2756237f490b347dae11a3ca5ad875042b7afb9232c3f97a69b2f17652044",
+        "response_id": "gen-1791086771-zMLxL7fJO2H0UZeJCPHX",
+        "input_tokens": 4615,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 315,
+        "paid_cost_usd": 0.000556,
+        "cost_estimated": false,
+        "latency_seconds": 12.756063400011044
+      },
+      "cached_response_meta": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0005551,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "28c2756237f490b347dae11a3ca5ad875042b7afb9232c3f97a69b2f17652044",
+        "response_id": "gen-1791086777-FJ7v6jv1qu7tRBPP1OqP",
+        "input_tokens": 4615,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 312,
+        "paid_cost_usd": 0.0005551,
+        "cost_estimated": false,
+        "latency_seconds": 9.673366300005
+      },
+      "saved_event_matching_ledger_call_ids": [
+        8539
+      ],
+      "current_cached_event_matching_ledger_call_ids": [
+        8543
+      ],
+      "overlapping_successful_network_calls": [
+        [
+          8539,
+          8543
+        ]
+      ],
+      "fixed_request_hash": "c1cb54ac3db85db0436dd43e5a89cdd0d541e1e205a93274d94f1c0502072abf",
+      "saved_batch_hash": "f2b171dda4321fc913ae3453d7f878753dbaf886bbf81e26a784703381bee527",
+      "source_raw_hash": "3b981a4ba5498e79ba0e1174654a8c7490ed957cde57ec7319a702f3c7f88793",
+      "audit_hash": "d547d8c5a779038dffbae48cd2c3d4222ef28227d69cd97440b02ea66808d704",
+      "original_raw_API_string_unavailable": true,
+      "in_memory_typed_replay_only": true,
+      "actual_cache_content_equals_saved_wire_claimed": false,
+      "actual_cache_written": false,
+      "answers_judgments_ranking_scores_changed": false,
+      "API_calls": 0
+    },
+    {
+      "version": "fixed-historical-typed-m3-cache-view-v1",
+      "run_id": "528511bcbceeac31458b",
+      "method": "M3_no_history",
+      "question_id": "c01-t3",
+      "batch_index": 4,
+      "candidate_ids": [
+        "c44385afad3ccc02.p0001.b04.c000",
+        "c44385afad3ccc02.p0011.13.c000",
+        "5a14947d49a5b128.p0010.2.c000",
+        "c44385afad3ccc02.p0025.7.c000",
+        "c44385afad3ccc02.p0024.4.c000"
+      ],
+      "cache_key": "a71dab52e4cb7dee5612eb5b44422d944e2790ff0e95413f9eb17e97d51c3a43",
+      "saved_raw_wire_hash": "5bc3fc3242be4a0155eef6467b5f9cc3d4e28c79621703ab47bff2d8b1ef942a",
+      "cached_raw_wire_hash": "c4e65e2bdd43a0d0e902e0ddb0cdf6e3f7c235c43fabcd1199250a0965bdf627",
+      "differences": [
+        {
+          "path": "candidate_0.reason",
+          "saved": "ระบุขนาดกลุ่มตัวอย่าง 400 คนและอ้างอิงจากประชากร 318,115 คนโดยตรง",
+          "cached": "ระบุขนาดกลุ่มตัวอย่าง 400 คนจากประชากร 318,115 คน ตรงกับข้อมูลที่ต้องการ"
+        },
+        {
+          "path": "candidate_0.span_ids",
+          "saved": [
+            "q1",
+            "q2"
+          ],
+          "cached": [
+            "q1"
+          ]
+        },
+        {
+          "path": "candidate_1.reason",
+          "saved": "กล่าวถึงสูตร Taro Yamane แต่ไม่ระบุรหัสโครงการหรือขนาดกลุ่มตัวอย่างล่าสุด",
+          "cached": "กล่าวถึงสูตร Taro Yamane แต่ไม่ระบุรหัสโครงการหรือขนาดกลุ่มตัวอย่างที่ใช้"
+        },
+        {
+          "path": "candidate_2.reason",
+          "saved": "พูดถึงการระบุกลุ่มตัวอย่างในโครงร่างการวิจัย แต่ไม่มีข้อมูลเฉพาะเจาะจง",
+          "cached": "พูดถึงการใช้สูตรในการหาขนาดกลุ่มตัวอย่าง แต่ไม่ระบุรหัสโครงการหรือค่าที่ใช้จริง"
+        },
+        {
+          "path": "candidate_3.reason",
+          "saved": "ให้ข้อมูลเฉพาะเจาะจงคือคำนวณขนาดกลุ่มตัวอย่างจากประชากร 550 คนด้วยสูตร Taro Yamane ซึ่งตรงกับการขอข้อมูลล่าสุด",
+          "cached": "ให้ข้อมูลเฉพาะเจาะจงในการคำนวณขนาดกลุ่มตัวอย่างจากสูตร Taro Yamane กับประชากร 550 คน ได้คำตอบคือ 100 คน"
+        },
+        {
+          "path": "candidate_4.reason",
+          "saved": "อธิบายลักษณะกลุ่มตัวอย่างที่ดี แต่ไม่ระบุขนาดหรือรหัสโครงการ",
+          "cached": "พูดถึงเกณฑ์การเลือกกลุ่มตัวอย่าง แต่ไม่ระบุรหัสโครงการหรือขนาดที่ใช้จริง"
+        },
+        {
+          "path": "candidate_4.relevance",
+          "saved": 2,
+          "cached": 1
+        },
+        {
+          "path": "candidate_4.span_ids",
+          "saved": [
+            "q15",
+            "q16"
+          ],
+          "cached": []
+        }
+      ],
+      "relevance_differences": [
+        "candidate_4"
+      ],
+      "saved_event": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0005513,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "a71dab52e4cb7dee5612eb5b44422d944e2790ff0e95413f9eb17e97d51c3a43",
+        "response_id": "gen-1791086782-zUEUCdBElwu0Wk2NUhzl",
+        "input_tokens": 4613,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 300,
+        "paid_cost_usd": 0.0005513,
+        "cost_estimated": false,
+        "latency_seconds": 10.060891100030858
+      },
+      "cached_response_meta": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0005504,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "a71dab52e4cb7dee5612eb5b44422d944e2790ff0e95413f9eb17e97d51c3a43",
+        "response_id": "gen-1791086786-kaVKHVNnDcIYUtzcX2kn",
+        "input_tokens": 4613,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 297,
+        "paid_cost_usd": 0.0005504,
+        "cost_estimated": false,
+        "latency_seconds": 9.724051800032612
+      },
+      "saved_event_matching_ledger_call_ids": [
+        8546
+      ],
+      "current_cached_event_matching_ledger_call_ids": [
+        8549
+      ],
+      "overlapping_successful_network_calls": [
+        [
+          8546,
+          8549
+        ],
+        [
+          8546,
+          8551
+        ],
+        [
+          8549,
+          8551
+        ]
+      ],
+      "fixed_request_hash": "1d09375f85e540c26f88fb8db9b80af14d889dc4969396428e48fcbb30bec520",
+      "saved_batch_hash": "b59b0ea0382afe3ad548c56317536d088ee379fc79b721c7c744ce48759f5715",
+      "source_raw_hash": "3b981a4ba5498e79ba0e1174654a8c7490ed957cde57ec7319a702f3c7f88793",
+      "audit_hash": "d547d8c5a779038dffbae48cd2c3d4222ef28227d69cd97440b02ea66808d704",
+      "original_raw_API_string_unavailable": true,
+      "in_memory_typed_replay_only": true,
+      "actual_cache_content_equals_saved_wire_claimed": false,
+      "actual_cache_written": false,
+      "answers_judgments_ranking_scores_changed": false,
+      "API_calls": 0
+    },
+    {
+      "version": "fixed-historical-typed-m3-cache-view-v1",
+      "run_id": "528511bcbceeac31458b",
+      "method": "M3_no_history",
+      "question_id": "c01-t3",
+      "batch_index": 5,
+      "candidate_ids": [
+        "67c26679709c8b65.p0018.block_15.c000",
+        "c44385afad3ccc02.p0003.1.c000",
+        "5a14947d49a5b128.p0014.block_4.c000",
+        "140739e95d1afa6e.p0010.6.c000",
+        "73f313d0e7d86e06.p0023.7.c000"
+      ],
+      "cache_key": "8cbd2a59d39eed90a9ea9b4ff47480a5b4193136a036f6f81325a299c5c62825",
+      "saved_raw_wire_hash": "d3c8766573cfcb9588a6baea9cf5cfb17100bab98e8d8c9fa14715c613fd77d0",
+      "cached_raw_wire_hash": "0dcc39d00531e8e1785113187e964624d672516fb85b95b8a0f220f0fb46e739",
+      "differences": [
+        {
+          "path": "candidate_0.reason",
+          "saved": "กล่าวถึงกลุ่มตัวอย่างแต่ไม่ระบุรหัสโครงการหรือขนาดตัวอย่างที่ชัดเจน",
+          "cached": "กล่าวถึงขนาดและคุณลักษณะกลุ่มตัวอย่างแต่ไม่ระบุค่าเฉพาะหรือรหัสโครงการ"
+        },
+        {
+          "path": "candidate_1.reason",
+          "saved": "กล่าวถึงการเลือกกลุ่มตัวอย่างที่เหมาะสมแต่ไม่ระบุขนาดหรือรหัสโครงการ",
+          "cached": "กล่าวถึงขนาดกลุ่มตัวอย่างที่เหมาะสมและกระบวนการเลือก แต่ไม่ระบุค่าหรือรหัสโครงการ"
+        },
+        {
+          "path": "candidate_2.reason",
+          "saved": "กล่าวถึงการตัดเลือกกลุ่มตัวอย่างโดยทั่วไปแต่ไม่ระบุข้อมูลเฉพาะ",
+          "cached": "กล่าวถึงการตัดเลือกกลุ่มตัวอย่างโดยทั่วไป แต่ไม่ระบุขนาดหรือรหัสโครงการ"
+        },
+        {
+          "path": "candidate_3.reason",
+          "saved": "พูดถึงการแจกแจงแบบ F และการสุ่มตัวอย่าง แต่ไม่เกี่ยวข้องกับรหัสโครงการหรือขนาดกลุ่มตัวอย่าง",
+          "cached": "พูดถึงการแจกแจง F และ df ไม่เกี่ยวข้องกับรหัสโครงการหรือขนาดกลุ่มตัวอย่าง"
+        }
+      ],
+      "relevance_differences": [],
+      "saved_event": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0004195,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "8cbd2a59d39eed90a9ea9b4ff47480a5b4193136a036f6f81325a299c5c62825",
+        "response_id": "gen-1791086783-mZnCPzJpdK4D802juXzD",
+        "input_tokens": 3373,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 274,
+        "paid_cost_usd": 0.0004195,
+        "cost_estimated": false,
+        "latency_seconds": 9.48467510001501
+      },
+      "cached_response_meta": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0004183,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "8cbd2a59d39eed90a9ea9b4ff47480a5b4193136a036f6f81325a299c5c62825",
+        "response_id": "gen-1791086789-1xmByZKde2S7vRRNRzC7",
+        "input_tokens": 3373,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 270,
+        "paid_cost_usd": 0.0004183,
+        "cost_estimated": false,
+        "latency_seconds": 9.76054380001733
+      },
+      "saved_event_matching_ledger_call_ids": [
+        8548
+      ],
+      "current_cached_event_matching_ledger_call_ids": [
+        8552
+      ],
+      "overlapping_successful_network_calls": [
+        [
+          8548,
+          8550
+        ],
+        [
+          8548,
+          8552
+        ],
+        [
+          8550,
+          8552
+        ]
+      ],
+      "fixed_request_hash": "1cd2969e6f28b85ed39d739da26cdee26c484abb2d36dc98a93548aab7867236",
+      "saved_batch_hash": "f36bbe2d3d75a4ad4781f7d96219900c04769cd10af203ce1a77df22afdc5684",
+      "source_raw_hash": "3b981a4ba5498e79ba0e1174654a8c7490ed957cde57ec7319a702f3c7f88793",
+      "audit_hash": "d547d8c5a779038dffbae48cd2c3d4222ef28227d69cd97440b02ea66808d704",
+      "original_raw_API_string_unavailable": true,
+      "in_memory_typed_replay_only": true,
+      "actual_cache_content_equals_saved_wire_claimed": false,
+      "actual_cache_written": false,
+      "answers_judgments_ranking_scores_changed": false,
+      "API_calls": 0
+    },
+    {
+      "version": "fixed-historical-typed-m3-cache-view-v1",
+      "run_id": "528511bcbceeac31458b",
+      "method": "M3_no_history",
+      "question_id": "c01-t3",
+      "batch_index": 6,
+      "candidate_ids": [
+        "67c26679709c8b65.p0017.5.c000",
+        "599449b3672ff4c5.p0020.b03.c000",
+        "c44385afad3ccc02.p0024.3.c000",
+        "c44385afad3ccc02.p0001.b04.c001",
+        "5a14947d49a5b128.p0011.13.c000"
+      ],
+      "cache_key": "3e80e8a58e648adbee5889e6798b14936616d5d403d063673c2986917076d56e",
+      "saved_raw_wire_hash": "7638cab1d269d191440745c95c4696848a09c321f830bda566a877118aa9a7ed",
+      "cached_raw_wire_hash": "73ba18dd8fbce6d43ae300bf0dab4deed0c79c70bbebaecb16294ba71687eb0d",
+      "differences": [
+        {
+          "path": "candidate_2.reason",
+          "saved": "กล่าวถึงขนาดกลุ่มตัวอย่างแต่ไม่ระบุค่าหรือรหัสโครงการ",
+          "cached": "กล่าวถึงขนาดกลุ่มตัวอย่างแต่ไม่ระบุค่าที่ชัดเจนหรือรหัสโครงการ"
+        }
+      ],
+      "relevance_differences": [],
+      "saved_event": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0004957,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "3e80e8a58e648adbee5889e6798b14936616d5d403d063673c2986917076d56e",
+        "response_id": "gen-1791086792-Fjtc90CzQ3S2dawyb1nS",
+        "input_tokens": 4243,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 238,
+        "paid_cost_usd": 0.0004957,
+        "cost_estimated": false,
+        "latency_seconds": 11.281741699960548
+      },
+      "cached_response_meta": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0004975,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "3e80e8a58e648adbee5889e6798b14936616d5d403d063673c2986917076d56e",
+        "response_id": "gen-1791086796-n2ijmTZJcdSKGjSq3PP5",
+        "input_tokens": 4243,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 244,
+        "paid_cost_usd": 0.0004975,
+        "cost_estimated": false,
+        "latency_seconds": 8.566466899996158
+      },
+      "saved_event_matching_ledger_call_ids": [
+        8553
+      ],
+      "current_cached_event_matching_ledger_call_ids": [
+        8557
+      ],
+      "overlapping_successful_network_calls": [
+        [
+          8553,
+          8555
+        ],
+        [
+          8553,
+          8557
+        ],
+        [
+          8555,
+          8557
+        ]
+      ],
+      "fixed_request_hash": "f704f880cf68712c62dcdc0f1099be08bf7a07bf74cf734751a47f7188cfe241",
+      "saved_batch_hash": "d2225b97ecfc53f682daf08638d46863b2454b32fdc225a50cc9ed3906f9be8b",
+      "source_raw_hash": "3b981a4ba5498e79ba0e1174654a8c7490ed957cde57ec7319a702f3c7f88793",
+      "audit_hash": "d547d8c5a779038dffbae48cd2c3d4222ef28227d69cd97440b02ea66808d704",
+      "original_raw_API_string_unavailable": true,
+      "in_memory_typed_replay_only": true,
+      "actual_cache_content_equals_saved_wire_claimed": false,
+      "actual_cache_written": false,
+      "answers_judgments_ranking_scores_changed": false,
+      "API_calls": 0
+    },
+    {
+      "version": "fixed-historical-typed-m3-cache-view-v1",
+      "run_id": "528511bcbceeac31458b",
+      "method": "M3_no_history",
+      "question_id": "c01-t3",
+      "batch_index": 7,
+      "candidate_ids": [
+        "5a14947d49a5b128.p0029.2.c000",
+        "c44385afad3ccc02.p0015.5.c000",
+        "67c26679709c8b65.p0005.8-5.c000",
+        "c44385afad3ccc02.p0005.2.c000",
+        "c44385afad3ccc02.p0026.12.c000"
+      ],
+      "cache_key": "2ab67c28ceea12ce529dc4782f73e41e233c545e4313c536602530c85fbfe4d3",
+      "saved_raw_wire_hash": "b49d6fea2e30fd2d1b2813148d9a4a5020ab6b74e523449d335e8ac784aec525",
+      "cached_raw_wire_hash": "e6176817710b9e97970682d06b53e142ea1c8f518e28ac1ba9b651f172f26297",
+      "differences": [
+        {
+          "path": "candidate_0.reason",
+          "saved": "ไม่มีข้อมูลรหัสโครงการหรือขนาดกลุ่มตัวอย่างในข้อความที่ให้มา",
+          "cached": "ไม่มีข้อมูลรหัสโครงการหรือขนาดกลุ่มตัวอย่างที่ระบุไว้ก่อนหน้าในข้อความ"
+        },
+        {
+          "path": "candidate_2.reason",
+          "saved": "มีตัวอย่างโครงการแต่ไม่มีรหัสโครงการหรือขนาดกลุ่มตัวอย่าง",
+          "cached": "มีรหัสโครงการแต่ไม่มีขนาดกลุ่มตัวอย่างที่เกี่ยวข้อง"
+        },
+        {
+          "path": "candidate_2.relevance",
+          "saved": 0,
+          "cached": 1
+        },
+        {
+          "path": "candidate_3.reason",
+          "saved": "ระบุรหัสโครงการ (การใช้คอมพิวเตอร์ช่วยสุ่ม) และขนาดกลุ่มตัวอย่าง 50 คน",
+          "cached": "ระบุรหัสโครงการผ่านการสุ่มและขนาดกลุ่มตัวอย่าง 50 คนอย่างชัดเจน"
+        },
+        {
+          "path": "candidate_4.reason",
+          "saved": "พูดถึงขนาดกลุ่มตัวอย่างแต่ไม่ระบุค่าที่แน่นอนหรือรหัสโครงการ",
+          "cached": "ไม่มีข้อมูลรหัสโครงการหรือขนาดกลุ่มตัวอย่างที่ระบุไว้ก่อนหน้าในข้อความ"
+        },
+        {
+          "path": "candidate_4.relevance",
+          "saved": 1,
+          "cached": 0
+        }
+      ],
+      "relevance_differences": [
+        "candidate_2",
+        "candidate_4"
+      ],
+      "saved_event": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.000416,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "2ab67c28ceea12ce529dc4782f73e41e233c545e4313c536602530c85fbfe4d3",
+        "response_id": "gen-1791086793-pIX95glOj2cvW0TgDvHt",
+        "input_tokens": 3419,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 247,
+        "paid_cost_usd": 0.000416,
+        "cost_estimated": false,
+        "latency_seconds": 10.911622399988119
+      },
+      "cached_response_meta": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0004166,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "2ab67c28ceea12ce529dc4782f73e41e233c545e4313c536602530c85fbfe4d3",
+        "response_id": "gen-1791086799-Em1GhckIFwIhDk0Avbix",
+        "input_tokens": 3419,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 249,
+        "paid_cost_usd": 0.0004166,
+        "cost_estimated": false,
+        "latency_seconds": 7.955383599968627
+      },
+      "saved_event_matching_ledger_call_ids": [
+        8554
+      ],
+      "current_cached_event_matching_ledger_call_ids": [
+        8560
+      ],
+      "overlapping_successful_network_calls": [
+        [
+          8554,
+          8558
+        ],
+        [
+          8554,
+          8560
+        ],
+        [
+          8558,
+          8560
+        ]
+      ],
+      "fixed_request_hash": "1afaa6aa05addad3e80f94016ce4fa9b64c249f70729fe006fd2203e0884d27b",
+      "saved_batch_hash": "c7b46f0e53a1e8e0adcc6c33cc497d42e63f0129c328c2863457147431fae391",
+      "source_raw_hash": "3b981a4ba5498e79ba0e1174654a8c7490ed957cde57ec7319a702f3c7f88793",
+      "audit_hash": "d547d8c5a779038dffbae48cd2c3d4222ef28227d69cd97440b02ea66808d704",
+      "original_raw_API_string_unavailable": true,
+      "in_memory_typed_replay_only": true,
+      "actual_cache_content_equals_saved_wire_claimed": false,
+      "actual_cache_written": false,
+      "answers_judgments_ranking_scores_changed": false,
+      "API_calls": 0
+    },
+    {
+      "version": "fixed-historical-typed-m3-cache-view-v1",
+      "run_id": "528511bcbceeac31458b",
+      "method": "M3_no_history",
+      "question_id": "c01-t3",
+      "batch_index": 9,
+      "candidate_ids": [
+        "6c83478dab12b317.p0021.2.c000",
+        "67c26679709c8b65.p0025.5.1.8.c000",
+        "c44385afad3ccc02.p0002.5.c000",
+        "599449b3672ff4c5.p0012.26.c000",
+        "5a14947d49a5b128.p0012.5.c000"
+      ],
+      "cache_key": "52dc87008dc2ec281cda100adf711e018ec59f395c086aeb9980654979bfe06a",
+      "saved_raw_wire_hash": "b6f6111b1cc2462a384134a4f513a14001332cace8a9e97c484cc4a63426a070",
+      "cached_raw_wire_hash": "5fecbc37d44bbf543689437ed9b025b1bee7761e9c13cd868fbfd6562615ff88",
+      "differences": [
+        {
+          "path": "candidate_0.reason",
+          "saved": "ไม่มีข้อมูลรหัสโครงการหรือขนาดกลุ่มตัวอย่างใดๆ ที่เกี่ยวข้องกับการทวนข้อมูลก่อนหน้า",
+          "cached": "ไม่มีข้อมูลรหัสโครงการหรือขนาดกลุ่มตัวอย่างใดๆ ที่เกี่ยวข้องกับการพูดคุยในอดีต"
+        },
+        {
+          "path": "candidate_1.reason",
+          "saved": "ไม่มีข้อมูลเกี่ยวกับรหัสโครงการหรือขนาดกลุ่มตัวอย่างในเนื้อหาที่ให้มา",
+          "cached": "ไม่มีข้อมูลเกี่ยวกับรหัสโครงการหรือขนาดกลุ่มตัวอย่างในเนื้อหา"
+        },
+        {
+          "path": "candidate_2.reason",
+          "saved": "กล่าวถึงการกำหนดประชากรเป้าหมายและกลุ่มตัวอย่าง แต่ไม่ระบุรหัสโครงการหรือขนาดกลุ่มตัวอย่างที่ชัดเจน",
+          "cached": "กล่าวถึงการกำหนดประชากรเป้าหมายและกลุ่มตัวอย่าง แต่ไม่ระบุรหัสโครงการหรือขนาดกลุ่มตัวอย่างที่เฉพาะเจาะจง"
+        },
+        {
+          "path": "candidate_3.reason",
+          "saved": "ไม่มีข้อมูลเกี่ยวกับรหัสโครงการหรือขนาดกลุ่มตัวอย่างในเนื้อหาที่ให้มา",
+          "cached": "ไม่มีข้อมูลเกี่ยวกับรหัสโครงการหรือขนาดกลุ่มตัวอย่าง"
+        },
+        {
+          "path": "candidate_4.reason",
+          "saved": "ไม่มีข้อมูลรหัสโครงการหรือขนาดกลุ่มตัวอย่างที่เกี่ยวข้องกับการทวนข้อมูลก่อนหน้า",
+          "cached": "ไม่มีข้อมูลเกี่ยวกับรหัสโครงการหรือขนาดกลุ่มตัวอย่างในเนื้อหา"
+        }
+      ],
+      "relevance_differences": [],
+      "saved_event": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0004092,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "52dc87008dc2ec281cda100adf711e018ec59f395c086aeb9980654979bfe06a",
+        "response_id": "gen-1791086804-qrCDtslXbVMz8YOIQtJc",
+        "input_tokens": 3231,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 287,
+        "paid_cost_usd": 0.0004092,
+        "cost_estimated": false,
+        "latency_seconds": 9.182929200003855
+      },
+      "cached_response_meta": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0004041,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "52dc87008dc2ec281cda100adf711e018ec59f395c086aeb9980654979bfe06a",
+        "response_id": "gen-1791086807-DbxFQMye8sgLsRLDFOMj",
+        "input_tokens": 3231,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 270,
+        "paid_cost_usd": 0.0004041,
+        "cost_estimated": false,
+        "latency_seconds": 7.790386300010141
+      },
+      "saved_event_matching_ledger_call_ids": [
+        8564
+      ],
+      "current_cached_event_matching_ledger_call_ids": [
+        8568
+      ],
+      "overlapping_successful_network_calls": [
+        [
+          8564,
+          8565
+        ],
+        [
+          8564,
+          8568
+        ],
+        [
+          8565,
+          8568
+        ]
+      ],
+      "fixed_request_hash": "0835244a3a862d82c5a4995c798fdd596dced9a7c23d41c5405c303465fee896",
+      "saved_batch_hash": "f4322396af17137aad1921c33f6b1e94f6bf66688c867c3aa5e58879f2358a31",
+      "source_raw_hash": "3b981a4ba5498e79ba0e1174654a8c7490ed957cde57ec7319a702f3c7f88793",
+      "audit_hash": "d547d8c5a779038dffbae48cd2c3d4222ef28227d69cd97440b02ea66808d704",
+      "original_raw_API_string_unavailable": true,
+      "in_memory_typed_replay_only": true,
+      "actual_cache_content_equals_saved_wire_claimed": false,
+      "actual_cache_written": false,
+      "answers_judgments_ranking_scores_changed": false,
+      "API_calls": 0
+    },
+    {
+      "version": "fixed-historical-typed-m3-cache-view-v1",
+      "run_id": "528511bcbceeac31458b",
+      "method": "M3_no_history",
+      "question_id": "c07-t3",
+      "batch_index": 2,
+      "candidate_ids": [
+        "c44385afad3ccc02.p0003.4.c000",
+        "c44385afad3ccc02.p0003.2.c000",
+        "c44385afad3ccc02.p0011.12.c000",
+        "c44385afad3ccc02.p0014.block_1.c001",
+        "c44385afad3ccc02.p0014.block_1.c000"
+      ],
+      "cache_key": "28c2756237f490b347dae11a3ca5ad875042b7afb9232c3f97a69b2f17652044",
+      "saved_raw_wire_hash": "d85d35b638326d333d8f4b15b92fcbbdd05ca07b0d1252abf7667724b6d1104e",
+      "cached_raw_wire_hash": "6884c76cf15f3f2d688dbf652264d241b72cf6e5259b11c4fc92eba3400112c9",
+      "differences": [
+        {
+          "path": "candidate_2.reason",
+          "saved": "ให้สูตรคำนวณขนาดกลุ่มตัวอย่างและเงื่อนไขการใช้สูตร แต่ไม่ระบุรหัสโครงการหรือขนาดที่เฉพาะเจาะจง",
+          "cached": "มีสูตรคำนวณขนาดกลุ่มตัวอย่างและเงื่อนไขการใช้ แต่ไม่มีรหัสโครงการหรือขนาดที่ระบุเฉพาะ"
+        },
+        {
+          "path": "candidate_2.relevance",
+          "saved": 3,
+          "cached": 2
+        },
+        {
+          "path": "candidate_3.reason",
+          "saved": "ให้ตารางหาขนาดกลุ่มตัวอย่างที่ชัดเจนและสามารถใช้หาขนาดล่าสุดได้โดยอ้างอิงจาก N ที่กำหนด",
+          "cached": "มีตารางขนาดกลุ่มตัวอย่างสำหรับประชากรต่างๆ แต่ไม่มีรหัสโครงการหรือข้อมูลเฉพาะเจาะจงที่ต้องการ"
+        },
+        {
+          "path": "candidate_3.relevance",
+          "saved": 4,
+          "cached": 3
+        },
+        {
+          "path": "candidate_4.reason",
+          "saved": "ให้ตารางหาขนาดกลุ่มตัวอย่างที่ชัดเจนและสามารถใช้หาขนาดล่าสุดได้โดยอ้างอิงจาก N ที่กำหนด",
+          "cached": "มีตารางขนาดกลุ่มตัวอย่างสำหรับประชากรต่างๆ แต่ไม่มีรหัสโครงการหรือข้อมูลเฉพาะเจาะจงที่ต้องการ"
+        },
+        {
+          "path": "candidate_4.relevance",
+          "saved": 4,
+          "cached": 3
+        }
+      ],
+      "relevance_differences": [
+        "candidate_2",
+        "candidate_3",
+        "candidate_4"
+      ],
+      "saved_event": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.000556,
+        "provider": "Nebius",
+        "cache_hit": true,
+        "cache_key": "28c2756237f490b347dae11a3ca5ad875042b7afb9232c3f97a69b2f17652044",
+        "response_id": "gen-1791086771-zMLxL7fJO2H0UZeJCPHX",
+        "input_tokens": 4615,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 315,
+        "paid_cost_usd": 0,
+        "cost_estimated": false,
+        "latency_seconds": 12.756063400011044
+      },
+      "cached_response_meta": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0005551,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "28c2756237f490b347dae11a3ca5ad875042b7afb9232c3f97a69b2f17652044",
+        "response_id": "gen-1791086777-FJ7v6jv1qu7tRBPP1OqP",
+        "input_tokens": 4615,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 312,
+        "paid_cost_usd": 0.0005551,
+        "cost_estimated": false,
+        "latency_seconds": 9.673366300005
+      },
+      "saved_event_matching_ledger_call_ids": [
+        8539
+      ],
+      "current_cached_event_matching_ledger_call_ids": [
+        8543
+      ],
+      "overlapping_successful_network_calls": [
+        [
+          8539,
+          8543
+        ]
+      ],
+      "fixed_request_hash": "c1cb54ac3db85db0436dd43e5a89cdd0d541e1e205a93274d94f1c0502072abf",
+      "saved_batch_hash": "f2b171dda4321fc913ae3453d7f878753dbaf886bbf81e26a784703381bee527",
+      "source_raw_hash": "2dde038ed4959f95c14d632499fec26e3ee1808f1dad7f5ccc0c056764fb63b7",
+      "audit_hash": "d547d8c5a779038dffbae48cd2c3d4222ef28227d69cd97440b02ea66808d704",
+      "original_raw_API_string_unavailable": true,
+      "in_memory_typed_replay_only": true,
+      "actual_cache_content_equals_saved_wire_claimed": false,
+      "actual_cache_written": false,
+      "answers_judgments_ranking_scores_changed": false,
+      "API_calls": 0
+    },
+    {
+      "version": "fixed-historical-typed-m3-cache-view-v1",
+      "run_id": "528511bcbceeac31458b",
+      "method": "M3_no_history",
+      "question_id": "c07-t3",
+      "batch_index": 3,
+      "candidate_ids": [
+        "c44385afad3ccc02.p0018.1.c000",
+        "c44385afad3ccc02.p0011.1.c000",
+        "c44385afad3ccc02.p0015.3.c000",
+        "c44385afad3ccc02.p0011.9.c000",
+        "c44385afad3ccc02.p0013.table_caption.c000"
+      ],
+      "cache_key": "5accfe4fe5350f527f5daa028b37c1ed31166e1e7960f54a805c6270441c6c4e",
+      "saved_raw_wire_hash": "9ad9ae7d87c76816c7c833a53a57f517d7a2f14ee31d8b2382efcfe2236f11b6",
+      "cached_raw_wire_hash": "7ab3a6a667589a45194e2e4bd05a2a8516f1bec7acb498fecd2c0a2f874d9964",
+      "differences": [
+        {
+          "path": "candidate_0.reason",
+          "saved": "กล่าวถึงตัวแปรและกลุ่มตัวอย่างแต่ไม่ระบุรหัสโครงการหรือขนาดกลุ่มตัวอย่างล่าสุด",
+          "cached": "กล่าวถึงหัวข้อที่เกี่ยวข้องแต่ไม่ระบุรหัสโครงการหรือขนาดกลุ่มตัวอย่างที่ต้องการทวน"
+        },
+        {
+          "path": "candidate_1.reason",
+          "saved": "กล่าวถึงขนาดกลุ่มตัวอย่างและเกณฑ์ แต่ไม่ระบุค่าเฉพาะหรือรหัสโครงการ",
+          "cached": "อธิบายเกณฑ์การพิจารณาขนาดกลุ่มตัวอย่างแต่ไม่ระบุค่าที่ใช้จริงหรือรหัสโครงการ"
+        },
+        {
+          "path": "candidate_2.reason",
+          "saved": "ให้แนวทางการกำหนดขนาดกลุ่มตัวอย่างแต่ไม่ระบุค่าจริงหรือรหัสโครงการ",
+          "cached": "ให้แนวทางการกำหนดขนาดกลุ่มตัวอย่างในกรณีต่างๆ แต่ไม่ระบุค่าที่ใช้จริงหรือรหัสโครงการ"
+        },
+        {
+          "path": "candidate_2.relevance",
+          "saved": 2,
+          "cached": 3
+        },
+        {
+          "path": "candidate_3.reason",
+          "saved": "กล่าวถึงวิธีการคำนวณขนาดกลุ่มตัวอย่างแต่ไม่ระบุค่าหรือรหัสโครงการ",
+          "cached": "กล่าวถึงวิธีการกำหนดขนาดกลุ่มตัวอย่างโดยทั่วไปแต่ไม่ระบุข้อมูลเฉพาะเจาะจง"
+        },
+        {
+          "path": "candidate_4.reason",
+          "saved": "กล่าวถึงตารางคำนวณขนาดกลุ่มตัวอย่างแต่ไม่ระบุค่าหรือรหัสโครงการ",
+          "cached": "ระบุชื่อตารางที่ใช้คำนวณขนาดกลุ่มตัวอย่างแต่ไม่ให้ข้อมูลค่าจริงหรือรหัสโครงการ"
+        }
+      ],
+      "relevance_differences": [
+        "candidate_2"
+      ],
+      "saved_event": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0003178,
+        "provider": "Nebius",
+        "cache_hit": true,
+        "cache_key": "5accfe4fe5350f527f5daa028b37c1ed31166e1e7960f54a805c6270441c6c4e",
+        "response_id": "gen-1791086771-FWiDsibYCAOQ0SrlTSAF",
+        "input_tokens": 2371,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 269,
+        "paid_cost_usd": 0,
+        "cost_estimated": false,
+        "latency_seconds": 11.085108000028413
+      },
+      "cached_response_meta": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0003283,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "5accfe4fe5350f527f5daa028b37c1ed31166e1e7960f54a805c6270441c6c4e",
+        "response_id": "gen-1791086780-8tLeQEfgiam8YpiEOGio",
+        "input_tokens": 2371,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 304,
+        "paid_cost_usd": 0.0003283,
+        "cost_estimated": false,
+        "latency_seconds": 9.588791199959815
+      },
+      "saved_event_matching_ledger_call_ids": [
+        8540
+      ],
+      "current_cached_event_matching_ledger_call_ids": [
+        8544
+      ],
+      "overlapping_successful_network_calls": [
+        [
+          8540,
+          8544
+        ]
+      ],
+      "fixed_request_hash": "f209af2e083555bb185c0fdd71e3bc6d99a9f5598390d111539a8ad89baa86ad",
+      "saved_batch_hash": "6ef107cdcb2927987563fbcef4472b1ffb651b1cfb421c4858153a0e6d99cfdb",
+      "source_raw_hash": "2dde038ed4959f95c14d632499fec26e3ee1808f1dad7f5ccc0c056764fb63b7",
+      "audit_hash": "d547d8c5a779038dffbae48cd2c3d4222ef28227d69cd97440b02ea66808d704",
+      "original_raw_API_string_unavailable": true,
+      "in_memory_typed_replay_only": true,
+      "actual_cache_content_equals_saved_wire_claimed": false,
+      "actual_cache_written": false,
+      "answers_judgments_ranking_scores_changed": false,
+      "API_calls": 0
+    },
+    {
+      "version": "fixed-historical-typed-m3-cache-view-v1",
+      "run_id": "528511bcbceeac31458b",
+      "method": "M3_no_history",
+      "question_id": "c07-t3",
+      "batch_index": 5,
+      "candidate_ids": [
+        "67c26679709c8b65.p0018.block_15.c000",
+        "c44385afad3ccc02.p0003.1.c000",
+        "5a14947d49a5b128.p0014.block_4.c000",
+        "140739e95d1afa6e.p0010.6.c000",
+        "73f313d0e7d86e06.p0023.7.c000"
+      ],
+      "cache_key": "8cbd2a59d39eed90a9ea9b4ff47480a5b4193136a036f6f81325a299c5c62825",
+      "saved_raw_wire_hash": "d052e4df7575f2dd4b17e9af375f57b37dba9667b48398539e06c6d64f19e96a",
+      "cached_raw_wire_hash": "0dcc39d00531e8e1785113187e964624d672516fb85b95b8a0f220f0fb46e739",
+      "differences": [
+        {
+          "path": "candidate_0.reason",
+          "saved": "ไม่กล่าวถึงรหัสโครงการหรือขนาดกลุ่มตัวอย่าง",
+          "cached": "กล่าวถึงขนาดและคุณลักษณะกลุ่มตัวอย่างแต่ไม่ระบุค่าเฉพาะหรือรหัสโครงการ"
+        },
+        {
+          "path": "candidate_0.relevance",
+          "saved": 0,
+          "cached": 1
+        },
+        {
+          "path": "candidate_0.span_ids",
+          "saved": [],
+          "cached": [
+            "q0"
+          ]
+        },
+        {
+          "path": "candidate_1.reason",
+          "saved": "กล่าวถึงการเลือกกลุ่มตัวอย่างแต่ไม่ระบุรหัสโครงการหรือขนาดที่เฉพาะเจาะจง",
+          "cached": "กล่าวถึงขนาดกลุ่มตัวอย่างที่เหมาะสมและกระบวนการเลือก แต่ไม่ระบุค่าหรือรหัสโครงการ"
+        },
+        {
+          "path": "candidate_1.relevance",
+          "saved": 1,
+          "cached": 2
+        },
+        {
+          "path": "candidate_2.reason",
+          "saved": "กล่าวถึงหัวข้อทั่วไปแต่ไม่ระบุรหัสโครงการหรือขนาดกลุ่มตัวอย่าง",
+          "cached": "กล่าวถึงการตัดเลือกกลุ่มตัวอย่างโดยทั่วไป แต่ไม่ระบุขนาดหรือรหัสโครงการ"
+        },
+        {
+          "path": "candidate_2.relevance",
+          "saved": 0,
+          "cached": 1
+        },
+        {
+          "path": "candidate_2.span_ids",
+          "saved": [],
+          "cached": [
+            "q6"
+          ]
+        },
+        {
+          "path": "candidate_3.reason",
+          "saved": "พูดถึงการแจกแจงแบบ F ไม่เกี่ยวข้องกับรหัสโครงการหรือขนาดกลุ่มตัวอย่าง",
+          "cached": "พูดถึงการแจกแจง F และ df ไม่เกี่ยวข้องกับรหัสโครงการหรือขนาดกลุ่มตัวอย่าง"
+        },
+        {
+          "path": "candidate_4.reason",
+          "saved": "ระบุกลุ่มตัวอย่าง 2 กลุ่มแต่ไม่ระบุรหัสโครงการหรือขนาดที่ชัดเจน",
+          "cached": "ระบุกลุ่มตัวอย่าง 2 กลุ่มแต่ไม่ระบุขนาดหรือรหัสโครงการ"
+        }
+      ],
+      "relevance_differences": [
+        "candidate_0",
+        "candidate_1",
+        "candidate_2"
+      ],
+      "saved_event": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0004144,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "8cbd2a59d39eed90a9ea9b4ff47480a5b4193136a036f6f81325a299c5c62825",
+        "response_id": "gen-1791086786-qj6jUNZ1XHXQV3rf4UK7",
+        "input_tokens": 3373,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 257,
+        "paid_cost_usd": 0.0004144,
+        "cost_estimated": false,
+        "latency_seconds": 7.222954400000162
+      },
+      "cached_response_meta": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0004183,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "8cbd2a59d39eed90a9ea9b4ff47480a5b4193136a036f6f81325a299c5c62825",
+        "response_id": "gen-1791086789-1xmByZKde2S7vRRNRzC7",
+        "input_tokens": 3373,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 270,
+        "paid_cost_usd": 0.0004183,
+        "cost_estimated": false,
+        "latency_seconds": 9.76054380001733
+      },
+      "saved_event_matching_ledger_call_ids": [
+        8550
+      ],
+      "current_cached_event_matching_ledger_call_ids": [
+        8552
+      ],
+      "overlapping_successful_network_calls": [
+        [
+          8548,
+          8550
+        ],
+        [
+          8548,
+          8552
+        ],
+        [
+          8550,
+          8552
+        ]
+      ],
+      "fixed_request_hash": "1cd2969e6f28b85ed39d739da26cdee26c484abb2d36dc98a93548aab7867236",
+      "saved_batch_hash": "3c8ff5657da5f28194def6cf987582ca25d558b6d93330b7a844155cecf7302e",
+      "source_raw_hash": "2dde038ed4959f95c14d632499fec26e3ee1808f1dad7f5ccc0c056764fb63b7",
+      "audit_hash": "d547d8c5a779038dffbae48cd2c3d4222ef28227d69cd97440b02ea66808d704",
+      "original_raw_API_string_unavailable": true,
+      "in_memory_typed_replay_only": true,
+      "actual_cache_content_equals_saved_wire_claimed": false,
+      "actual_cache_written": false,
+      "answers_judgments_ranking_scores_changed": false,
+      "API_calls": 0
+    },
+    {
+      "version": "fixed-historical-typed-m3-cache-view-v1",
+      "run_id": "528511bcbceeac31458b",
+      "method": "M3_no_history",
+      "question_id": "c07-t3",
+      "batch_index": 6,
+      "candidate_ids": [
+        "67c26679709c8b65.p0017.5.c000",
+        "599449b3672ff4c5.p0020.b03.c000",
+        "c44385afad3ccc02.p0024.3.c000",
+        "c44385afad3ccc02.p0001.b04.c001",
+        "5a14947d49a5b128.p0011.13.c000"
+      ],
+      "cache_key": "3e80e8a58e648adbee5889e6798b14936616d5d403d063673c2986917076d56e",
+      "saved_raw_wire_hash": "7638cab1d269d191440745c95c4696848a09c321f830bda566a877118aa9a7ed",
+      "cached_raw_wire_hash": "73ba18dd8fbce6d43ae300bf0dab4deed0c79c70bbebaecb16294ba71687eb0d",
+      "differences": [
+        {
+          "path": "candidate_2.reason",
+          "saved": "กล่าวถึงขนาดกลุ่มตัวอย่างแต่ไม่ระบุค่าหรือรหัสโครงการ",
+          "cached": "กล่าวถึงขนาดกลุ่มตัวอย่างแต่ไม่ระบุค่าที่ชัดเจนหรือรหัสโครงการ"
+        }
+      ],
+      "relevance_differences": [],
+      "saved_event": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0004957,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "3e80e8a58e648adbee5889e6798b14936616d5d403d063673c2986917076d56e",
+        "response_id": "gen-1791086793-r3xa4hxYVDUXMey63lmu",
+        "input_tokens": 4243,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 238,
+        "paid_cost_usd": 0.0004957,
+        "cost_estimated": false,
+        "latency_seconds": 10.201118300028611
+      },
+      "cached_response_meta": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0004975,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "3e80e8a58e648adbee5889e6798b14936616d5d403d063673c2986917076d56e",
+        "response_id": "gen-1791086796-n2ijmTZJcdSKGjSq3PP5",
+        "input_tokens": 4243,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 244,
+        "paid_cost_usd": 0.0004975,
+        "cost_estimated": false,
+        "latency_seconds": 8.566466899996158
+      },
+      "saved_event_matching_ledger_call_ids": [
+        8555
+      ],
+      "current_cached_event_matching_ledger_call_ids": [
+        8557
+      ],
+      "overlapping_successful_network_calls": [
+        [
+          8553,
+          8555
+        ],
+        [
+          8553,
+          8557
+        ],
+        [
+          8555,
+          8557
+        ]
+      ],
+      "fixed_request_hash": "f704f880cf68712c62dcdc0f1099be08bf7a07bf74cf734751a47f7188cfe241",
+      "saved_batch_hash": "d2225b97ecfc53f682daf08638d46863b2454b32fdc225a50cc9ed3906f9be8b",
+      "source_raw_hash": "2dde038ed4959f95c14d632499fec26e3ee1808f1dad7f5ccc0c056764fb63b7",
+      "audit_hash": "d547d8c5a779038dffbae48cd2c3d4222ef28227d69cd97440b02ea66808d704",
+      "original_raw_API_string_unavailable": true,
+      "in_memory_typed_replay_only": true,
+      "actual_cache_content_equals_saved_wire_claimed": false,
+      "actual_cache_written": false,
+      "answers_judgments_ranking_scores_changed": false,
+      "API_calls": 0
+    },
+    {
+      "version": "fixed-historical-typed-m3-cache-view-v1",
+      "run_id": "528511bcbceeac31458b",
+      "method": "M3_no_history",
+      "question_id": "c07-t3",
+      "batch_index": 7,
+      "candidate_ids": [
+        "5a14947d49a5b128.p0029.2.c000",
+        "c44385afad3ccc02.p0015.5.c000",
+        "67c26679709c8b65.p0005.8-5.c000",
+        "c44385afad3ccc02.p0005.2.c000",
+        "c44385afad3ccc02.p0026.12.c000"
+      ],
+      "cache_key": "2ab67c28ceea12ce529dc4782f73e41e233c545e4313c536602530c85fbfe4d3",
+      "saved_raw_wire_hash": "b49d6fea2e30fd2d1b2813148d9a4a5020ab6b74e523449d335e8ac784aec525",
+      "cached_raw_wire_hash": "e6176817710b9e97970682d06b53e142ea1c8f518e28ac1ba9b651f172f26297",
+      "differences": [
+        {
+          "path": "candidate_0.reason",
+          "saved": "ไม่มีข้อมูลรหัสโครงการหรือขนาดกลุ่มตัวอย่างในข้อความที่ให้มา",
+          "cached": "ไม่มีข้อมูลรหัสโครงการหรือขนาดกลุ่มตัวอย่างที่ระบุไว้ก่อนหน้าในข้อความ"
+        },
+        {
+          "path": "candidate_2.reason",
+          "saved": "มีตัวอย่างโครงการแต่ไม่มีรหัสโครงการหรือขนาดกลุ่มตัวอย่าง",
+          "cached": "มีรหัสโครงการแต่ไม่มีขนาดกลุ่มตัวอย่างที่เกี่ยวข้อง"
+        },
+        {
+          "path": "candidate_2.relevance",
+          "saved": 0,
+          "cached": 1
+        },
+        {
+          "path": "candidate_3.reason",
+          "saved": "ระบุรหัสโครงการ (การใช้คอมพิวเตอร์ช่วยสุ่ม) และขนาดกลุ่มตัวอย่าง 50 คน",
+          "cached": "ระบุรหัสโครงการผ่านการสุ่มและขนาดกลุ่มตัวอย่าง 50 คนอย่างชัดเจน"
+        },
+        {
+          "path": "candidate_4.reason",
+          "saved": "พูดถึงขนาดกลุ่มตัวอย่างแต่ไม่ระบุค่าที่แน่นอนหรือรหัสโครงการ",
+          "cached": "ไม่มีข้อมูลรหัสโครงการหรือขนาดกลุ่มตัวอย่างที่ระบุไว้ก่อนหน้าในข้อความ"
+        },
+        {
+          "path": "candidate_4.relevance",
+          "saved": 1,
+          "cached": 0
+        }
+      ],
+      "relevance_differences": [
+        "candidate_2",
+        "candidate_4"
+      ],
+      "saved_event": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.000416,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "2ab67c28ceea12ce529dc4782f73e41e233c545e4313c536602530c85fbfe4d3",
+        "response_id": "gen-1791086796-ZIOPqTCf3bbyqKnEoZva",
+        "input_tokens": 3419,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 247,
+        "paid_cost_usd": 0.000416,
+        "cost_estimated": false,
+        "latency_seconds": 8.116972899995744
+      },
+      "cached_response_meta": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0004166,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "2ab67c28ceea12ce529dc4782f73e41e233c545e4313c536602530c85fbfe4d3",
+        "response_id": "gen-1791086799-Em1GhckIFwIhDk0Avbix",
+        "input_tokens": 3419,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 249,
+        "paid_cost_usd": 0.0004166,
+        "cost_estimated": false,
+        "latency_seconds": 7.955383599968627
+      },
+      "saved_event_matching_ledger_call_ids": [
+        8558
+      ],
+      "current_cached_event_matching_ledger_call_ids": [
+        8560
+      ],
+      "overlapping_successful_network_calls": [
+        [
+          8554,
+          8558
+        ],
+        [
+          8554,
+          8560
+        ],
+        [
+          8558,
+          8560
+        ]
+      ],
+      "fixed_request_hash": "1afaa6aa05addad3e80f94016ce4fa9b64c249f70729fe006fd2203e0884d27b",
+      "saved_batch_hash": "c7b46f0e53a1e8e0adcc6c33cc497d42e63f0129c328c2863457147431fae391",
+      "source_raw_hash": "2dde038ed4959f95c14d632499fec26e3ee1808f1dad7f5ccc0c056764fb63b7",
+      "audit_hash": "d547d8c5a779038dffbae48cd2c3d4222ef28227d69cd97440b02ea66808d704",
+      "original_raw_API_string_unavailable": true,
+      "in_memory_typed_replay_only": true,
+      "actual_cache_content_equals_saved_wire_claimed": false,
+      "actual_cache_written": false,
+      "answers_judgments_ranking_scores_changed": false,
+      "API_calls": 0
+    },
+    {
+      "version": "fixed-historical-typed-m3-cache-view-v1",
+      "run_id": "528511bcbceeac31458b",
+      "method": "M3_no_history",
+      "question_id": "c07-t3",
+      "batch_index": 9,
+      "candidate_ids": [
+        "6c83478dab12b317.p0021.2.c000",
+        "67c26679709c8b65.p0025.5.1.8.c000",
+        "c44385afad3ccc02.p0002.5.c000",
+        "599449b3672ff4c5.p0012.26.c000",
+        "5a14947d49a5b128.p0012.5.c000"
+      ],
+      "cache_key": "52dc87008dc2ec281cda100adf711e018ec59f395c086aeb9980654979bfe06a",
+      "saved_raw_wire_hash": "b6f6111b1cc2462a384134a4f513a14001332cace8a9e97c484cc4a63426a070",
+      "cached_raw_wire_hash": "5fecbc37d44bbf543689437ed9b025b1bee7761e9c13cd868fbfd6562615ff88",
+      "differences": [
+        {
+          "path": "candidate_0.reason",
+          "saved": "ไม่มีข้อมูลรหัสโครงการหรือขนาดกลุ่มตัวอย่างใดๆ ที่เกี่ยวข้องกับการทวนข้อมูลก่อนหน้า",
+          "cached": "ไม่มีข้อมูลรหัสโครงการหรือขนาดกลุ่มตัวอย่างใดๆ ที่เกี่ยวข้องกับการพูดคุยในอดีต"
+        },
+        {
+          "path": "candidate_1.reason",
+          "saved": "ไม่มีข้อมูลเกี่ยวกับรหัสโครงการหรือขนาดกลุ่มตัวอย่างในเนื้อหาที่ให้มา",
+          "cached": "ไม่มีข้อมูลเกี่ยวกับรหัสโครงการหรือขนาดกลุ่มตัวอย่างในเนื้อหา"
+        },
+        {
+          "path": "candidate_2.reason",
+          "saved": "กล่าวถึงการกำหนดประชากรเป้าหมายและกลุ่มตัวอย่าง แต่ไม่ระบุรหัสโครงการหรือขนาดกลุ่มตัวอย่างที่ชัดเจน",
+          "cached": "กล่าวถึงการกำหนดประชากรเป้าหมายและกลุ่มตัวอย่าง แต่ไม่ระบุรหัสโครงการหรือขนาดกลุ่มตัวอย่างที่เฉพาะเจาะจง"
+        },
+        {
+          "path": "candidate_3.reason",
+          "saved": "ไม่มีข้อมูลเกี่ยวกับรหัสโครงการหรือขนาดกลุ่มตัวอย่างในเนื้อหาที่ให้มา",
+          "cached": "ไม่มีข้อมูลเกี่ยวกับรหัสโครงการหรือขนาดกลุ่มตัวอย่าง"
+        },
+        {
+          "path": "candidate_4.reason",
+          "saved": "ไม่มีข้อมูลรหัสโครงการหรือขนาดกลุ่มตัวอย่างที่เกี่ยวข้องกับการทวนข้อมูลก่อนหน้า",
+          "cached": "ไม่มีข้อมูลเกี่ยวกับรหัสโครงการหรือขนาดกลุ่มตัวอย่างในเนื้อหา"
+        }
+      ],
+      "relevance_differences": [],
+      "saved_event": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0004092,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "52dc87008dc2ec281cda100adf711e018ec59f395c086aeb9980654979bfe06a",
+        "response_id": "gen-1791086804-vYvd0XHcdiKF73JkNfi0",
+        "input_tokens": 3231,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 287,
+        "paid_cost_usd": 0.0004092,
+        "cost_estimated": false,
+        "latency_seconds": 9.180697200004943
+      },
+      "cached_response_meta": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "cost_usd": 0.0004041,
+        "provider": "Nebius",
+        "cache_hit": false,
+        "cache_key": "52dc87008dc2ec281cda100adf711e018ec59f395c086aeb9980654979bfe06a",
+        "response_id": "gen-1791086807-DbxFQMye8sgLsRLDFOMj",
+        "input_tokens": 3231,
+        "served_model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "output_tokens": 270,
+        "paid_cost_usd": 0.0004041,
+        "cost_estimated": false,
+        "latency_seconds": 7.790386300010141
+      },
+      "saved_event_matching_ledger_call_ids": [
+        8565
+      ],
+      "current_cached_event_matching_ledger_call_ids": [
+        8568
+      ],
+      "overlapping_successful_network_calls": [
+        [
+          8564,
+          8565
+        ],
+        [
+          8564,
+          8568
+        ],
+        [
+          8565,
+          8568
+        ]
+      ],
+      "fixed_request_hash": "0835244a3a862d82c5a4995c798fdd596dced9a7c23d41c5405c303465fee896",
+      "saved_batch_hash": "f4322396af17137aad1921c33f6b1e94f6bf66688c867c3aa5e58879f2358a31",
+      "source_raw_hash": "2dde038ed4959f95c14d632499fec26e3ee1808f1dad7f5ccc0c056764fb63b7",
+      "audit_hash": "d547d8c5a779038dffbae48cd2c3d4222ef28227d69cd97440b02ea66808d704",
+      "original_raw_API_string_unavailable": true,
+      "in_memory_typed_replay_only": true,
+      "actual_cache_content_equals_saved_wire_claimed": false,
+      "actual_cache_written": false,
+      "answers_judgments_ranking_scores_changed": false,
+      "API_calls": 0
+    }
+  ]
+}

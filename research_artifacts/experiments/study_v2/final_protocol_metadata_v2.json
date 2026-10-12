@@ -1,0 +1,119 @@
+{
+  "version": "final-study-v2-user-confirmed-saved450-binding-v2",
+  "scope": "Immutable methods/questions/protocol only; result completion and semantic grading are not certified by this file",
+  "parent_run_id": "528511bcbceeac31458b",
+  "repeat_run_id": "b51d518253bdf664696a",
+  "parent_lock_hash": "c8ca48aa3495cb94118fda909f98787e367e0d59788e0c429e4e1db4437a1548",
+  "fresh_protocol_hash": "51c31752107ef1fce79025cfd136e8a2f2c1c67f2ca97436c988ee0ea0f05502",
+  "fresh_protocol_manifest": "data/study_v2/fresh_baselines/b51d518253bdf664696a/manifest.json",
+  "fresh_protocol_manifest_sha256": "4b872639e90da316b77f78467b97b8d692b853cb38c48f5c13107071ce5f7014",
+  "frozen_snapshot_hash": "24fee284340889ff54c9158bd725ce522b79efd37e60178b7d6d949c884ea271",
+  "frozen_snapshot_sha256": "b82bd3babf58660ed2cc322e7dca8f47e602bed69336a61f097695659cd7d56a",
+  "question_count": 200,
+  "all_question_hash": "c93f93e778dc174ebb3d9cfeb181cea958d413950f516af86f4b1640370afce1",
+  "new50_question_hash": "d64c54af748b75a51aad917f6a2dba42f7013f299129bb281a1bf00e2fe6a3a5",
+  "source_only_authoring_verification": {
+    "path": "outputs/study_v2/new50_authoring_verification.json",
+    "file_sha256": "cb3d9f0f0ccf94b39b6575f03f9a6a36f3523e320290beaccfeb7f72204f2b34",
+    "passed": true,
+    "questions": 50,
+    "approved_jobs": 40,
+    "cached_authoring_records": 219,
+    "questions_hash": "d64c54af748b75a51aad917f6a2dba42f7013f299129bb281a1bf00e2fe6a3a5",
+    "test_lock_hash": "c8ca48aa3495cb94118fda909f98787e367e0d59788e0c429e4e1db4437a1548",
+    "scope": "Authoring provenance and literal/source geometry; no certification of grader quality",
+    "human_reviewed": false,
+    "cached_record_verifier_not_rerun_by_this_audit": true,
+    "grader_semantics_certified": false
+  },
+  "corpus_hash": "4ea1c9bc2f25db9d7c46bc83dce5f4dd206bb0032157437a570b58f600f06cee",
+  "source_document_count": 10,
+  "book_only_facts": true,
+  "config": {
+    "embedding_model": "qwen/qwen3-embedding-8b",
+    "answer_model": "qwen/qwen3-30b-a3b-instruct-2507",
+    "vision_model": "qwen/qwen3-vl-30b-a3b-instruct",
+    "embedding_dimensions": 4096,
+    "query_instruction": "Given a question about Thai research methodology textbooks, retrieve passages that provide evidence to answer the question.",
+    "temperature": 0.0,
+    "chunk_tokens": 512,
+    "overlap_tokens": 64,
+    "context_tokens": 4096,
+    "candidate_k": 50,
+    "m2_candidates": 100,
+    "rrf_constant": 60,
+    "m1_term_weight": 0.2,
+    "m2_coverage_weight": 0.6,
+    "m2_relevance_weight": 0.3,
+    "m2_redundancy_weight": 0.1,
+    "mmr_lambda": 0.7,
+    "max_facets": 4,
+    "max_batch_usd": 30.0,
+    "seed": 20261003,
+    "render_dpi": 144,
+    "support_batch_size": 5,
+    "rates_usd_per_million": {
+      "embedding": {
+        "input": 0.1,
+        "output": 0.0
+      },
+      "answer": {
+        "input": 1.0,
+        "output": 5.0
+      },
+      "vision": {
+        "input": 2.0,
+        "output": 10.0
+      }
+    }
+  },
+  "providers": {
+    "OPENROUTER_PROVIDERS": "",
+    "OPENROUTER_ANSWER_PROVIDERS": "Nebius",
+    "OPENROUTER_VISION_PROVIDERS": "DeepInfra"
+  },
+  "evaluator_version": "blinded-abstention-grader-v2.8",
+  "execution_concurrency": {
+    "parent_workers": 4,
+    "fresh_workers": 12,
+    "m3_rerank_workers_per_question": 2,
+    "speed_winner_inference_allowed": false,
+    "latency_comparison_limitation": "Parent and fresh response durations can be affected by their different execution load; worker count is reported separately from method algorithms"
+  },
+  "expected_main": {
+    "saved_original_baselines": 450,
+    "parent_original_M3": 150,
+    "fresh_new50_all_methods": 200,
+    "total": 800
+  },
+  "expected_matched_controls": 68,
+  "expected_legacy_baselines": 450,
+  "expected_legacy_controls": 174,
+  "counts_are_protocol_targets_not_result_completion": true,
+  "results_or_scores_verified_by_this_file": false,
+  "quality_gate": {
+    "calibration_passed": false,
+    "scores_are_provisional_ai": true,
+    "semantic_grader_quality_certified": false,
+    "winner_or_3_3_claim_allowed": false,
+    "automatic_web_selection": false
+  },
+  "selection_policy": "Human-confirmed saved450 + parent M3original150 + fresh ONLY new50all4=200; no score selection",
+  "human_reviewed": false,
+  "expected_selected_fresh_source_total": 200,
+  "expected_selected_parent_main_total": 600,
+  "expected_selected_total_including_controls": 1042,
+  "fresh_full650_completion_required": false,
+  "final_selection_path": "data/study_v2/final_selection.json",
+  "final_selection_sha256": "a2d36eacb342cfc0c44c8b765ae1eb14bd932745696acffb7d67863390bc39ad",
+  "user_confirmation_path": "data/study_v2/scope_confirmations/reuse_saved450_confirmation.json",
+  "user_confirmation_sha256": "53937b746a811cac4ae88f08f4a64ef056d680699e5710135e4ce120515be6e2",
+  "supersedes_previous_selection_metadata_path": "data/study_v2/final_protocol_metadata.json",
+  "previous_selection_metadata_sha256": "2e6807fdf86d961b1176eb0121abb1bb14b5917b2cab1cbd1f7edcfee2b5a513",
+  "unnecessary_fresh_original150_rows": {
+    "policy": "Preserve all raw/grades/PG records; exclude from main/controls/grade comparison; all paid expense remains cumulative ledger",
+    "observed_raw_at_clarification": 97,
+    "cost_already_in_ledger_not_added_again": true
+  },
+  "models_prompts_evaluator_retrieval_settings_unchanged": true
+}

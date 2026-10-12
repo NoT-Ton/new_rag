@@ -1,0 +1,74 @@
+{
+  "version": "conversation-study-v2",
+  "original_study_hash": "b00606a094649f9741e0fbf95cbf3d44fb98319d517ea43db00bcfd17b35bbec",
+  "audited_original_hash": "955be946a89fb3508c45d884482063f32fc172e071997b629404260c6f5b8335",
+  "config": {
+    "embedding_model": "qwen/qwen3-embedding-8b",
+    "answer_model": "qwen/qwen3-30b-a3b-instruct-2507",
+    "vision_model": "qwen/qwen3-vl-30b-a3b-instruct",
+    "embedding_dimensions": 4096,
+    "query_instruction": "Given a question about Thai research methodology textbooks, retrieve passages that provide evidence to answer the question.",
+    "temperature": 0.0,
+    "chunk_tokens": 512,
+    "overlap_tokens": 64,
+    "context_tokens": 4096,
+    "candidate_k": 50,
+    "m2_candidates": 100,
+    "rrf_constant": 60,
+    "m1_term_weight": 0.2,
+    "m2_coverage_weight": 0.6,
+    "m2_relevance_weight": 0.3,
+    "m2_redundancy_weight": 0.1,
+    "mmr_lambda": 0.7,
+    "max_facets": 4,
+    "max_batch_usd": 30.0,
+    "seed": 20261003,
+    "render_dpi": 144,
+    "support_batch_size": 5,
+    "rates_usd_per_million": {
+      "embedding": {
+        "input": 0.1,
+        "output": 0.0
+      },
+      "answer": {
+        "input": 1.0,
+        "output": 5.0
+      },
+      "vision": {
+        "input": 2.0,
+        "output": 10.0
+      }
+    }
+  },
+  "workers": 4,
+  "providers": {
+    "OPENROUTER_PROVIDERS": "",
+    "OPENROUTER_ANSWER_PROVIDERS": "Nebius",
+    "OPENROUTER_VISION_PROVIDERS": "DeepInfra"
+  },
+  "source_hashes": {
+    "raglab/study_v2/__init__.py": "769afc49f9786cdbe7a3415581644ffb50bb7fae9967bc86743d6a36bebf102a",
+    "raglab/study_v2/answerability.py": "2e85f755865549121371b612799bddd52eda80bb989ed8c6d495b8855b8b5fa6",
+    "raglab/study_v2/audit.py": "5f67dfd6b14bda3c79d453eb1135d06cd54abec383b1eb294eda0cde876a42c5",
+    "raglab/study_v2/base.py": "5797ced552e4506f6f6592d5d4afb3b0869af984eae1c04b518446b34df5abd4",
+    "raglab/study_v2/execution.py": "c15e9556ed672e074439c776441a87297fbd40df75d88b545deb2d08b016b95e",
+    "raglab/study_v2/experiment.py": "8f8546a491979a418edfd4a715f6ca3dcfac8b19b72e305a894786e184d2c68f",
+    "raglab/study_v2/grading.py": "286c021f4bdf25d7095ec9e175f1d7a5afa05b3f9077d8f5fc7535bad85a680f",
+    "raglab/study_v2/m3.py": "fd8acff617665749ed3041371a0c693876c0a69e5d3b5a8a7311e7c9d155461a",
+    "raglab/study_v2/questions.py": "dfd7f87b541211ddd072524f3b2624995eca5a07353d552c33bb696450266a0e",
+    "raglab/study_v2/resolutions.py": "70b73ffbd4248cab5272b0ec12cea9dcf5180bacdb88fe8bd5294137034c2958",
+    "raglab/study_v2/runner.py": "d8f149b5810b059a3973746faec7babde4cc6d60f18c5e5c7a47af0e93397683",
+    "raglab/api.py": "8588f53a3a488d9e2c9a912c7f5fdbfe301f416b731b52a812631980e9f5b9b4",
+    "raglab/core.py": "d032e3e24446cc222368fb8978af0c9296b207777bee716f56b4668d9f0f790f",
+    "raglab/conversation.py": "8d48264908141e31d01a696ac8c0da184a101e6f8cbd54097caf620edf194fb0",
+    "raglab/retrieval.py": "e9521f4abffaca6979c89facc57d0ae9bb8b9490852eac25df3d94f98f6d6940",
+    "raglab/study_types.py": "decc6b9149c4087974e98346b18241c97499a05f4e54df817b270cc59d2d28ef",
+    "raglab/evaluation.py": "cc7c7a1d00db333962209e447e734b4999324289e6577ae95490a73373d3034d",
+    "raglab/database.py": "aded2e59bb23618dae0f2bf95b6526040ced43d49b06eb459f32c915f0e7cae8"
+  },
+  "history_tokens": 2048,
+  "m3_rerank_workers": 2,
+  "m3_batch_size": 5,
+  "m3_candidates": 50,
+  "run_id": "528511bcbceeac31458b"
+}

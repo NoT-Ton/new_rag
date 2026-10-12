@@ -1,0 +1,13 @@
+{
+  "B0_M1": "Retrieval score order before context packing",
+  "M2": "Selected context order, followed by remaining candidate RRF order",
+  "M3": "Selected context order, followed by remaining reranked seeds",
+  "raw_seed_view": "raw_seed_rankings.csv preserves independent M2 candidate and M3 seed rankings",
+  "applicable_grounding": [
+    "corpus",
+    "mixed"
+  ],
+  "exclusions": "History-only/unanswerable and unresolved reference conflicts are excluded from retrieval metric means",
+  "overlap": "Source units count once; overlapping chunks do not add evidence credit",
+  "replayed_control_cost": "Controls reusing main rerank judgments have recorded reuse cost; do not infer deployment savings"
+}

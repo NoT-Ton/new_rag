@@ -1,0 +1,37 @@
+{
+  "row": "M1/c12-t3",
+  "run_id": "528511bcbceeac31458b",
+  "rounds": [
+    {
+      "round": "request_first",
+      "cache_key": "adbb2fb1d9e1bd5695807066ff2f91d3c85822450af9e2ab5ed33155d7121677",
+      "request_payload_hash": "a34afa7d4738f04581e99d4c2f040a3ed70b6961c7e9a83423d1f38a75553e9a",
+      "cached_content_hash": "7bccb1a4c9a02a577354022f9b58aac453428d35d58703796e478b87c7a79678",
+      "saved_raw_wire_hash": "c552f68b31400311e49bbd7bfee86cccb7421f90fd90a2db2127da239e4cfd7c",
+      "cached_typed_wire_hash": "c552f68b31400311e49bbd7bfee86cccb7421f90fd90a2db2127da239e4cfd7c",
+      "differences": []
+    },
+    {
+      "round": "evidence_first",
+      "cache_key": "e06c4af442fc582251f43c6873fea37a6bd5b0cb29a52936b7e310dfe789e2da",
+      "request_payload_hash": "4114a30637d2377830e7dc5335fd4c3410baa108ef1768cda537d965dd18cd7e",
+      "cached_content_hash": "0c5e91af642e3a51818f7210157211ae0216103a1f41bd3c56874759187aee3e",
+      "saved_raw_wire_hash": "9dc1a3cc07a6d72f137da8124fd6fe4edca74b0bde805d226f644cf6be61f450",
+      "cached_typed_wire_hash": "d7fde9793b7566c9567a32ed20464889bc28de504012cdb94cc320e5771abe30",
+      "differences": [
+        {
+          "path": ".claim_window_01.reason",
+          "saved": "Both claims match user history; cited span contains exact values.",
+          "cached": "Both code C12 and sample size 36 are directly stated in user history."
+        },
+        {
+          "path": ".reason",
+          "saved": "All requested elements (project code C12 and sample size 36) are correctly recalled from the latest user history. The candidate cites the correct source (t1:user) and provides no unsupported claims. The response is complete and accurate.",
+          "cached": "Candidate correctly recalls both the project code C12 and sample size 36 from the user's prior message, fully fulfilling the request. The citation is valid and matches the source. No omissions or errors. No need for clarification."
+        }
+      ]
+    }
+  ],
+  "external_API_calls": 0,
+  "answers_or_grades_changed": false
+}

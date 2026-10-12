@@ -1,0 +1,20 @@
+{
+  "stage": "final",
+  "verified_trials": 624,
+  "gold_questions": 150,
+  "books": 10,
+  "source": "supplied ten-book corpus only",
+  "checks": [
+    "frozen implementation and configuration",
+    "exact gold quotations",
+    "complete paired trials",
+    "context and history budgets",
+    "original API prompt provenance",
+    "own actual answer history",
+    "control replay",
+    "M2 shared candidates",
+    "book-only evidence; invalid answer citations flagged"
+  ],
+  "study_hash": "b00606a094649f9741e0fbf95cbf3d44fb98319d517ea43db00bcfd17b35bbec",
+  "human_reviewed": false
+}

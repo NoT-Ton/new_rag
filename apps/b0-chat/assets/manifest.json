@@ -1,0 +1,5 @@
+{
+  "corpusHash": "4ea1c9bc2f25db9d7c46bc83dce5f4dd206bb0032157437a570b58f600f06cee",
+  "tokenizerSha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "tokenizerSource": "data\\tokenizers\\models--Qwen--Qwen3-30B-A3B-Instruct-2507\\snapshots\\0d7cf23991f47feeb3a57ecb4c9cee8ea4a17bfe\\tokenizer.json"
+}

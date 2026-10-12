@@ -1,0 +1,12 @@
+{
+  "status": "completed_requested_stage",
+  "stage": "report",
+  "budget": {
+    "batch": "preparation-v1",
+    "cap_usd": 30.0,
+    "used_and_reserved_usd": 5.53628609495,
+    "remaining_cap_usd": 24.46371390505,
+    "completed_cost_usd": 2.94817009495,
+    "retained_reservations_usd": 2.588116
+  }
+}

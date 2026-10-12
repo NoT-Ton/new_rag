@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "trials": 150,
+  "budget": {
+    "batch": "preparation-v1",
+    "cap_usd": 30.0,
+    "used_and_reserved_usd": 4.50381991495,
+    "remaining_cap_usd": 25.49618008505,
+    "completed_cost_usd": 1.99694091495,
+    "retained_reservations_usd": 2.506879
+  }
+}

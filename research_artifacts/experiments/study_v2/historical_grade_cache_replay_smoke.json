@@ -1,0 +1,12 @@
+{
+  "version": "fixed-historical-typed-grade-cache-view-v1",
+  "frozen_check_grade_replayed_trials": 33,
+  "historical_receipts": 51,
+  "strict_frozen_schema_catalog_canonical_median_review_checks": "passed",
+  "actual_cache_unchanged": true,
+  "ledger_unchanged": true,
+  "api_calls": 0,
+  "grade_answers_unchanged": true,
+  "original_raw_API_string_unavailable_for_receipts": true,
+  "helper_source_hash": "bf16ba16247277dc9503c7338f60e61c7800f66ae88a3bf05812513e51aabf56"
+}

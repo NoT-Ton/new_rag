@@ -1,0 +1,12 @@
+.git/
+.env
+.env.local
+.env.*.local
+.tools/
+.npm-cache/
+.playwright-browsers/
+test-results/
+playwright-report/
+verification/
+**/__pycache__/
+*.tsbuildinfo

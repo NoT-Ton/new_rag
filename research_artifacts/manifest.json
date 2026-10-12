@@ -1,0 +1,1180 @@
+{
+  "scope": "Selected research evidence; excludes live conversations and raw caches",
+  "app_source": "Current local b0-chat files; independent Git history is not imported",
+  "files": [
+    {
+      "source": "b0-chat/.env.example",
+      "path": "apps/b0-chat/.env.example",
+      "bytes": 964,
+      "sha256": "84a2b543c70744df4222ea26c9b0006201b091d6fa6703994ab344b20247641d"
+    },
+    {
+      "source": "b0-chat/.env.vercel.example",
+      "path": "apps/b0-chat/.env.vercel.example",
+      "bytes": 607,
+      "sha256": "143af32e7bb50a35c62ded89e8cee7b0eb2bb7d26e95ec67e95582d56ba4ec40"
+    },
+    {
+      "source": "b0-chat/.gitignore",
+      "path": "apps/b0-chat/.gitignore",
+      "bytes": 201,
+      "sha256": "ce7bb7f603f4fa8ebfe069a4c5f8581348b4d4f6b1b5f80f33bfdc88113d6157"
+    },
+    {
+      "source": "b0-chat/.vercelignore",
+      "path": "apps/b0-chat/.vercelignore",
+      "bytes": 154,
+      "sha256": "c43a6b2a9c949910e7ff07838cf278c462cddf2a57aca9c9499668768639589f"
+    },
+    {
+      "source": "b0-chat/AGENTS.md",
+      "path": "apps/b0-chat/AGENTS.md",
+      "bytes": 678,
+      "sha256": "63f2c50380ed6303237cce215ce27af1d620d094c215e28d1b1538a3c070e3bb"
+    },
+    {
+      "source": "b0-chat/CLAUDE.md",
+      "path": "apps/b0-chat/CLAUDE.md",
+      "bytes": 11,
+      "sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49"
+    },
+    {
+      "source": "b0-chat/DEPLOY_VERCEL.md",
+      "path": "apps/b0-chat/DEPLOY_VERCEL.md",
+      "bytes": 2784,
+      "sha256": "f4a13903902908fb45bde7bc8c92c662e0084d386e977b3ca7d9cc5f67553ec9"
+    },
+    {
+      "source": "b0-chat/README.md",
+      "path": "apps/b0-chat/README.md",
+      "bytes": 29795,
+      "sha256": "2a2a9ae8bd6515a226933e6388ac96014cd8b5439799feacbf00660de4e4c300",
+      "source_sha256": "fba17535909cba478e85117e0c9e8bc6242efa0a7c3d94463b032e6861814510",
+      "privacy_changes": [
+        "student-code-example-replaced"
+      ]
+    },
+    {
+      "source": "b0-chat/VERIFICATION.md",
+      "path": "apps/b0-chat/VERIFICATION.md",
+      "bytes": 25773,
+      "sha256": "f6a771db43c70b385f3aed26173e285fe9d2698df987f245c82009ebde6e6f1a"
+    },
+    {
+      "source": "b0-chat/app/api/chat/route.ts",
+      "path": "apps/b0-chat/app/api/chat/route.ts",
+      "bytes": 3345,
+      "sha256": "0bd181ec8a2f9930d322c8359d3b898a58292c5a5088b6614248b2688bef47c5"
+    },
+    {
+      "source": "b0-chat/app/api/conversations/[id]/messages/route.ts",
+      "path": "apps/b0-chat/app/api/conversations/[id]/messages/route.ts",
+      "bytes": 462,
+      "sha256": "f4601abf08261d982301c73540c5407a6ea0df1cb94888a5211b62d65280c2d7"
+    },
+    {
+      "source": "b0-chat/app/api/conversations/route.ts",
+      "path": "apps/b0-chat/app/api/conversations/route.ts",
+      "bytes": 623,
+      "sha256": "283bba1599b2ea83403c392e6b7f9faa639b993dd3914eb7a84f769fdf9e75d6"
+    },
+    {
+      "source": "b0-chat/app/api/session/route.ts",
+      "path": "apps/b0-chat/app/api/session/route.ts",
+      "bytes": 1151,
+      "sha256": "b2180eea3f52c97ddc3fb7349618a147b9b4473e0e255b1b221d295756895fcd"
+    },
+    {
+      "source": "b0-chat/app/globals.css",
+      "path": "apps/b0-chat/app/globals.css",
+      "bytes": 15321,
+      "sha256": "615a7d0cb620185eab848a7a4d9a5157cca26118291aee934d25dee33803509e"
+    },
+    {
+      "source": "b0-chat/app/layout.tsx",
+      "path": "apps/b0-chat/app/layout.tsx",
+      "bytes": 482,
+      "sha256": "3dbedfbc7bbb7569921abda4698546aba364c4fa926b93890c36ae5fba902d11"
+    },
+    {
+      "source": "b0-chat/app/page.tsx",
+      "path": "apps/b0-chat/app/page.tsx",
+      "bytes": 101,
+      "sha256": "d6358abcac50c70e5a768662500076631945e71346c25d32e7c860532484aeb6"
+    },
+    {
+      "source": "b0-chat/assets/manifest.json",
+      "path": "apps/b0-chat/assets/manifest.json",
+      "bytes": 332,
+      "sha256": "22aea621c84c1d7a52ec5738074cfa7f7493d5d3c57821c977741fa428c2164a"
+    },
+    {
+      "source": "b0-chat/assets/parity.json",
+      "path": "apps/b0-chat/assets/parity.json",
+      "bytes": 124846,
+      "sha256": "3e8464e0c1a12a66f924ac43910633f00920d55d221c7a3534e7863fb06c4d1f"
+    },
+    {
+      "source": "b0-chat/assets/qwen-tokenizer.json",
+      "path": "apps/b0-chat/assets/qwen-tokenizer.json",
+      "bytes": 11422654,
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+    },
+    {
+      "source": "b0-chat/assets/section-fixtures.json",
+      "path": "apps/b0-chat/assets/section-fixtures.json",
+      "bytes": 71223,
+      "sha256": "dadb42fe08b87cdc5da3b8a3e59e70f4a990e92667435dd8cf25df019591041d"
+    },
+    {
+      "source": "b0-chat/assets/sections.json",
+      "path": "apps/b0-chat/assets/sections.json",
+      "bytes": 336040,
+      "sha256": "723f3fb4d5ec0c8686c3a1da50212b5d9157fb8120edc4f38846e1cfc4b80615"
+    },
+    {
+      "source": "b0-chat/components/answer-diagram.tsx",
+      "path": "apps/b0-chat/components/answer-diagram.tsx",
+      "bytes": 1652,
+      "sha256": "ff31c28cc06ae31207f8e40c204976bee759d61232e34ee8e4e71578f97fc8c1"
+    },
+    {
+      "source": "b0-chat/components/chat-app.tsx",
+      "path": "apps/b0-chat/components/chat-app.tsx",
+      "bytes": 20357,
+      "sha256": "5cfa1c3302c8bbc75e71bd864139a500bc01006a6df4a9d9ba6ed45662184cf0",
+      "source_sha256": "760e635a7723a3025c470d162b5234c5ec1aa8e9b9deceed1bb7dfbcf83913c9",
+      "privacy_changes": [
+        "student-code-example-replaced"
+      ]
+    },
+    {
+      "source": "b0-chat/lib/answer-format.ts",
+      "path": "apps/b0-chat/lib/answer-format.ts",
+      "bytes": 1553,
+      "sha256": "694e9def023fb2c5a7894b9152b009ce65c01341dde54223927d477238c2808a"
+    },
+    {
+      "source": "b0-chat/lib/config.ts",
+      "path": "apps/b0-chat/lib/config.ts",
+      "bytes": 1257,
+      "sha256": "deefc57d592f250d94262980793a9a52972af94feeda6f1246301ff7ba9f01d7"
+    },
+    {
+      "source": "b0-chat/lib/context.ts",
+      "path": "apps/b0-chat/lib/context.ts",
+      "bytes": 12252,
+      "sha256": "9aa45bccfc9dba8a9889daca882176b438246e33e51a21909860ee5129f9460c"
+    },
+    {
+      "source": "b0-chat/lib/diagram.ts",
+      "path": "apps/b0-chat/lib/diagram.ts",
+      "bytes": 4495,
+      "sha256": "a73c9f76c4a2d620b1e4693c173e204e5f7be0402a2535567411b43ec2f92668"
+    },
+    {
+      "source": "b0-chat/lib/errors.ts",
+      "path": "apps/b0-chat/lib/errors.ts",
+      "bytes": 2698,
+      "sha256": "a9a7af15d8795749c4ed2e2feded783d384a201e27f57456291c1eb961545cf6"
+    },
+    {
+      "source": "b0-chat/lib/evidence-quality.ts",
+      "path": "apps/b0-chat/lib/evidence-quality.ts",
+      "bytes": 987,
+      "sha256": "497b8532f3bcec55f7a32d2ae4653d77c820acc25d5cbcb5ffa235dce26539c2"
+    },
+    {
+      "source": "b0-chat/lib/http.ts",
+      "path": "apps/b0-chat/lib/http.ts",
+      "bytes": 1965,
+      "sha256": "448b4ee1cb35612c4e85fe95d161519b41b5f5cba4be5d4a61146324ad1b13c6"
+    },
+    {
+      "source": "b0-chat/lib/message-markdown.ts",
+      "path": "apps/b0-chat/lib/message-markdown.ts",
+      "bytes": 751,
+      "sha256": "b38ad7a8172298e744092e1428f26e41976e9a9da8462bf0103b8993cda7e49c"
+    },
+    {
+      "source": "b0-chat/lib/models.ts",
+      "path": "apps/b0-chat/lib/models.ts",
+      "bytes": 12758,
+      "sha256": "70e58203326aa0db0fe0bca5af745be82dbe25edd429f12cab6d1e72b666567d"
+    },
+    {
+      "source": "b0-chat/lib/rag.ts",
+      "path": "apps/b0-chat/lib/rag.ts",
+      "bytes": 30610,
+      "sha256": "be8d52909a7de803bab6c6da9858b9d10d23ff722d7bba76301ee8e7fae4b0e2"
+    },
+    {
+      "source": "b0-chat/lib/sections.ts",
+      "path": "apps/b0-chat/lib/sections.ts",
+      "bytes": 1830,
+      "sha256": "368a00d67f3431db5b5c7abfb11186f123217bb4115e5c6931009e98b7e83976"
+    },
+    {
+      "source": "b0-chat/lib/store.ts",
+      "path": "apps/b0-chat/lib/store.ts",
+      "bytes": 2957,
+      "sha256": "38f097579d4b32f4a7b214e0bf8ed6753181588b956706a7d153a1739acc3412"
+    },
+    {
+      "source": "b0-chat/lib/tokenizer.ts",
+      "path": "apps/b0-chat/lib/tokenizer.ts",
+      "bytes": 538,
+      "sha256": "259b40ab83625e11e44bae8b42da6426f4c523f68d0851b3d112716f646c9afc"
+    },
+    {
+      "source": "b0-chat/lib/types.ts",
+      "path": "apps/b0-chat/lib/types.ts",
+      "bytes": 2159,
+      "sha256": "253523ff7b74267cb4748f505f5b0c252e4be38b094a1a37da293efd97a12fc2"
+    },
+    {
+      "source": "b0-chat/next.config.ts",
+      "path": "apps/b0-chat/next.config.ts",
+      "bytes": 280,
+      "sha256": "84af51ced8b936cdb4ced46c9bfc1f8694f7ad5e626768556912d1753b7ed375"
+    },
+    {
+      "source": "b0-chat/package-lock.json",
+      "path": "apps/b0-chat/package-lock.json",
+      "bytes": 267749,
+      "sha256": "50a9c8515a2d1bb17bd04ee9bdb82a4b824bb2f98523aa03a253292cfd0428de"
+    },
+    {
+      "source": "b0-chat/package.json",
+      "path": "apps/b0-chat/package.json",
+      "bytes": 1658,
+      "sha256": "ddb2348bd2ec4e6e0c7dda51d4cf47249fc40d53ae7859131a4c4ddf9b774ae0"
+    },
+    {
+      "source": "b0-chat/playwright.config.ts",
+      "path": "apps/b0-chat/playwright.config.ts",
+      "bytes": 329,
+      "sha256": "af516e6b541cba5259d428b701050ef5f94322b26f4aaa5533fe010b1b48ebff"
+    },
+    {
+      "source": "b0-chat/postcss.config.mjs",
+      "path": "apps/b0-chat/postcss.config.mjs",
+      "bytes": 60,
+      "sha256": "a1a188221f064d964dd9958c3d48b0c23252fabbeb6099d95ee8e15c764718b0"
+    },
+    {
+      "source": "b0-chat/scripts/apply_context_migration.py",
+      "path": "apps/b0-chat/scripts/apply_context_migration.py",
+      "bytes": 2024,
+      "sha256": "c468e33fe723a5832569bbe5e4b8e04bc5d742074d08e5abf2e59140aa7aeb21"
+    },
+    {
+      "source": "b0-chat/scripts/check-services.mjs",
+      "path": "apps/b0-chat/scripts/check-services.mjs",
+      "bytes": 4076,
+      "sha256": "57b8e5795df314e5d697a5b0b14300f48fa10d77037699156465e138eb2ae19c"
+    },
+    {
+      "source": "b0-chat/scripts/export_conversations.sql",
+      "path": "apps/b0-chat/scripts/export_conversations.sql",
+      "bytes": 2436,
+      "sha256": "272cd5c97829f3f68714386fb4206767b9a49d5864f64846edcd699ef541b572"
+    },
+    {
+      "source": "b0-chat/scripts/import_corpus.py",
+      "path": "apps/b0-chat/scripts/import_corpus.py",
+      "bytes": 6246,
+      "sha256": "8ec54ce6fa80d1f24f62a68497d2438aabd99d1b32af4a2314981000ff4b2fea"
+    },
+    {
+      "source": "b0-chat/scripts/prepare_assets.py",
+      "path": "apps/b0-chat/scripts/prepare_assets.py",
+      "bytes": 2378,
+      "sha256": "8b42eb0641e52275c3bb0b44997be4d2ec8121eb7ad28a52d6fe9f207f950442"
+    },
+    {
+      "source": "b0-chat/scripts/prepare_sections.py",
+      "path": "apps/b0-chat/scripts/prepare_sections.py",
+      "bytes": 2171,
+      "sha256": "29fd3dc01923ee1a054caae8daffa0fb1b2af19352116e1c25466b1198cdccbd"
+    },
+    {
+      "source": "b0-chat/scripts/run-deployed-tests.mjs",
+      "path": "apps/b0-chat/scripts/run-deployed-tests.mjs",
+      "bytes": 449,
+      "sha256": "5ff80d88917e038f7cd12981ae285aff8d567d34bc6c816e04a46c119e2f279b"
+    },
+    {
+      "source": "b0-chat/scripts/run-live-tests.mjs",
+      "path": "apps/b0-chat/scripts/run-live-tests.mjs",
+      "bytes": 287,
+      "sha256": "76cf80e42870efc583093e54c77fd200407109def59d6447b28967eab0a91db1"
+    },
+    {
+      "source": "b0-chat/scripts/setup_local.py",
+      "path": "apps/b0-chat/scripts/setup_local.py",
+      "bytes": 2205,
+      "sha256": "f690f4d1778a7b2e48772eb5d49d839d803dc78412f82186f600bc9348e8e8f3"
+    },
+    {
+      "source": "b0-chat/scripts/start-context-preview.mjs",
+      "path": "apps/b0-chat/scripts/start-context-preview.mjs",
+      "bytes": 486,
+      "sha256": "0eed9dc9ae224be1477ea28abe17284b8049d91cbe8c2515ad85a5955d8ee067"
+    },
+    {
+      "source": "b0-chat/scripts/test_import_config.py",
+      "path": "apps/b0-chat/scripts/test_import_config.py",
+      "bytes": 1169,
+      "sha256": "0f6c42e545d3bee77a01c370271e22f27e144d4bf593b439d9c7b98e490266f0"
+    },
+    {
+      "source": "b0-chat/scripts/verify-context-live.mjs",
+      "path": "apps/b0-chat/scripts/verify-context-live.mjs",
+      "bytes": 11678,
+      "sha256": "c0899319dabb94ee0d7c398804da782fd199622667ee048150a99707723d58e0"
+    },
+    {
+      "source": "b0-chat/scripts/verify_cloud_parity.py",
+      "path": "apps/b0-chat/scripts/verify_cloud_parity.py",
+      "bytes": 4914,
+      "sha256": "1cb09fe9af97aec4905792ee8f41cdb66e349a8e8c38ceafc166d4ac3b62b6a8"
+    },
+    {
+      "source": "b0-chat/scripts/verify_context_migration.py",
+      "path": "apps/b0-chat/scripts/verify_context_migration.py",
+      "bytes": 4056,
+      "sha256": "5343a15fe81b3390585a8105d200afb0a1ee9d975f9e5547d0cc9c1ff744c5fe"
+    },
+    {
+      "source": "b0-chat/scripts/verify_db_parity.py",
+      "path": "apps/b0-chat/scripts/verify_db_parity.py",
+      "bytes": 2407,
+      "sha256": "f8b6c7cf9c5eb63ea9cf819bc3c4cc9b24d080e517f0088e7700010a1b2e4ba9"
+    },
+    {
+      "source": "b0-chat/supabase/migrations/001_b0_chat.sql",
+      "path": "apps/b0-chat/supabase/migrations/001_b0_chat.sql",
+      "bytes": 12061,
+      "sha256": "6046c782f59e9978aaa6314bc8cff5680cee6e1e814ef126306badfc0a91508f"
+    },
+    {
+      "source": "b0-chat/supabase/migrations/002_context_sections.sql",
+      "path": "apps/b0-chat/supabase/migrations/002_context_sections.sql",
+      "bytes": 8196,
+      "sha256": "4325a4a5675f7c155cbb7ded6496c3ef960c3f4f502c78fd8601a30d5cd98458"
+    },
+    {
+      "source": "b0-chat/tests/answer-format.test.ts",
+      "path": "apps/b0-chat/tests/answer-format.test.ts",
+      "bytes": 2390,
+      "sha256": "0ddb8461e622a1f9fdfa303fbe94eb6cef74d118bb86798f1c72d9b53841dd8b"
+    },
+    {
+      "source": "b0-chat/tests/context-probe.live.test.ts",
+      "path": "apps/b0-chat/tests/context-probe.live.test.ts",
+      "bytes": 2293,
+      "sha256": "8bc39e71309ff941369ed4dd22e539de0c6ad048c1a85471c1bf759571690538"
+    },
+    {
+      "source": "b0-chat/tests/context.test.ts",
+      "path": "apps/b0-chat/tests/context.test.ts",
+      "bytes": 14275,
+      "sha256": "12012d292cc15b01feb709545f927dfb97f3c4c9c8e653db0a36b4f8145c6774"
+    },
+    {
+      "source": "b0-chat/tests/deployed.live.test.ts",
+      "path": "apps/b0-chat/tests/deployed.live.test.ts",
+      "bytes": 7331,
+      "sha256": "6b2662e3225ae84b334195ddba55a293c2e25a01f699e32a6f8a85f7c3737320"
+    },
+    {
+      "source": "b0-chat/tests/diagram.test.ts",
+      "path": "apps/b0-chat/tests/diagram.test.ts",
+      "bytes": 1790,
+      "sha256": "96c105502855b8ec5bf567f07e46bb8b6fd0ce0ec41b73daa99b8f4734ebcbab"
+    },
+    {
+      "source": "b0-chat/tests/message-markdown.test.ts",
+      "path": "apps/b0-chat/tests/message-markdown.test.ts",
+      "bytes": 1474,
+      "sha256": "d7d473381908b795318f92bfbdb4cfec293602729f4f92f692dc1560a5ed05c9"
+    },
+    {
+      "source": "b0-chat/tests/models.test.ts",
+      "path": "apps/b0-chat/tests/models.test.ts",
+      "bytes": 13197,
+      "sha256": "5d5dc1c940864d2f56edeb5a2b960bfc155922dd307d20e5688eb6cbcfd9a39b"
+    },
+    {
+      "source": "b0-chat/tests/openrouter.live.test.ts",
+      "path": "apps/b0-chat/tests/openrouter.live.test.ts",
+      "bytes": 5156,
+      "sha256": "47eff385715bf41ad277bdfe900026a0d261f08cd523d06d1aeb2d437f65ce3d"
+    },
+    {
+      "source": "b0-chat/tests/rag.test.ts",
+      "path": "apps/b0-chat/tests/rag.test.ts",
+      "bytes": 19020,
+      "sha256": "3987f6f57a6c1ba2a6907abbdb83d307aee7d5a720fa8a7ee9195e0a31a1065a"
+    },
+    {
+      "source": "b0-chat/tests/store.integration.test.ts",
+      "path": "apps/b0-chat/tests/store.integration.test.ts",
+      "bytes": 6889,
+      "sha256": "8e1bfd5616f204dfd5863a96a03f0c4b504df6332b8b3bd50c235e7a729e180f"
+    },
+    {
+      "source": "b0-chat/tests/ui/api.spec.ts",
+      "path": "apps/b0-chat/tests/ui/api.spec.ts",
+      "bytes": 1551,
+      "sha256": "7d6c79b934af50fcc921bc007c294c57c82aba4ac9c6ac05b1a7c9007e43a08b"
+    },
+    {
+      "source": "b0-chat/tests/ui/chat.spec.ts",
+      "path": "apps/b0-chat/tests/ui/chat.spec.ts",
+      "bytes": 3910,
+      "sha256": "394017019b4b31f42936d212e86f604622b0120a8d9e6410a339fc53fb99ab6c"
+    },
+    {
+      "source": "b0-chat/tsconfig.json",
+      "path": "apps/b0-chat/tsconfig.json",
+      "bytes": 457,
+      "sha256": "50dee5477250662f567ee8bee6204c1005051d3d5cef40e3c0f4a21fefcb052d"
+    },
+    {
+      "source": "b0-chat/vitest.config.ts",
+      "path": "apps/b0-chat/vitest.config.ts",
+      "bytes": 207,
+      "sha256": "643f59369ef3632e020931ca4053fe1d0d843ead226133e1f6feba57651637c6"
+    },
+    {
+      "source": "outputs/study_v1/ablation_answers.csv",
+      "path": "research_artifacts/experiments/study_v1/ablation_answers.csv",
+      "bytes": 661308,
+      "sha256": "33ab2239259228b4ff5c1dc234a087e400a2b8c3219bcdf10d492f2b5ca52da2"
+    },
+    {
+      "source": "outputs/study_v1/ablations_status.json",
+      "path": "research_artifacts/experiments/study_v1/ablations_status.json",
+      "bytes": 289,
+      "sha256": "746a4509b8e79ded3248e67476ee5aed99b3f2f589d763f6854ad156888d212c"
+    },
+    {
+      "source": "outputs/study_v1/by_category.csv",
+      "path": "research_artifacts/experiments/study_v1/by_category.csv",
+      "bytes": 11210,
+      "sha256": "9a8c73f6fcf14a3ccee616a2196178b985307c7fc8590469bf0e5c5b9ee88f42"
+    },
+    {
+      "source": "outputs/study_v1/checkpoint_status.json",
+      "path": "research_artifacts/experiments/study_v1/checkpoint_status.json",
+      "bytes": 314,
+      "sha256": "40078d5923e5a7d59692da5f281104d3cb0d3a85ba7e939d062477d14fada303"
+    },
+    {
+      "source": "outputs/study_v1/comparison.png",
+      "path": "research_artifacts/experiments/study_v1/comparison.png",
+      "bytes": 58837,
+      "sha256": "2539855816c95801498dbef13ae3640dc796ec199b9191ebd5909bd9cad84802"
+    },
+    {
+      "source": "outputs/study_v1/comparisons.json",
+      "path": "research_artifacts/experiments/study_v1/comparisons.json",
+      "bytes": 3203,
+      "sha256": "6b515db2a9f7f50bbd45997b87f7b671b5bcc22746f4905f7ff452bf6de96519"
+    },
+    {
+      "source": "outputs/study_v1/cost_by_phase.csv",
+      "path": "research_artifacts/experiments/study_v1/cost_by_phase.csv",
+      "bytes": 509,
+      "sha256": "8567c21224b049fdbdeda4e8ca711f9dbde8b81f38507bb815ecf1abc07165de"
+    },
+    {
+      "source": "outputs/study_v1/cost_summary.json",
+      "path": "research_artifacts/experiments/study_v1/cost_summary.json",
+      "bytes": 278,
+      "sha256": "34cefb98093af02ffe5efc362a87c268c3fc72da018541e2bc700c12f5bd3edb"
+    },
+    {
+      "source": "outputs/study_v1/dev_status.json",
+      "path": "research_artifacts/experiments/study_v1/dev_status.json",
+      "bytes": 288,
+      "sha256": "0f67b2b14dd735f79eeda9dec074eaa64e248acf5087eb6676ef77c33efbac99"
+    },
+    {
+      "source": "outputs/study_v1/error_examples.json",
+      "path": "research_artifacts/experiments/study_v1/error_examples.json",
+      "bytes": 294187,
+      "sha256": "c0a55906e02d6b5a7b2e3d897ded6b1dfe01374a2a0a0487a5bce4b7472735f8"
+    },
+    {
+      "source": "outputs/study_v1/final_verification.json",
+      "path": "research_artifacts/experiments/study_v1/final_verification.json",
+      "bytes": 603,
+      "sha256": "26f81552ab62ee6c88751b6cd948abfab2c38b9aeff0a9cecfacc61330f1506e"
+    },
+    {
+      "source": "outputs/study_v1/forecast.json",
+      "path": "research_artifacts/experiments/study_v1/forecast.json",
+      "bytes": 818,
+      "sha256": "958fa70c5fa5831c0e30ccd4477cd82117a212bfcff33a0deb1ebe69e06133da"
+    },
+    {
+      "source": "outputs/study_v1/history-off_status.json",
+      "path": "research_artifacts/experiments/study_v1/history-off_status.json",
+      "bytes": 288,
+      "sha256": "314b883a95cc07a6ef445348dd8c08f153b32757f266c5378487164ed60bb45f"
+    },
+    {
+      "source": "outputs/study_v1/main_answers.csv",
+      "path": "research_artifacts/experiments/study_v1/main_answers.csv",
+      "bytes": 1968554,
+      "sha256": "8d84d2aaadfdb191a4659abbac4a9df499fc443140d2261b5c38aba7fcf9daca"
+    },
+    {
+      "source": "outputs/study_v1/method_profiles.json",
+      "path": "research_artifacts/experiments/study_v1/method_profiles.json",
+      "bytes": 7509,
+      "sha256": "752945d6d0aabbd91a8d65c4e816c3701ffee885c545a4c4944b4436ab0da0b8"
+    },
+    {
+      "source": "outputs/study_v1/pilot_status.json",
+      "path": "research_artifacts/experiments/study_v1/pilot_status.json",
+      "bytes": 288,
+      "sha256": "e29ff8b7c9f429f83355c2f6b95b9721d31c76200db77b07debb650008c0f165"
+    },
+    {
+      "source": "outputs/study_v1/pilot_verification.json",
+      "path": "research_artifacts/experiments/study_v1/pilot_verification.json",
+      "bytes": 515,
+      "sha256": "42c20f6f8c49dbff3ba16b3a834396a99174ae15a8e32d22323b97ea4845cc66"
+    },
+    {
+      "source": "outputs/study_v1/questions.csv",
+      "path": "research_artifacts/experiments/study_v1/questions.csv",
+      "bytes": 455074,
+      "sha256": "1dac4f8c53ac88e3750b2f74ea879228c238219cde36b1ee84c2d39f071808ae"
+    },
+    {
+      "source": "outputs/study_v1/recommendation.json",
+      "path": "research_artifacts/experiments/study_v1/recommendation.json",
+      "bytes": 413,
+      "sha256": "2d334322d0cbace2c3dffc8ad1c51a96e838c0eca0867e3fe0cf00c9e17d64e7"
+    },
+    {
+      "source": "outputs/study_v1/report.md",
+      "path": "research_artifacts/experiments/study_v1/report.md",
+      "bytes": 4452,
+      "sha256": "70fc3c3b806e1a2fb866ae51162cf4b6f36d09a03ec6d614b3bf8b1c7ba2e8bf"
+    },
+    {
+      "source": "outputs/study_v1/summary.csv",
+      "path": "research_artifacts/experiments/study_v1/summary.csv",
+      "bytes": 5407,
+      "sha256": "9af56e8b8a1474c72ecb7c0a7c681becc553399e626846f2bf25b9603729b510"
+    },
+    {
+      "source": "outputs/study_v1/test_status.json",
+      "path": "research_artifacts/experiments/study_v1/test_status.json",
+      "bytes": 289,
+      "sha256": "1b00c3c92f6a7767e0f8b8a5c9d1790784414a68dfbc2473309b90f472564abf"
+    },
+    {
+      "source": "outputs/study_v1/questions.jsonl",
+      "path": "research_artifacts/experiments/study_v1/questions.jsonl.parts",
+      "sha256": "d6349457486423b2a4462ff4d7ef4bf2dc6f339b1a798f8a413acade411fc33b",
+      "rows": 150,
+      "parts": 1
+    },
+    {
+      "source": "outputs/study_v1/results.jsonl",
+      "path": "research_artifacts/experiments/study_v1/results.jsonl.parts",
+      "sha256": "d51a7e811e2c3a4d681af6c4969832804ca7ddaa282a5b9ce5b173e1700adab6",
+      "rows": 624,
+      "parts": 2
+    },
+    {
+      "source": "data/study_v1/snapshot.json",
+      "path": "research_artifacts/experiments/study_v1/protocol/snapshot.json",
+      "bytes": 467148,
+      "sha256": "c256e498f29351f7367dba6317f81e3d4e28b4a115731ab40061604bedc92136"
+    },
+    {
+      "source": "data/study_v1/run_lock.json",
+      "path": "research_artifacts/experiments/study_v1/protocol/run_lock.json",
+      "bytes": 2349,
+      "sha256": "97110571505f88fb55379015b120c3eacc8892151bdf6bd068dff04b6b04ba28"
+    },
+    {
+      "source": "data/study_v1/test_lock.json",
+      "path": "research_artifacts/experiments/study_v1/protocol/test_lock.json",
+      "bytes": 2349,
+      "sha256": "97110571505f88fb55379015b120c3eacc8892151bdf6bd068dff04b6b04ba28"
+    },
+    {
+      "source": "data/study_v1/source_partition.json",
+      "path": "research_artifacts/experiments/study_v1/protocol/source_partition.json",
+      "bytes": 124131,
+      "sha256": "3c4cf71cab78695ff039da68aa26d381e14ef2127377684ab7bcc1cab0874590"
+    },
+    {
+      "source": "data/study_v1/glossary.jsonl",
+      "path": "research_artifacts/experiments/study_v1/protocol/glossary.jsonl",
+      "bytes": 37281,
+      "sha256": "857300d0da09173de4f8f13ec89590dbc4948987c023516ac981a561827a1920"
+    },
+    {
+      "source": "data/study_v1/glossary_manifest.json",
+      "path": "research_artifacts/experiments/study_v1/protocol/glossary_manifest.json",
+      "bytes": 297,
+      "sha256": "838010a6650f91ff5c675ba22d8ab2b20ba063382e28456b55ccd077ec4d4bcf"
+    },
+    {
+      "source": "outputs/study_v2/ablations_status.json",
+      "path": "research_artifacts/experiments/study_v2/ablations_status.json",
+      "bytes": 302,
+      "sha256": "ff94b8e0e408f76cb643e8e0f0062db79b2fdf4a6b72ca2c2f7ed3e5b2712701"
+    },
+    {
+      "source": "outputs/study_v2/api_usage_by_phase.csv",
+      "path": "research_artifacts/experiments/study_v2/api_usage_by_phase.csv",
+      "bytes": 681,
+      "sha256": "6dc2420d8ae5ad495e387b4104a0db8ac05186f62ac51d266d152c08d2dcbeb1"
+    },
+    {
+      "source": "outputs/study_v2/by_category.csv",
+      "path": "research_artifacts/experiments/study_v2/by_category.csv",
+      "bytes": 25212,
+      "sha256": "6fdc507b4ee2030de2f3f3366ea546189d2c6443b15866597b35aba21f54bace"
+    },
+    {
+      "source": "outputs/study_v2/by_category_provisional_ai.csv",
+      "path": "research_artifacts/experiments/study_v2/by_category_provisional_ai.csv",
+      "bytes": 28397,
+      "sha256": "546b3ed83df0c394ede5aec5d250e36513e7673c70499cdd2d1ff0d22924d8b7"
+    },
+    {
+      "source": "outputs/study_v2/calibration_diagnostics.json",
+      "path": "research_artifacts/experiments/study_v2/calibration_diagnostics.json",
+      "bytes": 255477,
+      "sha256": "1d914d4979638653f2ef0f1670362d65d7fbbd0f1cdba2d57963368a7041c5b0"
+    },
+    {
+      "source": "outputs/study_v2/checkpoint_status.json",
+      "path": "research_artifacts/experiments/study_v2/checkpoint_status.json",
+      "bytes": 50,
+      "sha256": "121ece290706422fb60ca893f2bb4180bcd912b418581fe47f320538078a28cc"
+    },
+    {
+      "source": "outputs/study_v2/comparison.png",
+      "path": "research_artifacts/experiments/study_v2/comparison.png",
+      "bytes": 77919,
+      "sha256": "8dc672a0834052a9b835503e8a69a67f9435bf596f020620c1d5a71269651c92"
+    },
+    {
+      "source": "outputs/study_v2/comparison_provisional_ai.png",
+      "path": "research_artifacts/experiments/study_v2/comparison_provisional_ai.png",
+      "bytes": 73346,
+      "sha256": "ee6b56a80b00cb42297ac20529eeb24e83af034727a7e217e6bd6750c1a3b2ed"
+    },
+    {
+      "source": "outputs/study_v2/comparisons.json",
+      "path": "research_artifacts/experiments/study_v2/comparisons.json",
+      "bytes": 18430,
+      "sha256": "fc50e88b64c4b8f99b4f4c576fc286711e6c48959e2542a0c299aed3407a624f"
+    },
+    {
+      "source": "outputs/study_v2/control_answers.csv",
+      "path": "research_artifacts/experiments/study_v2/control_answers.csv",
+      "bytes": 8715705,
+      "sha256": "a7ab30a9478f43f2da2f5ddd9bf7b58df7f89bf7a1793e61f5f5bfbe5e792ffd"
+    },
+    {
+      "source": "outputs/study_v2/cost_by_phase.csv",
+      "path": "research_artifacts/experiments/study_v2/cost_by_phase.csv",
+      "bytes": 2026,
+      "sha256": "4e4916da9579be89cb1104e418e8aeca7f04684cd6cf3b1e790b97997178e889"
+    },
+    {
+      "source": "outputs/study_v2/cost_summary.json",
+      "path": "research_artifacts/experiments/study_v2/cost_summary.json",
+      "bytes": 5602,
+      "sha256": "37a16d71b67686d856982cd3b12e5e3180173def395edc2bda1f0e323aec0ec3"
+    },
+    {
+      "source": "outputs/study_v2/dev_status.json",
+      "path": "research_artifacts/experiments/study_v2/dev_status.json",
+      "bytes": 288,
+      "sha256": "54923d5fb56b4e2be9593d0363783a0aee607c8efe115a148a2dcdc3cf14a4f4"
+    },
+    {
+      "source": "outputs/study_v2/development_revisions.json",
+      "path": "research_artifacts/experiments/study_v2/development_revisions.json",
+      "bytes": 9821,
+      "sha256": "ffdeea30df12c73740276dc0f02168860a29bf81e714ae21378e51ab2657ef64"
+    },
+    {
+      "source": "outputs/study_v2/effective_questions.json",
+      "path": "research_artifacts/experiments/study_v2/effective_questions.json",
+      "bytes": 894877,
+      "sha256": "219c069d512ae8c830c55aae3386ef801fccc432ba2861de7993fe2a3003e047"
+    },
+    {
+      "source": "outputs/study_v2/error_examples.json",
+      "path": "research_artifacts/experiments/study_v2/error_examples.json",
+      "bytes": 1381987,
+      "sha256": "3df23a331158eb3e781e58938a8a7d76e8b79234a22c5fc0a8ede91e8fa559fd"
+    },
+    {
+      "source": "outputs/study_v2/final_projection_metadata.json",
+      "path": "research_artifacts/experiments/study_v2/final_projection_metadata.json",
+      "bytes": 36293,
+      "sha256": "706a58fd0454e047ff58b020aa0de4bce4713dc2fd060f5f9352707251242cc5"
+    },
+    {
+      "source": "outputs/study_v2/final_protocol_metadata.json",
+      "path": "research_artifacts/experiments/study_v2/final_protocol_metadata.json",
+      "bytes": 4342,
+      "sha256": "2e6807fdf86d961b1176eb0121abb1bb14b5917b2cab1cbd1f7edcfee2b5a513"
+    },
+    {
+      "source": "outputs/study_v2/final_protocol_metadata_v2.json",
+      "path": "research_artifacts/experiments/study_v2/final_protocol_metadata_v2.json",
+      "bytes": 5492,
+      "sha256": "fb6fb21fcf49a8b18eaa840fcf75efc3d7d745bcd419f83533b900c73359328f"
+    },
+    {
+      "source": "outputs/study_v2/final_selection.json",
+      "path": "research_artifacts/experiments/study_v2/final_selection.json",
+      "bytes": 2269,
+      "sha256": "a2d36eacb342cfc0c44c8b765ae1eb14bd932745696acffb7d67863390bc39ad"
+    },
+    {
+      "source": "outputs/study_v2/forecast.json",
+      "path": "research_artifacts/experiments/study_v2/forecast.json",
+      "bytes": 738,
+      "sha256": "d7f6c993bc0932c877a1b10034c77f8b542bbb1ba2cb65878e9a3b6055e7e534"
+    },
+    {
+      "source": "outputs/study_v2/generation_mix.csv",
+      "path": "research_artifacts/experiments/study_v2/generation_mix.csv",
+      "bytes": 1237,
+      "sha256": "75dc6072f2709bdb77be95938fffe4bc2cd051679e93465e781099f1d795d7b8"
+    },
+    {
+      "source": "outputs/study_v2/generation_mix.json",
+      "path": "research_artifacts/experiments/study_v2/generation_mix.json",
+      "bytes": 2528,
+      "sha256": "a23d66538c6c1aca5361338ba2fa436b15624afe83583a58450f6f4e8213d42e"
+    },
+    {
+      "source": "outputs/study_v2/gold_audit_changes.json",
+      "path": "research_artifacts/experiments/study_v2/gold_audit_changes.json",
+      "bytes": 246030,
+      "sha256": "dbf89aeaf49a0c44971ba9b728526053ab96a0b7b5fd181bab9dd60e66664301"
+    },
+    {
+      "source": "outputs/study_v2/grade_cache_provenance_limitations.json",
+      "path": "research_artifacts/experiments/study_v2/grade_cache_provenance_limitations.json",
+      "bytes": 351426,
+      "sha256": "01a6398338727abdd4e75f798c9d7586fc8907523630682b5530ba074df68bb6"
+    },
+    {
+      "source": "outputs/study_v2/grading_changes.csv",
+      "path": "research_artifacts/experiments/study_v2/grading_changes.csv",
+      "bytes": 848755,
+      "sha256": "08c47454c8d965014355a73b47c7d1762c52eff791e5c40f6510e7f3b2fbae6f"
+    },
+    {
+      "source": "outputs/study_v2/historical_grade_cache_replay_smoke.json",
+      "path": "research_artifacts/experiments/study_v2/historical_grade_cache_replay_smoke.json",
+      "bytes": 487,
+      "sha256": "fdfff19dfd00e2cd5425d2b9f9dd3f45325146f01b526c6b069da5dcd33e0ea6"
+    },
+    {
+      "source": "outputs/study_v2/historical_m3_cache_replay_smoke.json",
+      "path": "research_artifacts/experiments/study_v2/historical_m3_cache_replay_smoke.json",
+      "bytes": 80283,
+      "sha256": "396e61325550f94365cb7f11bb308813a66af8f3d502d786e538bdbdb7316841"
+    },
+    {
+      "source": "outputs/study_v2/history-off_status.json",
+      "path": "research_artifacts/experiments/study_v2/history-off_status.json",
+      "bytes": 287,
+      "sha256": "5a30b72e8ac636736dbc54ac4ea077bb91603f31b79bce539ebe7cb84b89f2f2"
+    },
+    {
+      "source": "outputs/study_v2/implementation_audit.json",
+      "path": "research_artifacts/experiments/study_v2/implementation_audit.json",
+      "bytes": 299119,
+      "sha256": "33249b69009e3b95596d9da9f124453e89f083bae9682f2393e2ec2f0a9b77d4"
+    },
+    {
+      "source": "outputs/study_v2/independent_grade_cache_discrepancy_audit.json",
+      "path": "research_artifacts/experiments/study_v2/independent_grade_cache_discrepancy_audit.json",
+      "bytes": 248279,
+      "sha256": "876914bb40c64e9b3a42952a378f50adc6c8256dc219e32877d7a6e2010843e7"
+    },
+    {
+      "source": "outputs/study_v2/independent_m3_cache_discrepancy_audit.json",
+      "path": "research_artifacts/experiments/study_v2/independent_m3_cache_discrepancy_audit.json",
+      "bytes": 99309,
+      "sha256": "15f02055039ae667663463777268187f6e5da07b0ef54188b484a57f89a63c3c"
+    },
+    {
+      "source": "outputs/study_v2/legacy_ablation_comparisons.json",
+      "path": "research_artifacts/experiments/study_v2/legacy_ablation_comparisons.json",
+      "bytes": 4950,
+      "sha256": "3fa353be40a01f4ba20c16274607c38e18aba353f7aedf8f7c980934be0b1067"
+    },
+    {
+      "source": "outputs/study_v2/legacy_answers.csv",
+      "path": "research_artifacts/experiments/study_v2/legacy_answers.csv",
+      "bytes": 22278240,
+      "sha256": "c4b8babbe87cd4a4b70621b5800aea449ca871d2d2ddf861614d3390e94d8fbf"
+    },
+    {
+      "source": "outputs/study_v2/legacy_baseline_answers.csv",
+      "path": "research_artifacts/experiments/study_v2/legacy_baseline_answers.csv",
+      "bytes": 16120361,
+      "sha256": "f5ecff0ac46d6dc2ff00e6f12155bd56a175f081dde88f125588636739744972"
+    },
+    {
+      "source": "outputs/study_v2/legacy_control_answers.csv",
+      "path": "research_artifacts/experiments/study_v2/legacy_control_answers.csv",
+      "bytes": 6159518,
+      "sha256": "ee5edde8898b936fbc824f98fa30af25f2a928dbc2a8ad8d7fcf68e527966859"
+    },
+    {
+      "source": "outputs/study_v2/legacy_summary.json",
+      "path": "research_artifacts/experiments/study_v2/legacy_summary.json",
+      "bytes": 7974,
+      "sha256": "5f0ccc6ea91eb767c95c160cf9eaba36929418590cc753051207b21b20ad953b"
+    },
+    {
+      "source": "outputs/study_v2/m3_cache_provenance_limitations.json",
+      "path": "research_artifacts/experiments/study_v2/m3_cache_provenance_limitations.json",
+      "bytes": 80992,
+      "sha256": "b92e9dae3f9107c5bb13e2e6a0203458cd4482bfca89bed71e7429ba009be244"
+    },
+    {
+      "source": "outputs/study_v2/main_answers.csv",
+      "path": "research_artifacts/experiments/study_v2/main_answers.csv",
+      "bytes": 28677893,
+      "sha256": "507c8e6c75aaf41049d5aca26bd01b7e633540791da76d446a5d2452aaaa3aee"
+    },
+    {
+      "source": "outputs/study_v2/method_profiles.json",
+      "path": "research_artifacts/experiments/study_v2/method_profiles.json",
+      "bytes": 27801,
+      "sha256": "4f6fab01d1dea2ee6618ab455cac2c13efff35decbc89251a3cfddd29146a62a"
+    },
+    {
+      "source": "outputs/study_v2/new50_authoring_partial_verification.json",
+      "path": "research_artifacts/experiments/study_v2/new50_authoring_partial_verification.json",
+      "bytes": 20741,
+      "sha256": "4f4f4d21d74734e31c180a0fc485ef8af658d17e900502f40fbc9c12594b070c"
+    },
+    {
+      "source": "outputs/study_v2/new50_authoring_verification.json",
+      "path": "research_artifacts/experiments/study_v2/new50_authoring_verification.json",
+      "bytes": 20901,
+      "sha256": "cb3d9f0f0ccf94b39b6575f03f9a6a36f3523e320290beaccfeb7f72204f2b34"
+    },
+    {
+      "source": "outputs/study_v2/new50_chat_semantic_findings.json",
+      "path": "research_artifacts/experiments/study_v2/new50_chat_semantic_findings.json",
+      "bytes": 27962,
+      "sha256": "b4fa688b2cc385e72eeaf7e7c4880be3360c693e4c86c73d025002addd2ebe23"
+    },
+    {
+      "source": "outputs/study_v2/new50_followup_semantic_findings.json",
+      "path": "research_artifacts/experiments/study_v2/new50_followup_semantic_findings.json",
+      "bytes": 36648,
+      "sha256": "47808a47a372311589b8ded1993871d401408f624a5c048c0b2bb8bbffe16ead"
+    },
+    {
+      "source": "outputs/study_v2/new50_semantic_findings.json",
+      "path": "research_artifacts/experiments/study_v2/new50_semantic_findings.json",
+      "bytes": 29402,
+      "sha256": "c7aac2f7a41f2cda432fe1319c5be553efd04af459b308ded1368a62c40a95c5"
+    },
+    {
+      "source": "outputs/study_v2/new50_source_curation_manifest.json",
+      "path": "research_artifacts/experiments/study_v2/new50_source_curation_manifest.json",
+      "bytes": 458700,
+      "sha256": "3389b0e64bb8cff1950e47d685689014c472b92d527869935d1bd339a03049c8"
+    },
+    {
+      "source": "outputs/study_v2/pilot_status.json",
+      "path": "research_artifacts/experiments/study_v2/pilot_status.json",
+      "bytes": 287,
+      "sha256": "937b5410fe1f892169fd1cf357a498dbb092bfdf6ffbcdacb39dd4208ea4500a"
+    },
+    {
+      "source": "outputs/study_v2/pilot_verification.json",
+      "path": "research_artifacts/experiments/study_v2/pilot_verification.json",
+      "bytes": 1917,
+      "sha256": "b4b494c598304c529899230a06e80bb6ba32c3ad0a0a0f9856c16da7562e1958"
+    },
+    {
+      "source": "outputs/study_v2/provenance_limitations.json",
+      "path": "research_artifacts/experiments/study_v2/provenance_limitations.json",
+      "bytes": 450923,
+      "sha256": "b1bfc5bad4388300d35c781c111f82949e1416ae37110ce47e95782550a8b4ca"
+    },
+    {
+      "source": "outputs/study_v2/questions.csv",
+      "path": "research_artifacts/experiments/study_v2/questions.csv",
+      "bytes": 706353,
+      "sha256": "3e8ccf379c8ddb353fc62780fc86b93d17fbdf42c063ae8f661f510d739ab8f8"
+    },
+    {
+      "source": "outputs/study_v2/recommendation.json",
+      "path": "research_artifacts/experiments/study_v2/recommendation.json",
+      "bytes": 459160,
+      "sha256": "24420fafa2deda69fd06f94b5622c28432fa2ffb1172bfeb7b5699788840506d"
+    },
+    {
+      "source": "outputs/study_v2/repetition_diagnostics.json",
+      "path": "research_artifacts/experiments/study_v2/repetition_diagnostics.json",
+      "bytes": 1093626,
+      "sha256": "e9cc7680fd72ced8fa4e090f927b71ef2a174ab0758344d033aa07564ef2a216"
+    },
+    {
+      "source": "outputs/study_v2/report.md",
+      "path": "research_artifacts/experiments/study_v2/report.md",
+      "bytes": 14568,
+      "sha256": "86aded22281332a20f84949d3947a4e1cbcdf3c91d101537cd4ba11bd26f6588"
+    },
+    {
+      "source": "outputs/study_v2/report_verification.json",
+      "path": "research_artifacts/experiments/study_v2/report_verification.json",
+      "bytes": 451817,
+      "sha256": "5e94419e7a7d1275db1d3e6da344176cf8e4c01f4216884c8e1c892b83ac1e73"
+    },
+    {
+      "source": "outputs/study_v2/retrieval_conventions.json",
+      "path": "research_artifacts/experiments/study_v2/retrieval_conventions.json",
+      "bytes": 716,
+      "sha256": "139a281582054a3b5fd53063ee4a43f2f21c45bbd6023b4cb3460c8eaa5ec318"
+    },
+    {
+      "source": "outputs/study_v2/score_intervals.json",
+      "path": "research_artifacts/experiments/study_v2/score_intervals.json",
+      "bytes": 21479,
+      "sha256": "7b5e107e5639b92f2d7a76d7f0f2c30416baed498cba881c05959d4b2aa389bc"
+    },
+    {
+      "source": "outputs/study_v2/summary.csv",
+      "path": "research_artifacts/experiments/study_v2/summary.csv",
+      "bytes": 22917,
+      "sha256": "259f09b55b251cab42a77f6215ee0cb922564933e3c15cddd4846b65dee9a3ae"
+    },
+    {
+      "source": "outputs/study_v2/summary.json",
+      "path": "research_artifacts/experiments/study_v2/summary.json",
+      "bytes": 108487,
+      "sha256": "5c2eb40f9103200f906bd00d4cf149abe36b6f8aefbf42a0f232aad7b80b8103"
+    },
+    {
+      "source": "outputs/study_v2/test_status.json",
+      "path": "research_artifacts/experiments/study_v2/test_status.json",
+      "bytes": 291,
+      "sha256": "4ca536fa0a36126ebd481b49c151b4e9f245d61ad22dc6bf19e1900922360afb"
+    },
+    {
+      "source": "outputs/study_v2/questions.jsonl",
+      "path": "research_artifacts/experiments/study_v2/questions.jsonl.parts",
+      "sha256": "687d77a425b8edfc0309732f506673e4c5bdcf107a91325cad30e9e90675976b",
+      "rows": 200,
+      "parts": 1
+    },
+    {
+      "source": "outputs/study_v2/results.jsonl",
+      "path": "research_artifacts/experiments/study_v2/results.jsonl.parts",
+      "sha256": "92bbe0b94ef46b35afaeabf5ab7ea905bb0c6f9cdd1ba37ccdd925d67368b032",
+      "rows": 842,
+      "parts": 4
+    },
+    {
+      "source": "data/study_v2/snapshot.json",
+      "path": "research_artifacts/experiments/study_v2/protocol/snapshot.json",
+      "bytes": 944323,
+      "sha256": "b82bd3babf58660ed2cc322e7dca8f47e602bed69336a61f097695659cd7d56a"
+    },
+    {
+      "source": "data/study_v2/run_lock.json",
+      "path": "research_artifacts/experiments/study_v2/protocol/run_lock.json",
+      "bytes": 3471,
+      "sha256": "cce3f27b9ad961864eec827fc3ce625e47747e35bec2ab7d029d95ce10a6b7fa"
+    },
+    {
+      "source": "data/study_v2/test_lock.json",
+      "path": "research_artifacts/experiments/study_v2/protocol/test_lock.json",
+      "bytes": 3471,
+      "sha256": "cce3f27b9ad961864eec827fc3ce625e47747e35bec2ab7d029d95ce10a6b7fa"
+    },
+    {
+      "source": "data/study_v2/final_selection.json",
+      "path": "research_artifacts/experiments/study_v2/protocol/final_selection.json",
+      "bytes": 2269,
+      "sha256": "a2d36eacb342cfc0c44c8b765ae1eb14bd932745696acffb7d67863390bc39ad"
+    },
+    {
+      "source": "data/study_v2/final_protocol_metadata.json",
+      "path": "research_artifacts/experiments/study_v2/protocol/final_protocol_metadata.json",
+      "bytes": 4342,
+      "sha256": "2e6807fdf86d961b1176eb0121abb1bb14b5917b2cab1cbd1f7edcfee2b5a513"
+    },
+    {
+      "source": "data/study_v2/final_protocol_metadata_v2.json",
+      "path": "research_artifacts/experiments/study_v2/protocol/final_protocol_metadata_v2.json",
+      "bytes": 5492,
+      "sha256": "fb6fb21fcf49a8b18eaa840fcf75efc3d7d745bcd419f83533b900c73359328f"
+    },
+    {
+      "source": "data/study_v2/new_questions.jsonl",
+      "path": "research_artifacts/experiments/study_v2/protocol/new_questions.jsonl",
+      "bytes": 115784,
+      "sha256": "f7aedcfea7efe8d1968964bafef8fd07f9dcad5cb319e555a40caf92616b2f82"
+    },
+    {
+      "source": "data/study_v2/new_questions_manifest.json",
+      "path": "research_artifacts/experiments/study_v2/protocol/new_questions_manifest.json",
+      "bytes": 1918,
+      "sha256": "4dbfdf5b4728f140c1e6b56b019d06728c98e9ac6f3350341e9a253d4c6cd59f"
+    },
+    {
+      "source": "outputs/study_v2/final_projection/results.jsonl",
+      "path": "research_artifacts/experiments/study_v2/final_projection/results.jsonl.parts",
+      "sha256": "ece7f422d0aa77498ad437ab1189bf1d615d150411bab7526beee54e3bdba38e",
+      "rows": 1042,
+      "parts": 5
+    },
+    {
+      "source": "outputs/study_v2/final_projection/grade_cache_discrepancy_inspection.json",
+      "path": "research_artifacts/experiments/study_v2/final_projection/grade_cache_discrepancy_inspection.json",
+      "bytes": 2091,
+      "sha256": "42f58de9c5809fc59e49d652734231765a5397156d3acc5de087aee2f976361b"
+    },
+    {
+      "source": "outputs/study_v2/final_projection/grade_cache_provenance_limitations.json",
+      "path": "research_artifacts/experiments/study_v2/final_projection/grade_cache_provenance_limitations.json",
+      "bytes": 351426,
+      "sha256": "01a6398338727abdd4e75f798c9d7586fc8907523630682b5530ba074df68bb6"
+    },
+    {
+      "source": "outputs/study_v2/final_projection/m3_cache_provenance_limitations.json",
+      "path": "research_artifacts/experiments/study_v2/final_projection/m3_cache_provenance_limitations.json",
+      "bytes": 80992,
+      "sha256": "b92e9dae3f9107c5bb13e2e6a0203458cd4482bfca89bed71e7429ba009be244"
+    },
+    {
+      "source": "outputs/study_v2/final_projection/manifest.json",
+      "path": "research_artifacts/experiments/study_v2/final_projection/manifest.json",
+      "bytes": 36293,
+      "sha256": "706a58fd0454e047ff58b020aa0de4bce4713dc2fd060f5f9352707251242cc5"
+    },
+    {
+      "source": "outputs/study_v2/final_projection/verification.json",
+      "path": "research_artifacts/experiments/study_v2/final_projection/verification.json",
+      "bytes": 456218,
+      "sha256": "5e17af65aa5a7e4c119570b6145790098a633a39652fcdea08b58f25ff52bbcb"
+    },
+    {
+      "source": "outputs/01a100ad-bcd6-7540-8734-1b1dfa58e045/RAG_150_QA_450_answers_review.xlsx",
+      "path": "research_artifacts/review_workbooks/RAG_150_QA_450_answers_review.xlsx",
+      "bytes": 1546492,
+      "sha256": "29dc569f3ba4584f7d8460020f8e57a20edbb767f47637a1405e00c01da05b60"
+    },
+    {
+      "source": "outputs/01a100ad-bcd6-7540-8734-1b1dfa58e045/RAG_v2_200_QA_800_answers_review.xlsx",
+      "path": "research_artifacts/review_workbooks/RAG_v2_200_QA_800_answers_review.xlsx",
+      "bytes": 5243016,
+      "sha256": "a16d453892ce6f3891e2e4105717def928f6bdbb43f708d8d28387a5aae527d4"
+    },
+    {
+      "source": "outputs/01a100ad-bcd6-7540-8734-1b1dfa58e045/research_summary/Thai_Textbook_RAG_B0_M1_M3_Research_Summary_v2.docx",
+      "path": "research_artifacts/documents/Thai_Textbook_RAG_B0_M1_M3_Research_Summary_v2.docx",
+      "sha256": "8dafdffa6da0c84e62004ee24a8fd04faeb4c91cf024b3f55eed301107e62a8c",
+      "privacy_changes": [],
+      "research_content_unchanged": true
+    },
+    {
+      "source": "outputs/01a100ad-bcd6-7540-8734-1b1dfa58e045/research_summary/thai/Thai_Textbook_RAG_B0_M1_M3_Thai_English_Terms_v2.docx",
+      "path": "research_artifacts/documents/Thai_Textbook_RAG_B0_M1_M3_Thai_English_Terms_v2.docx",
+      "sha256": "6014174334d71bce566213decfaee0b573a3f6a9f69f723b71816fd9ed816470",
+      "privacy_changes": [
+        "docProps/core.xml"
+      ],
+      "research_content_unchanged": true
+    },
+    {
+      "source": "outputs/01a100ad-bcd6-7540-8734-1b1dfa58e045/research_summary/thai/Thai_Textbook_RAG_B0_M1_M3_Thai_v2.docx",
+      "path": "research_artifacts/documents/Thai_Textbook_RAG_B0_M1_M3_Thai_v2.docx",
+      "sha256": "ef3ed95f7cd434c232471dccff25bd57c5c79511664c8f0e17b6eac89afa616e",
+      "privacy_changes": [
+        "docProps/core.xml"
+      ],
+      "research_content_unchanged": true
+    },
+    {
+      "source": "outputs/01a100ad-bcd6-7540-8734-1b1dfa58e045/research_summary/thai/Thai_Textbook_RAG_Results_Reading_Guide_TH_EN.docx",
+      "path": "research_artifacts/documents/Thai_Textbook_RAG_Results_Reading_Guide_TH_EN.docx",
+      "sha256": "34d5ae0e743ced45083dbce1d75043dda09f862a9cd8f58b0adde48769709cc8",
+      "privacy_changes": [
+        "docProps/core.xml"
+      ],
+      "research_content_unchanged": true
+    },
+    {
+      "source": "outputs/chapter2_20261009/Chapter_2_Thai_Textbook_RAG_English.docx",
+      "path": "research_artifacts/documents/Chapter_2_Thai_Textbook_RAG_English.docx",
+      "sha256": "748e796e40d89cb1b01b1233775af3262d63c990133eabeadfa4d97e6530f091",
+      "privacy_changes": [
+        "docProps/core.xml"
+      ],
+      "research_content_unchanged": true
+    },
+    {
+      "source": "outputs/chapter2_20261009/Chapter_2_Thai_Textbook_RAG_Thai.docx",
+      "path": "research_artifacts/documents/Chapter_2_Thai_Textbook_RAG_Thai.docx",
+      "sha256": "e5aec14e909721caf46c8f6c25a52f4d1171c674bb56d0d4f2068968f8c8fed9",
+      "privacy_changes": [
+        "docProps/core.xml"
+      ],
+      "research_content_unchanged": true
+    },
+    {
+      "source": "outputs/chapter3_4_20261010/compact/Chapter_3_4_Thai_Textbook_RAG_English_6_Pages.docx",
+      "path": "research_artifacts/documents/Chapter_3_4_Thai_Textbook_RAG_English_6_Pages.docx",
+      "sha256": "b6ac7f40378a14a3767e3ab2fb715fe3d4812ba263b158d405e6ed3b7be019c1",
+      "privacy_changes": [
+        "docProps/core.xml"
+      ],
+      "research_content_unchanged": true
+    },
+    {
+      "source": "outputs/chapter3_4_20261010/thai/Chapter_3_4_Thai_Textbook_RAG_Thai_6_Pages.docx",
+      "path": "research_artifacts/documents/Chapter_3_4_Thai_Textbook_RAG_Thai_6_Pages.docx",
+      "sha256": "a906214ddff981e42cacaa3ac014928a676192f3616c61e6b06df5dc0dd8de67",
+      "privacy_changes": [
+        "docProps/core.xml"
+      ],
+      "research_content_unchanged": true
+    },
+    {
+      "source": "local-manuscript-latest",
+      "path": "research_artifacts/documents/manuscript-latest-anonymized.docx",
+      "sha256": "c24f79a514214a2a2a1319bc25932b6bce6fdceb50fe4061a4e55a09230021f2",
+      "privacy_changes": [
+        "word/document.xml",
+        "docProps/core.xml",
+        "docProps/app.xml"
+      ],
+      "research_content_unchanged": true
+    }
+  ]
+}

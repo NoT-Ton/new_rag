@@ -1,0 +1,61 @@
+# Credentials and local account/session files
+.env*
+!.env.example
+!.env.vercel.example
+*.pem
+*.key
+*.p12
+*.pfx
+.aws/
+.ssh/
+.vercel/
+secrets/
+credentials/
+*conversation_export*
+*conversations_export*
+*student_export*
+*participants_export*
+
+# Dependencies, generated builds, caches and temporary files
+.venv/
+venv/
+node_modules/
+.next/
+.npm-cache/
+.playwright-browsers/
+.tools/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.tsbuildinfo
+next-env.d.ts
+test-results/
+playwright-report/
+*.log
+*.tmp
+*.bak
+~$*
+.DS_Store
+Thumbs.db
+/.tmp/
+
+# Local databases, raw working data, original books and authoring intermediates
+/data/
+/outputs/
+/output/
+/book/
+/*.rar
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.dump
+
+# Existing independent app repository stays intact. Its reviewed source is
+# archived in apps/b0-chat; selected research files go in research_artifacts.
+/b0-chat/

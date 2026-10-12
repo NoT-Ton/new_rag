@@ -1,0 +1,54 @@
+{
+  "name": "b0-chat",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 3100",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 3100",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check:services": "node scripts/check-services.mjs",
+    "test:live": "node scripts/run-live-tests.mjs",
+    "test:live:deployed": "node scripts/run-deployed-tests.mjs",
+    "test:integration": "vitest run tests/store.integration.test.ts",
+    "test:ui": "playwright test",
+    "prepare:assets": "python scripts/prepare_assets.py",
+    "setup:local": "python scripts/setup_local.py",
+    "import:dry": "python scripts/import_corpus.py --dry-run",
+    "import:local": "python scripts/import_corpus.py --target local --apply"
+  },
+  "dependencies": {
+    "@assistant-ui/react": "0.15.23",
+    "@huggingface/tokenizers": "0.2.0",
+    "@openrouter/ai-sdk-provider": "3.1.0",
+    "@supabase/supabase-js": "2.117.2",
+    "ai": "7.0.127",
+    "katex": "0.19.0",
+    "lucide-react": "1.52.0",
+    "next": "16.3.8",
+    "pg": "8.23.1",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-markdown": "10.1.0",
+    "rehype-katex": "7.0.1",
+    "remark-gfm": "4.0.1",
+    "remark-math": "6.0.0",
+    "zod": "4.6.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/postcss": "4.3.3",
+    "@types/node": "26.6.4",
+    "@types/pg": "8.23.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vitest": "5.0.3"
+  }
+}

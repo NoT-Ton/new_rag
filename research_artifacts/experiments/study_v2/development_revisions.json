@@ -1,0 +1,248 @@
+{
+  "current_run_id": "528511bcbceeac31458b",
+  "revisions": [
+    {
+      "revision": "87db89b1c05b9dd28089-m3-rejected-empty-support-wire",
+      "source": "data/study_v2/development_revisions/87db89b1c05b9dd28089-m3-rejected-empty-support-wire/revision_reason.json",
+      "source_sha256": "ee0fc1ec27888f62b872d4128c648a79df2d1263b0f4d4e9fe73c7ac14fcf12b",
+      "reason": "M3 schema allowed score2-4 with zero supporting spans; dev halted after validation retries. Express conditional span requirements in the wire schema and start a fresh pre-test generation lock. No scores, answers or book references are repaired.",
+      "old_run_id": "87db89b1c05b9dd28089",
+      "old_full_lock_hash": null,
+      "old_raw_trials": 641,
+      "old_M3_answers": 17,
+      "heldout_opened": false,
+      "old_postgresql_records_retained": true,
+      "no_score_or_reference_changes": true,
+      "archived_raw_method_counts": {
+        "B0": 150,
+        "B0_no_history": 8,
+        "M1": 150,
+        "M1_no_adaptive": 30,
+        "M1_no_history": 8,
+        "M1_no_terms": 30,
+        "M2": 150,
+        "M2_mmr": 30,
+        "M2_no_dependencies": 30,
+        "M2_no_history": 8,
+        "M2_rank": 30,
+        "M3": 17
+      },
+      "archived_new_answers": 17,
+      "archived_reused_original_answers": 624,
+      "new_answers_excluded_from_current_counts": true,
+      "excluded_generation_answer_hashes": [
+        {
+          "question_id": "c01-t1",
+          "method": "M3",
+          "answer_hash": "0d18532a452e44f500f3ea619368c5aaa8697d5073377a18da6123d44832074d"
+        },
+        {
+          "question_id": "c01-t2",
+          "method": "M3",
+          "answer_hash": "7ac4de9f5f5ace50f8186de94eb7188e8d4d0a4e9a7fa8b861dd869eb21dc684"
+        },
+        {
+          "question_id": "c01-t3",
+          "method": "M3",
+          "answer_hash": "519e208caafb9015e3e53211c3affba9a300845edf875aaef4de11f25bfc3849"
+        },
+        {
+          "question_id": "c07-t1",
+          "method": "M3",
+          "answer_hash": "1ed5bcd075e8c6ee81a9864fc3bdf1fa316c29b24dbc3ac5929627115710eb69"
+        },
+        {
+          "question_id": "c07-t2",
+          "method": "M3",
+          "answer_hash": "005aebe760ddc463139c6e95cf3b0be5cccea14cdf7d458389fa865951d3cadd"
+        },
+        {
+          "question_id": "c07-t3",
+          "method": "M3",
+          "answer_hash": "ecbf5a3e338fec4163dcfab71c6ef2403def8ab4909be5affa57aa69a3f84d5a"
+        },
+        {
+          "question_id": "c12-t1",
+          "method": "M3",
+          "answer_hash": "093dfc411af816865833bdb70dbc91294074e2b9772102c5e81ca12e1f75134c"
+        },
+        {
+          "question_id": "c12-t2",
+          "method": "M3",
+          "answer_hash": "cdcb5d5f02e66ad803577c403a74e5b454923777fed1bd34a6b358cd06d3d7ff"
+        },
+        {
+          "question_id": "c12-t3",
+          "method": "M3",
+          "answer_hash": "c4413ef1b3b530505d35ff19f09268d157704540e2e751df81f0839153e59d03"
+        },
+        {
+          "question_id": "c18-t1",
+          "method": "M3",
+          "answer_hash": "aedc3ebf1ab97fab2c7ce80d3945ab29aea989090a0c18470cb5ac3a1b8c11b7"
+        },
+        {
+          "question_id": "s001-t1",
+          "method": "M3",
+          "answer_hash": "095cc196084502ba20555c1c97bd45aa74aaf1eacb2ce83762cc83367ca06490"
+        },
+        {
+          "question_id": "s002-t1",
+          "method": "M3",
+          "answer_hash": "bcd7d05228c780d0301006a3dc4e8e21902f4494980707bdcfe69fd956d83050"
+        },
+        {
+          "question_id": "s003-t1",
+          "method": "M3",
+          "answer_hash": "ab7452c3d1c2efb2ec03fc11935b3eeceb848d5d98d17d653997ef21c8e798d1"
+        },
+        {
+          "question_id": "s016-t1",
+          "method": "M3",
+          "answer_hash": "e5fc160b96ea0b97622024ea3dc81d5121ad48ecaa8248ca2ea1adc81553b961"
+        },
+        {
+          "question_id": "s017-t1",
+          "method": "M3",
+          "answer_hash": "bf31e6b7c6a2f8e52d55cb591aeca837f2d7958e091daba6858445926d4267da"
+        },
+        {
+          "question_id": "s046-t1",
+          "method": "M3",
+          "answer_hash": "11d1a7fd1a36dbe727a294066d1a78cc5c638015fe44e808e428aee2a4f4448e"
+        },
+        {
+          "question_id": "s061-t1",
+          "method": "M3",
+          "answer_hash": "6798096b5f2e79f02b81dab5fa3ec270697613cc70f0fed358e44e52113ee2f5"
+        }
+      ],
+      "known_saved_generation_paid_usd": 0.07368067,
+      "known_saved_generation_paid_api_responses": 178
+    },
+    {
+      "revision": "a82036273856c6379b7f-m3-rejected-global-span-wire",
+      "source": "data/study_v2/development_revisions/a82036273856c6379b7f-m3-rejected-global-span-wire/revision_reason.json",
+      "source_sha256": "732c30b8d4b8e4fac20941fe90e59a36ef7cc67fad15f28b7055e3d2e02551b7",
+      "reason": "M3 schema permitted selection of another candidate span; dev halted after validation retries. Structural per-candidate wire repair requires a fresh generation lock.",
+      "old_run_id": "a82036273856c6379b7f",
+      "old_full_lock_hash": "cabd768a583b3fca26fd18282ab0b8f27a54720a8db249f14e467c206e195143",
+      "old_raw_trials": 641,
+      "old_M3_answers": 17,
+      "heldout_opened": false,
+      "old_postgresql_records_retained": true,
+      "no_score_or_reference_changes": true,
+      "archived_raw_method_counts": {
+        "B0": 150,
+        "B0_no_history": 8,
+        "M1": 150,
+        "M1_no_adaptive": 30,
+        "M1_no_history": 8,
+        "M1_no_terms": 30,
+        "M2": 150,
+        "M2_mmr": 30,
+        "M2_no_dependencies": 30,
+        "M2_no_history": 8,
+        "M2_rank": 30,
+        "M3": 17
+      },
+      "archived_new_answers": 17,
+      "archived_reused_original_answers": 624,
+      "new_answers_excluded_from_current_counts": true,
+      "excluded_generation_answer_hashes": [
+        {
+          "question_id": "c01-t1",
+          "method": "M3",
+          "answer_hash": "2bb3842ca2b275e63541ef299fd365f95b730daf4819a246af43312015a69670"
+        },
+        {
+          "question_id": "c01-t2",
+          "method": "M3",
+          "answer_hash": "9e50c67e28942f3a493e0d8a73061e6bf21c2c1faecaf93201bf8959d3a2c21e"
+        },
+        {
+          "question_id": "c01-t3",
+          "method": "M3",
+          "answer_hash": "519e208caafb9015e3e53211c3affba9a300845edf875aaef4de11f25bfc3849"
+        },
+        {
+          "question_id": "c07-t1",
+          "method": "M3",
+          "answer_hash": "c98e1036726e19f6c0ec702e3c13dc0ad668ebaea67d2512867f1040b0c5fbce"
+        },
+        {
+          "question_id": "c07-t2",
+          "method": "M3",
+          "answer_hash": "3bc35c7a5b08888a4a5ed03f5592886d3e9c50855bcd30a7f2b7b7e059c0802a"
+        },
+        {
+          "question_id": "c07-t3",
+          "method": "M3",
+          "answer_hash": "c2a09e39612e26492dbf2d0bb4571a0da146986c702a27ea1c82732b37672547"
+        },
+        {
+          "question_id": "c12-t1",
+          "method": "M3",
+          "answer_hash": "8346ed906cd89ccfa1e0949f59d6c78bbdb3bd961d1e2dd46fd0df10c33365d6"
+        },
+        {
+          "question_id": "c12-t2",
+          "method": "M3",
+          "answer_hash": "924acc0b71b34ad7274901e198086da79707d9518dc8b61111b6eabb209aa793"
+        },
+        {
+          "question_id": "c12-t3",
+          "method": "M3",
+          "answer_hash": "c4413ef1b3b530505d35ff19f09268d157704540e2e751df81f0839153e59d03"
+        },
+        {
+          "question_id": "c18-t1",
+          "method": "M3",
+          "answer_hash": "b587df7a65d9cee5de34fb84b41fe485061e6b4746d02ba6f105703707acbdf4"
+        },
+        {
+          "question_id": "c18-t2",
+          "method": "M3",
+          "answer_hash": "5bc81e68810f9d2a12e966541c15f497f3ad31320e2e155b4d8bd524a701616a"
+        },
+        {
+          "question_id": "s001-t1",
+          "method": "M3",
+          "answer_hash": "10dfc9a6753a891c1954dbe6048c6ccad393d9b26687a559caf9097331bd29c6"
+        },
+        {
+          "question_id": "s002-t1",
+          "method": "M3",
+          "answer_hash": "2e82f6526144a0283aaa9424461e1697a34d27352c2a1ed9b0817033b0d77c6b"
+        },
+        {
+          "question_id": "s003-t1",
+          "method": "M3",
+          "answer_hash": "3db6e7631ecf46f54a0b63dc29dddbf883a5618e6510ce88e2a4e9b3015e7da3"
+        },
+        {
+          "question_id": "s016-t1",
+          "method": "M3",
+          "answer_hash": "e1911cca6c60865cf33ae64c32e10b8680f253b4a5f8936b4f99ed7b6c2feef6"
+        },
+        {
+          "question_id": "s046-t1",
+          "method": "M3",
+          "answer_hash": "e01f010b68fe45efc7c407f6694136596495d43b56fc39b418350fc1cdfb3696"
+        },
+        {
+          "question_id": "s061-t1",
+          "method": "M3",
+          "answer_hash": "1496081718cc468bb49cb6a7df86aa57f181f87787ea883c0341e2b1aa1f394e"
+        }
+      ],
+      "known_saved_generation_paid_usd": 0.0726219,
+      "known_saved_generation_paid_api_responses": 178
+    }
+  ],
+  "archived_new_answers_excluded": 34,
+  "known_saved_generation_paid_usd": 0.14630257,
+  "paid_response_deduplication": "provider response_id; full event hash only if response_id unavailable",
+  "cost_interpretation": "Known paid generation recorded in discarded dev answers, included in the batch ledger, never added to its total again. This is a lower bound: rejected/unfinished requests may have no saved answer. Archived grading may be validly reused by exact-input cache and is not allocated as discarded generation overhead.",
+  "selection_rule": "Current generation lock only; archived new answers/scores never enter the main answer count or determine scores"
+}

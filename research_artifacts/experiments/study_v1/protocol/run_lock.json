@@ -1,0 +1,63 @@
+{
+  "study_hash": "b00606a094649f9741e0fbf95cbf3d44fb98319d517ea43db00bcfd17b35bbec",
+  "config": {
+    "embedding_model": "qwen/qwen3-embedding-8b",
+    "answer_model": "qwen/qwen3-30b-a3b-instruct-2507",
+    "vision_model": "qwen/qwen3-vl-30b-a3b-instruct",
+    "embedding_dimensions": 4096,
+    "query_instruction": "Given a question about Thai research methodology textbooks, retrieve passages that provide evidence to answer the question.",
+    "temperature": 0.0,
+    "chunk_tokens": 512,
+    "overlap_tokens": 64,
+    "context_tokens": 4096,
+    "candidate_k": 50,
+    "m2_candidates": 100,
+    "rrf_constant": 60,
+    "m1_term_weight": 0.2,
+    "m2_coverage_weight": 0.6,
+    "m2_relevance_weight": 0.3,
+    "m2_redundancy_weight": 0.1,
+    "mmr_lambda": 0.7,
+    "max_facets": 4,
+    "max_batch_usd": 30.0,
+    "seed": 20261003,
+    "render_dpi": 144,
+    "support_batch_size": 5,
+    "rates_usd_per_million": {
+      "embedding": {
+        "input": 0.1,
+        "output": 0.0
+      },
+      "answer": {
+        "input": 1.0,
+        "output": 5.0
+      },
+      "vision": {
+        "input": 2.0,
+        "output": 10.0
+      }
+    }
+  },
+  "source_hashes": {
+    "api.py": "8588f53a3a488d9e2c9a912c7f5fdbfe301f416b731b52a812631980e9f5b9b4",
+    "core.py": "d032e3e24446cc222368fb8978af0c9296b207777bee716f56b4668d9f0f790f",
+    "retrieval.py": "e9521f4abffaca6979c89facc57d0ae9bb8b9490852eac25df3d94f98f6d6940",
+    "conversation.py": "8d48264908141e31d01a696ac8c0da184a101e6f8cbd54097caf620edf194fb0",
+    "study_types.py": "decc6b9149c4087974e98346b18241c97499a05f4e54df817b270cc59d2d28ef",
+    "study.py": "04886772a65510b85f19af10c569dcfd6ce8a496ffcaf283664678d2a8fa8b49",
+    "evaluation.py": "cc7c7a1d00db333962209e447e734b4999324289e6577ae95490a73373d3034d",
+    "study_data.py": "a1e53bd39a32e22edb4fdb1d99ae3bd7c9a8ad0b14fed17dfafbcc8a4777176e",
+    "study_report.py": "e55b1ae9185a1f73007444f9bc2b62ab13f2802b9de4ee84133f49a450eace1a"
+  },
+  "providers": {
+    "OPENROUTER_PROVIDERS": "",
+    "OPENROUTER_ANSWER_PROVIDERS": "Nebius"
+  },
+  "answer_model": "qwen/qwen3-30b-a3b-instruct-2507",
+  "temperature": 0.0,
+  "context_tokens": 4096,
+  "history_tokens": 2048,
+  "question_workers": 8,
+  "m2_support_workers_per_question": 4,
+  "run_id": "9a956537a77720f5330d"
+}

@@ -1,0 +1,15 @@
+﻿phase,status,calls,cost_usd
+embed,ok,198,0.00318695
+model_probe,ok,3,6.109e-05
+study_answer,http_520,2,0.048464
+study_answer,http_522,1,0.032773
+study_answer,ok,4432,1.16637439
+study_answer,reserved,9,0.42340099999999997
+study_glossary,ok,35,0.08727202485
+study_gold,ok,878,0.6958541201
+study_gold,reserved,17,0.844996
+study_judge,ok,693,0.4264614
+vision,http_402,1,0.0
+vision,interrupted_reservation_retained,6,1.2384819999999999
+vision,ok,316,0.55989567
+vision_input_probe,ok,4,0.00906445
